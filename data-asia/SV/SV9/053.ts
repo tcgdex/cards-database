@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "なわばりづくり",
 			'zh-tw': "築窩",
@@ -38,17 +36,17 @@ const card: Card = {
 			ja: "自分の山札からスタジアムを1枚選び、相手に見せて、手札に加える。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇1張競技場卡，在給對手看過後加入手牌。並且重洗牌庫。",
 			'zh-cn': "從自己的牌庫選擇1張競技場卡，在給對手看過後加入手牌。並且重洗牌庫。"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Fighting", "Colorless"],
-
 		name: {
 			ja: "かじる",
 			'zh-tw': "咬",
 			'zh-cn': "咬"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Fighting", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -56,18 +54,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807640,
 				tcgplayer: 614904,
+				cardtrader: 318138,
 			},
 		},
-	],
-
-	retreat: 2,
-	regulationMark: "I"
+	]
 }
 
 export default card

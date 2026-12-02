@@ -9,11 +9,15 @@ const card: Card = {
 	},
 
 	illustrator: "Terada Tera",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [941],
 	hp: 120,
 	types: ["Lightning"],
+
+	evolveFrom: {
+		ja: "ナンジャモのカイデン"
+	},
 
 	description: {
 		ja: "のど袋を ふくらませて 電気を 増幅させる。 風に 乗って １日で ７００キロを 飛行する。"
@@ -29,18 +33,17 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の番に、このポケモンについている「基本エネルギー」を1個トラッシュするなら、1回使える。自分の手札が6枚になるように、山札を引く。"
+			ja: "自分の番に、このポケモンについている「基本{L}エネルギー」を1個トラッシュするなら、1回使える。自分の手札が6枚になるように、山札を引く。"
 		}
 	}],
 
 	attacks: [{
-		cost: ["Lightning", "Colorless", "Colorless"],
-
 		name: {
 			ja: "マッハボルト"
 		},
 
-		damage: 70
+		damage: 70,
+		cost: ["Lightning", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -50,20 +53,22 @@ const card: Card = {
 
 	resistances: [{
 		type: "Fighting",
-		value: "－30"
+		value: "-30"
 	}],
 
+	retreat: 1,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807691,
 				tcgplayer: 614980,
+				cardtrader: 317156,
 			},
 		},
-	],
-
-	retreat: 1
+	]
 }
 
 export default card

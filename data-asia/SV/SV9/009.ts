@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 100,
 	types: ["Grass"],
 
+	evolveFrom: {
+		ja: "チョボマキ"
+	},
+
 	description: {
 		ja: "殻を 脱ぎ捨て 身軽に なった。 帯状の 粘膜を 体に 巻きつけ 乾燥を 防ぐ。",
 		'zh-tw': "脫殼後變得更輕巧了。 為了防止乾燥，會將 帶狀的黏膜裹在身上。",
@@ -26,21 +30,20 @@ const card: Card = {
 	stage: "Stage1",
 
 	attacks: [{
-		cost: ["Grass", "Colorless"],
-
 		name: {
 			ja: "うつせみポイズン",
 			'zh-tw': "褪殼猛毒",
 			'zh-cn': "褪殼猛毒"
 		},
 
-		damage: 70,
-
 		effect: {
 			ja: "相手のバトルポケモンをどくとこんらんにする。このポケモンをベンチポケモンと入れ替える。",
 			'zh-tw': "將對手的戰鬥寶可夢【中毒】與【混亂】。將這隻寶可夢與備戰寶可夢互換。",
 			'zh-cn': "將對手的戰鬥寶可夢【中毒】與【混亂】。將這隻寶可夢與備戰寶可夢互換。"
-		}
+		},
+
+		damage: 70,
+		cost: ["Grass", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -48,18 +51,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807596,
 				tcgplayer: 614860,
+				cardtrader: 318129,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

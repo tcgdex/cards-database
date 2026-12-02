@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 110,
 	types: ["Colorless"],
 
+	evolveFrom: {
+		ja: "オンバット"
+	},
+
 	description: {
 		ja: "巨大な 岩石も 粉々に 砕く 超音波を 発する。 残忍な 性質の ポケモン。",
 		'zh-tw': "會發出連巨大的岩石 都能碎成粉狀的超音波。 是性情殘忍的寶可夢。",
@@ -42,21 +46,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "パニックハウル",
 			'zh-tw': "恐慌嚎鳴",
 			'zh-cn': "恐慌嚎鳴"
 		},
 
-		damage: 110,
-
 		effect: {
 			ja: "相手のバトルポケモンをこんらんにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【混亂】。",
 			'zh-cn': "將對手的戰鬥寶可夢【混亂】。"
-		}
+		},
+
+		damage: 110,
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -69,18 +72,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 0,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807668,
 				tcgplayer: 614932,
+				cardtrader: 318153,
 			},
 		},
 	],
-
-	retreat: 0,
-	regulationMark: "I",
 }
 
 export default card

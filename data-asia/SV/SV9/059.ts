@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Darkness", "Colorless"],
-
 		name: {
 			ja: "ちょろまかす",
 			'zh-tw': "暗槓",
 			'zh-cn': "暗槓"
 		},
 
-		damage: 30,
-
 		effect: {
 			ja: "相手の手札を見て、その中からカードを1枚選び、相手の山札の下にもどす。",
 			'zh-tw': "查看對手的手牌，從其中選擇1張卡，放回對手的牌庫下方。",
 			'zh-cn': "查看對手的手牌，從其中選擇1張卡，放回對手的牌庫下方。"
-		}
+		},
+
+		damage: 30,
+		cost: ["Darkness", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -48,18 +47,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807646,
 				tcgplayer: 614910,
+				cardtrader: 317098,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card

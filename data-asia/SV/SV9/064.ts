@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "ダブルスピン",
 			'zh-tw': "雙重旋轉",
 			'zh-cn': "雙重旋轉"
 		},
 
-		damage: "10×",
-
 		effect: {
 			ja: "コインを2回投げ、オモテの数×10ダメージ。",
 			'zh-tw': "擲2次硬幣，造成正面出現的次數×10點傷害。",
 			'zh-cn': "擲2次硬幣，造成正面出現的次數×10點傷害。"
-		}
+		},
+
+		damage: "10×",
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -53,18 +52,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807651,
 				tcgplayer: 614915,
+				cardtrader: 318145,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card

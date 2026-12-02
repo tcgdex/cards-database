@@ -26,31 +26,29 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Water"],
-
 		name: {
 			ja: "じたばた",
 			'zh-tw': "抓狂",
 			'zh-cn': "抓狂"
 		},
 
-		damage: "10×",
-
 		effect: {
 			ja: "このポケモンにのっているダメカンの数×10ダメージ。",
 			'zh-tw': "造成這隻寶可夢身上放置的傷害指示物的數量×10點傷害。",
 			'zh-cn': "造成這隻寶可夢身上放置的傷害指示物的數量×10點傷害。"
-		}
-	}, {
-		cost: ["Colorless", "Colorless"],
+		},
 
+		damage: "10×",
+		cost: ["Water"]
+	}, {
 		name: {
 			ja: "みずかけ",
 			'zh-tw': "潑水",
 			'zh-cn': "潑水"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -58,18 +56,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807606,
 				tcgplayer: 614870,
+				cardtrader: 318131,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

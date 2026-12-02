@@ -9,12 +9,13 @@ const card: Card = {
 	},
 
 	illustrator: "akagi",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [721],
 	hp: 220,
 	types: ["Fire"],
 	stage: "Basic",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -29,17 +30,16 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fire", "Fire", "Colorless"],
-
 		name: {
 			ja: "ヒートサイクロン"
 		},
 
-		damage: 160,
-
 		effect: {
 			ja: "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。"
-		}
+		},
+
+		damage: 160,
+		cost: ["Fire", "Fire", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -47,17 +47,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 3,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807711,
 				tcgplayer: 615000,
+				cardtrader: 318636,
 			},
 		},
 	],
-
-	retreat: 3,
 }
 
 export default card

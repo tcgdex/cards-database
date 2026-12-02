@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 120,
 	types: ["Colorless"],
 
+	evolveFrom: {
+		ja: "ホップのウールー"
+	},
+
 	description: {
 		ja: "立派に 伸びた ツノは 異性に アピールするために 生えている。 武器として 使うことはない。",
 		'zh-tw': "長得長長的角是為了 向異性求愛而存在的。 牠從不會把角當作武器。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "ずつき",
 			'zh-tw': "頭錘",
 			'zh-cn': "頭錘"
 		},
 
-		damage: 80
+		damage: 80,
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -58,18 +61,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807673,
 				tcgplayer: 614937,
+				cardtrader: 317143,
 			},
 		},
-	],
-
-	retreat: 2,
-	regulationMark: "I"
+	]
 }
 
 export default card

@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 90,
 	types: ["Fighting"],
 
+	evolveFrom: {
+		ja: "ヨーギラス"
+	},
+
 	description: {
 		ja: "体内で 圧縮させた ガスを 勢いよく 噴出させ 飛んで 暴れまわる サナギだ。",
 		'zh-tw': "會以強勁的力道噴出在體內 壓縮好的氣體，好讓自己 能飛在空中大搞破壞的蛹。",
@@ -26,21 +30,20 @@ const card: Card = {
 	stage: "Stage1",
 
 	attacks: [{
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "とっしん",
 			'zh-tw': "猛撞",
 			'zh-cn': "猛撞"
 		},
 
-		damage: 60,
-
 		effect: {
 			ja: "このポケモンにも20ダメージ。",
 			'zh-tw': "這隻寶可夢也受到20點傷害。",
 			'zh-cn': "這隻寶可夢也受到20點傷害。"
-		}
+		},
+
+		damage: 60,
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -48,18 +51,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807635,
 				tcgplayer: 614899,
+				cardtrader: 317094,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

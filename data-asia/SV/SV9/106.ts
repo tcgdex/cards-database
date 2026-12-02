@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Nakamura Ippan",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [220],
 	hp: 70,
@@ -22,23 +22,21 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "なかまをよぶ"
 		},
 
 		effect: {
 			ja: "自分の山札からたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Fighting"],
-
 		name: {
 			ja: "つきたおし"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Fighting"]
 	}],
 
 	weaknesses: [{
@@ -46,17 +44,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807693,
 				tcgplayer: 614982,
+				cardtrader: 318622,
 			},
 		},
 	],
-
-	retreat: 2,
 }
 
 export default card

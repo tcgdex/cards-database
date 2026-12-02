@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Kuroimori",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [144],
 	hp: 110,
@@ -22,23 +22,21 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "つめたいはばたき"
 		},
 
 		effect: {
-			ja: "自分の山札から「基本エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。"
-		}
+			ja: "自分の山札から「基本{W}エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。"
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Water", "Water", "Colorless"],
-
 		name: {
 			ja: "アイスブラスト"
 		},
 
-		damage: 110
+		damage: 110,
+		cost: ["Water", "Water", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -48,20 +46,22 @@ const card: Card = {
 
 	resistances: [{
 		type: "Fighting",
-		value: "－30"
+		value: "-30"
 	}],
 
+	retreat: 1,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807689,
 				tcgplayer: 614978,
+				cardtrader: 318155,
 			},
 		},
 	],
-
-	retreat: 1,
 }
 
 export default card

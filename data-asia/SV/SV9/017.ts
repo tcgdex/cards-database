@@ -13,10 +13,11 @@ const card: Card = {
 	illustrator: "5ban Graphics",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [721],
 	hp: 220,
 	types: ["Fire"],
 	stage: "Basic",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -35,21 +36,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fire", "Fire", "Colorless"],
-
 		name: {
 			ja: "ヒートサイクロン",
 			'zh-tw': "高溫旋風",
 			'zh-cn': "高溫旋風"
 		},
 
-		damage: 160,
-
 		effect: {
 			ja: "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。",
 			'zh-tw': "選擇1個這隻寶可夢身上附加的能量，改附於備戰寶可夢身上。",
 			'zh-cn': "選擇1個這隻寶可夢身上附加的能量，改附於備戰寶可夢身上。"
-		}
+		},
+
+		damage: 160,
+		cost: ["Fire", "Fire", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -57,18 +57,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 3,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807604,
 				tcgplayer: 614868,
+				cardtrader: 317076,
 			},
 		},
 	],
-
-	retreat: 3,
-	regulationMark: "I",
 }
 
 export default card

@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Bun Toujo",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [643],
 	hp: 130,
@@ -22,38 +22,38 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Fire", "Lightning"],
-
 		name: {
 			ja: "パワーレイジ"
 		},
 
-		damage: "20×",
-
 		effect: {
 			ja: "このポケモンにのっているダメカンの数×20ダメージ。"
-		}
-	}, {
-		cost: ["Fire", "Fire", "Lightning", "Colorless"],
+		},
 
+		damage: "20×",
+		cost: ["Fire", "Lightning"]
+	}, {
 		name: {
 			ja: "イノセントフレイム"
 		},
 
-		damage: 170
+		damage: 170,
+		cost: ["Fire", "Fire", "Lightning", "Colorless"]
 	}],
 
+	retreat: 2,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807696,
 				tcgplayer: 614985,
+				cardtrader: 314955,
 			},
 		},
-	],
-
-	retreat: 2
+	]
 }
 
 export default card

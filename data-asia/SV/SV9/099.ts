@@ -20,18 +20,19 @@ const card: Card = {
 		'zh-cn': "雙方的「赫普的寶可夢」使用的招式，對對手的戰鬥寶可夢造成的傷害「+30」點。"
 	},
 
+	trainerType: "Stadium",
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807686,
 				tcgplayer: 614950,
+				cardtrader: 317153,
 			},
 		},
-	],
-
-	trainerType: "Stadium",
-	regulationMark: "I"
+	]
 }
 
 export default card
