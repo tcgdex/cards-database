@@ -4,7 +4,7 @@ import Set from "../web1"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Magikarp",
+		ja: "コイキング",
 	},
 
 	rarity: "Rare",

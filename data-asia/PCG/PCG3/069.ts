@@ -4,7 +4,7 @@ import Set from "../PCG3"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Rocket's Suicune Ex",
+		ja: "ロケット団のスイクンex",
 	},
 
 	rarity: "Holo Rare",

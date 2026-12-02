@@ -4,7 +4,7 @@ import Set from "../PCG8"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ブラストワーズ（デルタ種）",
+		ja: "カメックス（デルタ種）",
 	},
 
 	rarity: "Holo Rare",

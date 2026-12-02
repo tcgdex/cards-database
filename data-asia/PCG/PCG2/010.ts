@@ -4,7 +4,7 @@ import Set from "../PCG2"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "仮面舞踏会",
+		ja: "アメモース",
 	},
 
 	rarity: "Rare",

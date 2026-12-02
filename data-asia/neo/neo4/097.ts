@@ -4,7 +4,7 @@ import Set from "../neo4"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Dark Porygon2",
+		ja: "わるいポリゴン2",
 	},
 
 	rarity: "Holo Rare",

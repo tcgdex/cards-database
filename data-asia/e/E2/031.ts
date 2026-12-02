@@ -4,7 +4,7 @@ import Set from "../E2"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Suicune -031/092",
+		ja: "スイクン",
 	},
 
 	rarity: "Holo Rare",

@@ -4,7 +4,7 @@ import Set from "../VS1"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "チャックのドンファン",
+		ja: "シジマのドンファン",
 	},
 
 	rarity: "Common",
