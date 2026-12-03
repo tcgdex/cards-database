@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 130,
 	types: ["Fire"],
 
+	evolveFrom: {
+		ja: "ヒビキのマグマッグ"
+	},
+
 	description: {
 		ja: "火山の 火口付近で 暮らす。 マグマが 冷えて 固まった 殻に 炎エネルギーを 蓄えている。",
 		'zh-tw': "生活在火山口附近。 在熔岩冷卻後凝固而成的 殼裡面儲存火之能量。",
@@ -42,21 +46,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fire", "Fire", "Fire"],
-
 		name: {
 			ja: "ようがんバースト",
 			'zh-tw': "熔岩爆炸",
 			'zh-cn': "熔岩爆炸"
 		},
 
-		damage: "70×",
-
 		effect: {
-			ja: "このポケモンについているエネルギーを5枚までトラッシュし、その枚数×70ダメージ。",
+			ja: "このポケモンについている{R}エネルギーを5枚までトラッシュし、その枚数×70ダメージ。",
 			'zh-tw': "將最多5張這隻寶可夢身上附加的【火】能量卡丟棄，造成其張數×70點傷害。",
 			'zh-cn': "將最多5張這隻寶可夢身上附加的【火】能量卡丟棄，造成其張數×70點傷害。"
-		}
+		},
+
+		damage: "70×",
+		cost: ["Fire", "Fire", "Fire"]
 	}],
 
 	weaknesses: [{
@@ -65,7 +68,17 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816672,
+				tcgplayer: 623265,
+				cardtrader: 322056,
+			},
+		},
+	]
 }
 
 export default card

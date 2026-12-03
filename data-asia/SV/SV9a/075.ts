@@ -11,11 +11,15 @@ const card: Card = {
 	},
 
 	illustrator: "Natsumi Yoshida",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [820],
 	hp: 120,
 	types: ["Colorless"],
+
+	evolveFrom: {
+		ja: "ペパーのホシガリス"
+	},
 
 	description: {
 		ja: "木の実の 木を 見つけると たとえ 戦いの 最中であっても 一目散に 収穫に 行く。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "ころがりタックル",
 			'zh-tw': "滾動衝撞",
 			'zh-cn': "滾動衝撞"
 		},
 
-		damage: 50
+		damage: 50,
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +62,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816728,
+				tcgplayer: 623323,
+				cardtrader: 324275,
+			},
+		},
+	]
 }
 
 export default card

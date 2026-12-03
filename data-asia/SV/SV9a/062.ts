@@ -21,7 +21,17 @@ const card: Card = {
 	},
 
 	trainerType: "Supporter",
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816715,
+				tcgplayer: 623308,
+				cardtrader: 324270,
+			},
+		},
+	]
 }
 
 export default card

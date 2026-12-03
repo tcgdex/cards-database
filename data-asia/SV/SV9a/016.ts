@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 100,
 	types: ["Fire"],
 
+	evolveFrom: {
+		ja: "ヒビキのヒノアラシ"
+	},
+
 	description: {
 		ja: "戦いの前 背中を 向けて 自分の 炎が どれくらい すごいかを 相手に 見せつける。",
 		'zh-tw': "戰鬥前會轉身背向對手， 向對手展示自己的火焰 有多麼厲害。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fire"],
-
 		name: {
 			ja: "かえん",
 			'zh-tw': "烈焰",
 			'zh-cn': "烈焰"
 		},
 
-		damage: 40
+		damage: 40,
+		cost: ["Fire"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +62,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816669,
+				tcgplayer: 623262,
+				cardtrader: 322053,
+			},
+		},
+	]
 }
 
 export default card

@@ -26,37 +26,35 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Lightning"],
-
 		name: {
 			ja: "おどろかす",
 			'zh-tw': "驚嚇",
 			'zh-cn': "驚嚇"
 		},
 
-		damage: 20,
-
 		effect: {
 			ja: "相手の手札からオモテを見ないで1枚選び、そのカードのオモテを見て、相手の山札にもどして切る。",
 			'zh-tw': "在不看正面的情況下，從對手的手牌選擇1張，查看那張卡的正面後放回對手的牌庫並重洗。",
 			'zh-cn': "在不看正面的情況下，從對手的手牌選擇1張，查看那張卡的正面後放回對手的牌庫並重洗。"
-		}
-	}, {
-		cost: ["Colorless", "Colorless"],
+		},
 
+		damage: 20,
+		cost: ["Lightning"]
+	}, {
 		name: {
 			ja: "ガジェットショー",
 			'zh-tw': "配件秀",
 			'zh-cn': "配件秀"
 		},
 
-		damage: "30×",
-
 		effect: {
 			ja: "自分のポケモン全員についている「ポケモンのどうぐ」の数×30ダメージ。",
 			'zh-tw': "造成自己的所有寶可夢身上附加的「寶可夢道具」卡的數量×30點傷害。",
 			'zh-cn': "造成自己的所有寶可夢身上附加的「寶可夢道具」卡的數量×30點傷害。"
-		}
+		},
+
+		damage: "30×",
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -69,7 +67,17 @@ const card: Card = {
 
 	thirdParty: {
 		cardmarket: 699710
-	}
+	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816692,
+				tcgplayer: 623285,
+				cardtrader: 322790,
+			},
+		},
+	]
 }
 
 export default card

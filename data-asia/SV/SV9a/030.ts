@@ -26,25 +26,23 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "しっぽではたく",
 			'zh-tw': "擺尾拍擊",
 			'zh-cn': "擺尾拍擊"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Water", "Colorless", "Colorless"],
-
 		name: {
 			ja: "スプラッシュ",
 			'zh-tw': "飛濺",
 			'zh-cn': "飛濺"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Water", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -53,7 +51,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816683,
+				tcgplayer: 623276,
+				cardtrader: 324725,
+			},
+		},
+	]
 }
 
 export default card

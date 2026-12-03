@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Nakamura Ippan",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [309],
 	hp: 60,
@@ -26,25 +26,23 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "うしろげり",
 			'zh-tw': "後踢",
 			'zh-cn': "後踢"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Lightning", "Colorless"],
-
 		name: {
 			ja: "プチボルト",
 			'zh-tw': "小伏特",
 			'zh-cn': "小伏特"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Lightning", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -53,7 +51,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816726,
+				tcgplayer: 623321,
+				cardtrader: 325649,
+			},
+		},
+	]
 }
 
 export default card

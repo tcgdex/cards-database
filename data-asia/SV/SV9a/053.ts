@@ -26,31 +26,29 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "つのでつく",
 			'zh-tw': "角撞",
 			'zh-cn': "角撞"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "クリーンヒット",
 			'zh-tw': "俐落一擊",
 			'zh-cn': "俐落一擊"
 		},
 
-		damage: "50+",
-
 		effect: {
 			ja: "相手のバトルポケモンが進化ポケモンなら、50ダメージ追加。",
 			'zh-tw': "若對手的戰鬥寶可夢為進化寶可夢，則增加50點傷害。",
 			'zh-cn': "若對手的戰鬥寶可夢為進化寶可夢，則增加50點傷害。"
-		}
+		},
+
+		damage: "50+",
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +57,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816706,
+				tcgplayer: 623299,
+				cardtrader: 324736,
+			},
+		},
+	]
 }
 
 export default card

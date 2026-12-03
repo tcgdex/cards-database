@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "かくせい",
 			'zh-tw': "覺醒",
@@ -38,7 +36,8 @@ const card: Card = {
 			ja: "このポケモンから進化するカードを、自分の山札から1枚選び、このポケモンにのせて進化させる。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇1張從這隻寶可夢進化而來的卡，放置於這隻寶可夢身上完成進化。並且重洗牌庫。",
 			'zh-cn': "從自己的牌庫選擇1張從這隻寶可夢進化而來的卡，放置於這隻寶可夢身上完成進化。並且重洗牌庫。"
-		}
+		},
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -47,7 +46,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816660,
+				tcgplayer: 623253,
+				cardtrader: 324261,
+			},
+		},
+	]
 }
 
 export default card

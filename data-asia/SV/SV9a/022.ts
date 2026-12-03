@@ -42,15 +42,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Water"],
-
 		name: {
 			ja: "うちみず",
 			'zh-tw': "潑灑清水",
 			'zh-cn': "潑灑清水"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Water"]
 	}],
 
 	weaknesses: [{
@@ -63,7 +62,17 @@ const card: Card = {
 
 	thirdParty: {
 		cardmarket: 821707
-	}
+	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816675,
+				tcgplayer: 623268,
+				cardtrader: 322058,
+			},
+		},
+	]
 }
 
 export default card
