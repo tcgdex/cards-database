@@ -66,6 +66,14 @@ _[Support us as a sponsor](https://github.com/sponsors/tcgdex) and have your log
   </a>
 </p>
 
+<!-- Second line -->
+
+<p align="center">
+  <a href="https://www.tcgpriceapi.com" target="_blank" title="TCGPriceAPI">
+    <img height="128" width="32%" src="./.github/sponsors/tcgpriceapi.svg" alt="TCGdex Sponsor TCGPriceAPI" />
+  </a>
+</p>
+
 <p align="center">
   <a href="https://cardcodex.com/" target="_blank" title="Card-Codex"><img height="80" width="19%" src="./.github/sponsors/cardcodex.svg" alt="TCGdex Sponsor Card-Codex" /></a>
   <a href="https://ninthpocket.com/" target="_blank" title="ninthpocket.com"><img height="80" width="19%" src="./.github/sponsors/ninthpocket.svg" alt="TCGdex Sponsor ninthpocket.com" /></a>
