@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "くさかぐら",
 			'zh-tw': "草之神樂",
@@ -35,26 +33,26 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の山札から「基本エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
+			ja: "自分の山札から「基本{G}エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇1張「基本【草】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。",
 			'zh-cn': "從自己的牌庫選擇1張「基本【草】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Grass", "Grass", "Colorless"],
-
 		name: {
 			ja: "おにハンマー",
 			'zh-tw': "鬼之錘",
 			'zh-cn': "鬼之錘"
 		},
 
-		damage: 120,
-
 		effect: {
 			ja: "次の自分の番、このポケモンは「おにハンマー」が使えない。",
 			'zh-tw': "在下個自己的回合，這隻寶可夢無法使用「鬼之錘」。",
 			'zh-cn': "在下個自己的回合，這隻寶可夢無法使用「鬼之錘」。"
-		}
+		},
+
+		damage: 120,
+		cost: ["Grass", "Grass", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -63,7 +61,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816665,
+				tcgplayer: 623258,
+				cardtrader: 322786,
+			},
+		},
+	]
 }
 
 export default card

@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 150,
 	types: ["Grass"],
 
+	evolveFrom: {
+		ja: "イシズマイ"
+	},
+
 	description: {
 		ja: "太い ツメが 最大の 武器。 ドサイドンの プロテクターにさえ ひびを 入れるほど 硬いぞ。",
 		'zh-tw': "厚實的鉗子是牠最大的武器。 硬度高到甚至能讓 超甲狂犀的護具裂開。",
@@ -42,21 +46,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Grass", "Colorless", "Colorless"],
-
 		name: {
 			ja: "グレートシザー",
 			'zh-tw': "偉大剪",
 			'zh-cn': "偉大剪"
 		},
 
-		damage: 120,
-
 		effect: {
 			ja: "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。",
 			'zh-tw': "這個招式的傷害不計算對手的戰鬥寶可夢身上的附加效果。",
 			'zh-cn': "這個招式的傷害不計算對手的戰鬥寶可夢身上的附加效果。"
-		}
+		},
+
+		damage: 120,
+		cost: ["Grass", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -65,7 +68,17 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816661,
+				tcgplayer: 623254,
+				cardtrader: 324262,
+			},
+		},
+	]
 }
 
 export default card

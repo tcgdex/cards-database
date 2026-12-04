@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "レイジングカース",
 			'zh-tw': "激怒咒詛",
 			'zh-cn': "激怒咒詛"
 		},
 
-		damage: "10×",
-
 		effect: {
 			ja: "自分のベンチの「シロナのポケモン」全員にのっているダメカンの数×10ダメージ。このワザのダメージは弱点を計算しない。",
 			'zh-tw': "造成自己的備戰區的所有「竹蘭的寶可夢」身上放置的傷害指示物的數量×10點傷害。這個招式的傷害不計算弱點。",
 			'zh-cn': "造成自己的備戰區的所有「竹蘭的寶可夢」身上放置的傷害指示物的數量×10點傷害。這個招式的傷害不計算弱點。"
-		}
+		},
+
+		damage: "10×",
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -49,7 +48,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816703,
+				tcgplayer: 623296,
+				cardtrader: 322065,
+			},
+		},
+	]
 }
 
 export default card

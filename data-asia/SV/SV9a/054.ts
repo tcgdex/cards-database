@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "かじりとる",
 			'zh-tw': "咬取",
 			'zh-cn': "咬取"
 		},
 
-		damage: 10,
-
 		effect: {
 			ja: "ダメージを与える前に、相手のバトルポケモンについている「ポケモンのどうぐ」をトラッシュする。",
 			'zh-tw': "在造成傷害前，將對手的戰鬥寶可夢身上附加的「寶可夢道具」卡丟棄。",
 			'zh-cn': "在造成傷害前，將對手的戰鬥寶可夢身上附加的「寶可夢道具」卡丟棄。"
-		}
+		},
+
+		damage: 10,
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -49,7 +48,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816707,
+				tcgplayer: 623300,
+				cardtrader: 322800,
+			},
+		},
+	]
 }
 
 export default card

@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "ちょっとつっこむ",
 			'zh-tw': "撞一下",
 			'zh-cn': "撞一下"
 		},
 
-		damage: 30,
-
 		effect: {
 			ja: "このポケモンにも10ダメージ。",
 			'zh-tw': "這隻寶可夢也受到10點傷害。",
 			'zh-cn': "這隻寶可夢也受到10點傷害。"
-		}
+		},
+
+		damage: 30,
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -49,7 +48,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816700,
+				tcgplayer: 623293,
+				cardtrader: 324734,
+			},
+		},
+	]
 }
 
 export default card

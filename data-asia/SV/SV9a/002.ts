@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "ふきとばし",
 			'zh-tw': "吹飛",
@@ -38,17 +36,17 @@ const card: Card = {
 			ja: "相手のバトルポケモンをベンチポケモンと入れ替える。［バトル場に出すポケモンは相手が選ぶ。］",
 			'zh-tw': "將對手的戰鬥寶可夢與備戰寶可夢互換。[由對手選擇放置於戰鬥場的寶可夢。]",
 			'zh-cn': "將對手的戰鬥寶可夢與備戰寶可夢互換。[由對手選擇放置於戰鬥場的寶可夢。]"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Grass", "Colorless"],
-
 		name: {
 			ja: "するどいはね",
 			'zh-tw': "銳利羽",
 			'zh-cn': "銳利羽"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Grass", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -66,7 +64,17 @@ const card: Card = {
 
 	thirdParty: {
 		cardmarket: 778391
-	}
+	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816655,
+				tcgplayer: 623248,
+				cardtrader: 324720,
+			},
+		},
+	]
 }
 
 export default card

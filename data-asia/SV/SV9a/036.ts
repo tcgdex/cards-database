@@ -32,13 +32,13 @@ const card: Card = {
 			'zh-cn': "麻麻抽出"
 		},
 
-		damage: 30,
-
 		effect: {
 			ja: "自分の山札を1枚引く。",
 			'zh-tw': "從自己的牌庫抽出1張卡。",
 			'zh-cn': "從自己的牌庫抽出1張卡。"
-		}
+		},
+
+		damage: 30
 	}],
 
 	weaknesses: [{
@@ -47,7 +47,17 @@ const card: Card = {
 	}],
 
 	retreat: 0,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816689,
+				tcgplayer: 623282,
+				cardtrader: 322061,
+			},
+		},
+	]
 }
 
 export default card

@@ -26,18 +26,15 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "ひっかく",
 			'zh-tw': "抓",
 			'zh-cn': "抓"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Lightning", "Lightning", "Lightning"],
-
 		name: {
 			ja: "サンダーブリッツ",
 			'zh-tw': "閃電急襲",
@@ -48,7 +45,8 @@ const card: Card = {
 			ja: "このポケモンについているエネルギーをすべてトラッシュし、相手のベンチの「ポケモンex」1匹に、210ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
 			'zh-tw': "將這隻寶可夢身上附加的能量卡全部丟棄，對手的備戰區的1隻「寶可夢【ex】」受到210點傷害。[在備戰區不計算弱點・抵抗力。]",
 			'zh-cn': "將這隻寶可夢身上附加的能量卡全部丟棄，對手的備戰區的1隻「寶可夢【ex】」受到210點傷害。[在備戰區不計算弱點・抵抗力。]"
-		}
+		},
+		cost: ["Lightning", "Lightning", "Lightning"]
 	}],
 
 	weaknesses: [{
@@ -57,7 +55,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816693,
+				tcgplayer: 623286,
+				cardtrader: 322792,
+			},
+		},
+	]
 }
 
 export default card

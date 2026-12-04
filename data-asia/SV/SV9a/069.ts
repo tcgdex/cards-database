@@ -11,11 +11,15 @@ const card: Card = {
 	},
 
 	illustrator: "Rond",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [78],
 	hp: 110,
 	types: ["Fire"],
+
+	evolveFrom: {
+		ja: "ポニータ"
+	},
 
 	description: {
 		ja: "いちばん 脚が 速い ものが リーダー。 群れが 行く 場所や 走る 速度を 決めている。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fire", "Colorless"],
-
 		name: {
 			ja: "ほのおのたてがみ",
 			'zh-tw': "火之鬃",
 			'zh-cn': "火之鬃"
 		},
 
-		damage: 60
+		damage: 60,
+		cost: ["Fire", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +62,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816722,
+				tcgplayer: 623317,
+				cardtrader: 324739,
+			},
+		},
+	]
 }
 
 export default card

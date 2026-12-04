@@ -26,15 +26,14 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Lightning", "Colorless"],
-
 		name: {
 			ja: "エレキスラッグ",
 			'zh-tw': "電氣猛擊",
 			'zh-cn': "電氣猛擊"
 		},
 
-		damage: 50
+		damage: 50,
+		cost: ["Lightning", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -43,7 +42,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816687,
+				tcgplayer: 623280,
+				cardtrader: 324728,
+			},
+		},
+	]
 }
 
 export default card
