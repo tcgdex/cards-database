@@ -72,10 +72,22 @@ const card: Card = {
 		de: "Dieses zweiköpfige Pokémon gilt als plötzliche Mutation. Es rennt bis zu 100 km/h schnell."
 	},
 
-	thirdParty: {
-		cardmarket: 293429,
-		tcgplayer: 124082
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293429,
+				tcgplayer: 124082
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293429,
+				tcgplayer: 124082
+			}
+		},
+	]
 }
 
 export default card

@@ -85,10 +85,22 @@ const card: Card = {
 		de: "Es ist sehr freundlich und bleibt den Menschen treu. Durch Bellen und Beißen versucht es, Gegner zu verscheuchen."
 	},
 
-	thirdParty: {
-		cardmarket: 293373,
-		tcgplayer: 124030
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293373,
+				tcgplayer: 124030
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293373,
+				tcgplayer: 124030
+			}
+		},
+	]
 }
 
 export default card

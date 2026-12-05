@@ -108,10 +108,22 @@ const card: Card = {
 		de: "Seine elektrischen Ladungen können bis zu 100 000 Volt erreichen. Unvorsichtiger Kontakt kann sogar einem indischen Elefanten das Bewusstsein nehmen."
 	},
 
-	thirdParty: {
-		cardmarket: 293424,
-		tcgplayer: 124049
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 293424,
+				tcgplayer: 124049
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293424,
+				tcgplayer: 124049
+			}
+		},
+	]
 }
 
 export default card

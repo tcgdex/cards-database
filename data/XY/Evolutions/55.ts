@@ -90,10 +90,22 @@ const card: Card = {
 		de: "Es gräbt sich in geringer Tiefe durch den Erdboden, dadurch hinterlässt es durchwühlte Erde und ist somit leicht zu finden."
 	},
 
-	thirdParty: {
-		cardmarket: 293409,
-		tcgplayer: 124068
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293409,
+				tcgplayer: 124068
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293409,
+				tcgplayer: 124068
+			}
+		},
+	]
 }
 
 export default card

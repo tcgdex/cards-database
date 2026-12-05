@@ -98,10 +98,22 @@ const card: Card = {
 		de: "Ein Wesen, das aus Gas besteht. Es kann einen indischen Elefanten umstoßen, indem es ihn innerhalb von zwei Sekunden einhüllt."
 	},
 
-	thirdParty: {
-		cardmarket: 293402,
-		tcgplayer: 124061
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293402,
+				tcgplayer: 124061
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293402,
+				tcgplayer: 124061
+			}
+		},
+	]
 }
 
 export default card

@@ -94,10 +94,22 @@ const card: Card = {
 		de: "Es legt mehrere Eier am Tag. Sie sind sehr nahrhaft und außerordentlich schmackhaft."
 	},
 
-	thirdParty: {
-		cardmarket: 293430,
-		tcgplayer: 124083
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 293430,
+				tcgplayer: 124083
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293430,
+				tcgplayer: 124083
+			}
+		},
+	]
 }
 
 export default card

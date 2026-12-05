@@ -98,11 +98,23 @@ const card: Card = {
 		en: "It loves to feed on strong electricity. It occasionally appears around large power plants and so on.",
 		de: "Es konsumiert am liebsten Elektrizität. Gelegentlich sieht man es in der Nähe von Kraftwerken."
 	},
-
-	thirdParty: {
-		cardmarket: 293397,
-		tcgplayer: 124054
-	}
+	
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293397,
+				tcgplayer: 124054
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293397,
+				tcgplayer: 124054
+			}
+		},
+	]
 }
 
 export default card

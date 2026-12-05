@@ -75,10 +75,22 @@ const card: Card = {
 		de: "Eine Lebensform, deren Ursprung ungeklärt ist. Man sagt, es setzt Kreideschrei oder plötzlich Finale ein."
 	},
 
-	thirdParty: {
-		cardmarket: 293395,
-		tcgplayer: 124052
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293395,
+				tcgplayer: 124052
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293395,
+				tcgplayer: 124052
+			}
+		},
+	]
 }
 
 export default card
