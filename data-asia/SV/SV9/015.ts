@@ -26,25 +26,23 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "ころがりタックル",
 			'zh-tw': "滾動衝撞",
 			'zh-cn': "滾動衝撞"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Colorless", "Colorless"]
 	}, {
-		cost: ["Fire", "Fire", "Colorless"],
-
 		name: {
 			ja: "ほのお",
 			'zh-tw': "火焰",
 			'zh-cn': "火焰"
 		},
 
-		damage: 50
+		damage: 50,
+		cost: ["Fire", "Fire", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -52,18 +50,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807602,
 				tcgplayer: 614866,
+				cardtrader: 314962,
 			},
 		},
-	],
-
-	retreat: 2,
-	regulationMark: "I"
+	]
 }
 
 export default card

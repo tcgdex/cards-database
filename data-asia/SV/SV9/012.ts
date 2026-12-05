@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 160,
 	types: ["Grass"],
 
+	evolveFrom: {
+		ja: "ニャローテ"
+	},
+
 	description: {
 		ja: "浮いているように 見える 花は マント裏の 毛の 反射で 茎を カモフラージュしているのだ。",
 		'zh-tw': "看似浮在空中的花， 是牠利用斗蓬內側的毛的反射 將莖隱藏後呈現出的假象。",
@@ -42,21 +46,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "ライジングブルーム",
 			'zh-tw': "上升綻放",
 			'zh-cn': "上升綻放"
 		},
 
-		damage: "90+",
-
 		effect: {
 			ja: "相手のバトルポケモンが「ポケモンex」なら、90ダメージ追加。",
 			'zh-tw': "若對手的戰鬥寶可夢為「寶可夢【ex】」，則增加90點傷害。",
 			'zh-cn': "若對手的戰鬥寶可夢為「寶可夢【ex】」，則增加90點傷害。"
-		}
+		},
+
+		damage: "90+",
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -64,18 +67,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807599,
 				tcgplayer: 614863,
+				cardtrader: 317073,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card

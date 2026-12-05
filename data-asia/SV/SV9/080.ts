@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "クイックドロー",
 			'zh-tw': "快速抽出",
 			'zh-cn': "快速抽出"
 		},
 
-		damage: 10,
-
 		effect: {
 			ja: "自分の山札を1枚引く。",
 			'zh-tw': "從自己的牌庫抽出1張卡。",
 			'zh-cn': "從自己的牌庫抽出1張卡。"
-		}
+		},
+
+		damage: 10,
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -53,18 +52,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807667,
 				tcgplayer: 614931,
+				cardtrader: 318152,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

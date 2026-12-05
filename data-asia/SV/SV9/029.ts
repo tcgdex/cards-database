@@ -26,15 +26,14 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Lightning", "Colorless"],
-
 		name: {
 			ja: "プチでんき",
 			'zh-tw': "小電氣",
 			'zh-cn': "小電氣"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Lightning", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -42,18 +41,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807616,
 				tcgplayer: 614880,
+				cardtrader: 314961,
 			},
 		},
-	],
-
-	retreat: 2,
-	regulationMark: "I"
+	]
 }
 
 export default card

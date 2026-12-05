@@ -9,37 +9,41 @@ const card: Card = {
 	},
 
 	illustrator: "5ban Graphics",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [982],
 	hp: 270,
 	types: ["Colorless"],
+
+	evolveFrom: {
+		ja: "ノコッチ"
+	},
+
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "ぎゃっきょうテール"
 		},
 
-		damage: "60×",
-
 		effect: {
 			ja: "相手の場の「ポケモンex」の数×60ダメージ。"
-		}
-	}, {
-		cost: ["Colorless", "Colorless", "Colorless"],
+		},
 
+		damage: "60×",
+		cost: ["Colorless"]
+	}, {
 		name: {
 			ja: "ドリルブレイク"
 		},
 
-		damage: 150,
-
 		effect: {
 			ja: "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。"
-		}
+		},
+
+		damage: 150,
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -47,17 +51,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 3,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807707,
 				tcgplayer: 614996,
+				cardtrader: 318632,
 			},
 		},
-	],
-
-	retreat: 3
+	]
 }
 
 export default card

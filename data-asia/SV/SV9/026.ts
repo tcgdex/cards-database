@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "チェインボルト",
 			'zh-tw': "連鎖伏特",
 			'zh-cn': "連鎖伏特"
 		},
 
-		damage: "20+",
-
 		effect: {
-			ja: "自分の「ナンジャモのポケモン」全員についているエネルギーの数×20ダメージ追加。",
+			ja: "自分の「ナンジャモのポケモン」全員についている{L}エネルギーの数×20ダメージ追加。",
 			'zh-tw': "增加自己的所有「奇樹的寶可夢」身上附加的【雷】能量的數量×20點傷害。",
 			'zh-cn': "增加自己的所有「奇樹的寶可夢」身上附加的【雷】能量的數量×20點傷害。"
-		}
+		},
+
+		damage: "20+",
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -48,18 +47,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807613,
 				tcgplayer: 614877,
+				cardtrader: 317082,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card

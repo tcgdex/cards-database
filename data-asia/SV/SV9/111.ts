@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "sowsow",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [714],
 	hp: 60,
@@ -22,17 +22,16 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "クイックドロー"
 		},
 
-		damage: 10,
-
 		effect: {
 			ja: "自分の山札を1枚引く。"
-		}
+		},
+
+		damage: 10,
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -42,20 +41,22 @@ const card: Card = {
 
 	resistances: [{
 		type: "Fighting",
-		value: "－30"
+		value: "-30"
 	}],
 
+	retreat: 1,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807698,
 				tcgplayer: 614987,
+				cardtrader: 318625,
 			},
 		},
 	],
-
-	retreat: 1,
 }
 
 export default card

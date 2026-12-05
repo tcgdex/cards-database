@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "はなまねき",
 			'zh-tw': "招花",
@@ -38,23 +36,23 @@ const card: Card = {
 			ja: "自分の山札からたねポケモンの「リーリエのポケモン」を好きなだけ選び、ベンチに出す。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇任意數量的【基礎】寶可夢的「莉莉艾的寶可夢」，放置於備戰區。並且重洗牌庫。",
 			'zh-cn': "從自己的牌庫選擇任意數量的【基礎】寶可夢的「莉莉艾的寶可夢」，放置於備戰區。並且重洗牌庫。"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Psychic"],
-
 		name: {
 			ja: "ぱっときえる",
 			'zh-tw': "憑空消失",
 			'zh-cn': "憑空消失"
 		},
 
-		damage: 30,
-
 		effect: {
 			ja: "このポケモンと、ついているすべてのカードを、手札にもどす。",
 			'zh-tw': "將這隻寶可夢與附加的卡，全部放回手牌。",
 			'zh-cn': "將這隻寶可夢與附加的卡，全部放回手牌。"
-		}
+		},
+
+		damage: 30,
+		cost: ["Psychic"]
 	}],
 
 	weaknesses: [{
@@ -62,18 +60,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807630,
 				tcgplayer: 614894,
+				cardtrader: 314966,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card
