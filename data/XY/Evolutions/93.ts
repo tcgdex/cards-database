@@ -16,10 +16,22 @@ const card: Card = {
 	set: Set,
 	energyType: "Normal",
 
-	thirdParty: {
-		cardmarket: 293455,
-		tcgplayer: 124106
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293455,
+				tcgplayer: 124106
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293455,
+				tcgplayer: 124106
+			}
+		},
+	]
 }
 
 export default card

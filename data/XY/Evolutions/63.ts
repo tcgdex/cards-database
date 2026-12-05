@@ -97,11 +97,23 @@ const card: Card = {
 		en: "Its adorable appearance makes it popular as a pet. However, it is rare and difficult to find.",
 		de: "Sein possierliches Aussehen macht es zu einem beliebten Haustier. Es ist jedoch sehr selten und schwer zu finden."
 	},
-
-	thirdParty: {
-		cardmarket: 293416,
-		tcgplayer: 124076
-	}
+	
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 293416,
+				tcgplayer: 124076
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293416,
+				tcgplayer: 124076
+			}
+		},
+	]
 }
 
 export default card

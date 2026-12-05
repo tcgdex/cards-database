@@ -84,10 +84,22 @@ const card: Card = {
 		de: "Unter seinem hellblauen Pelz liegt eine dicke und feste Haut. Es ist bei frostigen -40 °C noch aktiv."
 	},
 
-	thirdParty: {
-		cardmarket: 293385,
-		tcgplayer: 124041
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293385,
+				tcgplayer: 124041
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293385,
+				tcgplayer: 124041
+			}
+		},
+	]
 }
 
 export default card

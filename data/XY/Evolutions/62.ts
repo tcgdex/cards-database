@@ -79,10 +79,22 @@ const card: Card = {
 		de: "Der Geist eines Profi-Boxers hat dieses Pokémon inspiriert. Seine Faustschläge sind schneller als ein Hochgeschwindigkeitszug."
 	},
 
-	thirdParty: {
-		cardmarket: 293415,
-		tcgplayer: 124075
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 293415,
+				tcgplayer: 124075
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293415,
+				tcgplayer: 124075
+			}
+		},
+	]
 }
 
 export default card

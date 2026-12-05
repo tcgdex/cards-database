@@ -91,10 +91,22 @@ const card: Card = {
 		de: "Viele Experten bezweifeln die Existenz dieses Pokémon. Nur wenige Personen haben es gesehen."
 	},
 
-	thirdParty: {
-		cardmarket: 450038,
-		tcgplayer: 124066
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 450038,
+				tcgplayer: 124066
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 450038,
+				tcgplayer: 124066
+			}
+		},
+	]
 }
 
 export default card

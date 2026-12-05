@@ -97,10 +97,22 @@ const card: Card = {
 		de: "Es schlägt im Kampf mit seinem Schwanz nach seinen Gegnern. Anschließend zerfetzt es die Gegner mit seinen scharfen Klauen."
 	},
 
-	thirdParty: {
-		cardmarket: 293367,
-		tcgplayer: 124023
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293367,
+				tcgplayer: 124023
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293367,
+				tcgplayer: 124023
+			}
+		},
+	]
 }
 
 export default card

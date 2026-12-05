@@ -94,10 +94,22 @@ const card: Card = {
 		de: "Seine markigen Arme können innerhalb von nur zwei Sekunden 1 000 Schläge verteilen."
 	},
 
-	thirdParty: {
-		cardmarket: 293413,
-		tcgplayer: 124072
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 293413,
+				tcgplayer: 124072
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293413,
+				tcgplayer: 124072
+			}
+		},
+	]
 }
 
 export default card

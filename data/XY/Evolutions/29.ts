@@ -100,11 +100,23 @@ const card: Card = {
 		en: "Its body is covered with a pure white fur. The colder the weather, the more active it becomes.",
 		de: "Sein Körper ist mit reinem, weißem Fell überzogen. Je kälter es wird, desto aktiver wird dieses Pokémon."
 	},
-
-	thirdParty: {
-		cardmarket: 293386,
-		tcgplayer: 124042
-	}
+	
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293386,
+				tcgplayer: 124042
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293386,
+				tcgplayer: 124042
+			}
+		},
+	]
 }
 
 export default card
