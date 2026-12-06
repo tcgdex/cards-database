@@ -21,7 +21,17 @@ const card: Card = {
 	},
 
 	trainerType: "Tool",
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816713,
+				tcgplayer: 623306,
+				cardtrader: 322066,
+			},
+		},
+	]
 }
 
 export default card

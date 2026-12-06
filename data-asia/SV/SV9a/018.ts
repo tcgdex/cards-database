@@ -26,15 +26,14 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Fire"],
-
 		name: {
 			ja: "ひをはく",
 			'zh-tw': "吐火",
 			'zh-cn': "吐火"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Fire"]
 	}],
 
 	weaknesses: [{
@@ -43,7 +42,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816671,
+				tcgplayer: 623264,
+				cardtrader: 322055,
+			},
+		},
+	]
 }
 
 export default card

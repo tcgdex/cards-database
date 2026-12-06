@@ -11,11 +11,15 @@ const card: Card = {
 	},
 
 	illustrator: "GIDORA",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [157],
 	hp: 170,
 	types: ["Fire"],
+
+	evolveFrom: {
+		ja: "ヒビキのマグマラシ"
+	},
 
 	description: {
 		ja: "燃えさかる 体毛を こすり合わせ 爆風を 起こして 攻撃する 大技を 隠し持っている。",
@@ -26,31 +30,29 @@ const card: Card = {
 	stage: "Stage2",
 
 	attacks: [{
-		cost: ["Fire"],
-
 		name: {
 			ja: "バディブラスト",
 			'zh-tw': "拍檔爆破",
 			'zh-cn': "拍檔爆破"
 		},
 
-		damage: "40+",
-
 		effect: {
 			ja: "自分のトラッシュにある「ヒビキの冒険」の枚数×60ダメージ追加。",
 			'zh-tw': "增加自己的棄牌區的「阿響的冒險」的張數×60點傷害。",
 			'zh-cn': "增加自己的棄牌區的「阿響的冒險」的張數×60點傷害。"
-		}
-	}, {
-		cost: ["Fire", "Fire", "Colorless"],
+		},
 
+		damage: "40+",
+		cost: ["Fire"]
+	}, {
 		name: {
 			ja: "ばくねつほう",
 			'zh-tw': "爆熱炮",
 			'zh-cn': "爆熱炮"
 		},
 
-		damage: 160
+		damage: 160,
+		cost: ["Fire", "Fire", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +61,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816723,
+				tcgplayer: 623318,
+				cardtrader: 325647,
+			},
+		},
+	]
 }
 
 export default card

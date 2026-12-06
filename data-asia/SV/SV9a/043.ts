@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 100,
 	types: ["Fighting"],
 
+	evolveFrom: {
+		ja: "シロナのフカマル"
+	},
+
 	description: {
 		ja: "まれに 脱皮し ウロコが 剥げる。 その成分が 含まれる 薬は 疲れた 体を ギンギンにする。",
 		'zh-tw': "偶爾脫皮，鱗片會脫落。 含有其成分的藥可以 讓疲勞的身體活力四射。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fighting"],
-
 		name: {
 			ja: "リューノスライス",
 			'zh-tw': "龍切",
 			'zh-cn': "龍切"
 		},
 
-		damage: 40
+		damage: 40,
+		cost: ["Fighting"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +62,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816696,
+				tcgplayer: 623289,
+				cardtrader: 322063,
+			},
+		},
+	]
 }
 
 export default card

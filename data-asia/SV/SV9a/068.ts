@@ -11,11 +11,15 @@ const card: Card = {
 	},
 
 	illustrator: "Jerky",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [1019],
 	hp: 170,
 	types: ["Grass"],
+
+	evolveFrom: {
+		ja: "カミッチュ"
+	},
 
 	description: {
 		ja: "７匹の オロチュが 蜜飴で 作った りんごのなかで 暮らす。 真ん中の オロチュが 司令塔。",
@@ -26,8 +30,6 @@ const card: Card = {
 	stage: "Stage2",
 
 	attacks: [{
-		cost: ["Grass"],
-
 		name: {
 			ja: "オロチブレス",
 			'zh-tw': "大蛇吐息",
@@ -35,20 +37,20 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の手札から「基本エネルギー」を6枚トラッシュし、相手のバトルポケモンをきぜつさせる。6枚トラッシュできないなら、このワザは失敗。",
+			ja: "自分の手札から「基本{G}エネルギー」を6枚トラッシュし、相手のバトルポケモンをきぜつさせる。6枚トラッシュできないなら、このワザは失敗。",
 			'zh-tw': "從自己的手牌將6張「基本【草】能量」卡丟棄，將對手的戰鬥寶可夢【昏厥】。若無法丟棄6張，則這個招式失敗。",
 			'zh-cn': "從自己的手牌將6張「基本【草】能量」卡丟棄，將對手的戰鬥寶可夢【昏厥】。若無法丟棄6張，則這個招式失敗。"
-		}
+		},
+		cost: ["Grass"]
 	}, {
-		cost: ["Grass", "Colorless", "Colorless"],
-
 		name: {
 			ja: "ウィップスマッシュ",
 			'zh-tw': "鞭打粉碎",
 			'zh-cn': "鞭打粉碎"
 		},
 
-		damage: 140
+		damage: 140,
+		cost: ["Grass", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -57,7 +59,17 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816721,
+				tcgplayer: 623316,
+				cardtrader: 324272,
+			},
+		},
+	]
 }
 
 export default card

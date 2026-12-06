@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "ほのおかぐら",
 			'zh-tw': "火之神樂",
@@ -35,26 +33,26 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の山札から「基本エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
+			ja: "自分の山札から「基本{R}エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇1張「基本【火】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。",
 			'zh-cn': "從自己的牌庫選擇1張「基本【火】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Fire", "Fire", "Colorless"],
-
 		name: {
 			ja: "やきこがす",
 			'zh-tw': "灼燒",
 			'zh-cn': "灼燒"
 		},
 
-		damage: 80,
-
 		effect: {
 			ja: "相手のバトルポケモンをやけどにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【灼傷】。",
 			'zh-cn': "將對手的戰鬥寶可夢【灼傷】。"
-		}
+		},
+
+		damage: 80,
+		cost: ["Fire", "Fire", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -63,7 +61,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816674,
+				tcgplayer: 623267,
+				cardtrader: 322787,
+			},
+		},
+	]
 }
 
 export default card
