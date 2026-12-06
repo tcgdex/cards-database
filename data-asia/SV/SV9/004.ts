@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Grass"],
-
 		name: {
 			ja: "きゅうけつ",
 			'zh-tw': "吸血",
 			'zh-cn': "吸血"
 		},
 
-		damage: 10,
-
 		effect: {
 			ja: "相手のバトルポケモンに与えたダメージぶん、このポケモンのHPを回復する。",
 			'zh-tw': "將這隻寶可夢恢復對對手的戰鬥寶可夢造成的傷害相同數值的HP。",
 			'zh-cn': "將這隻寶可夢恢復對對手的戰鬥寶可夢造成的傷害相同數值的HP。"
-		}
+		},
+
+		damage: 10,
+		cost: ["Grass"]
 	}],
 
 	weaknesses: [{
@@ -48,18 +47,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807591,
 				tcgplayer: 614855,
+				cardtrader: 318124,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

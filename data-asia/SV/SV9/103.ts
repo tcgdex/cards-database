@@ -9,11 +9,15 @@ const card: Card = {
 	},
 
 	illustrator: "Katsunori Sato",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [321],
 	hp: 240,
 	types: ["Water"],
+
+	evolveFrom: {
+		ja: "ホエルコ"
+	},
 
 	description: {
 		ja: "とにかく どでかいので 人気。 ホエルオーウォッチングは 各地で 人気の 観光プラン なのだ。"
@@ -22,17 +26,16 @@ const card: Card = {
 	stage: "Stage1",
 
 	attacks: [{
-		cost: ["Colorless", "Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "ハイドロポンプ"
 		},
 
-		damage: "10＋",
-
 		effect: {
-			ja: "このポケモンについているエネルギーの数×50ダメージ追加。"
-		}
+			ja: "このポケモンについている{W}エネルギーの数×50ダメージ追加。"
+		},
+
+		damage: "10+",
+		cost: ["Colorless", "Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -40,17 +43,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 4,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807690,
 				tcgplayer: 614979,
+				cardtrader: 317155,
 			},
 		},
 	],
-
-	retreat: 4,
 }
 
 export default card

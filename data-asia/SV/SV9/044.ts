@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "なかまをよぶ",
 			'zh-tw': "呼朋引伴",
@@ -38,17 +36,17 @@ const card: Card = {
 			ja: "自分の山札からたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇最多2張【基礎】寶可夢卡，放置於備戰區。並且重洗牌庫。",
 			'zh-cn': "從自己的牌庫選擇最多2張【基礎】寶可夢卡，放置於備戰區。並且重洗牌庫。"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Fighting"],
-
 		name: {
 			ja: "つきたおし",
 			'zh-tw': "撞倒",
 			'zh-cn': "撞倒"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Fighting"]
 	}],
 
 	weaknesses: [{
@@ -56,18 +54,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807631,
 				tcgplayer: 614895,
+				cardtrader: 317090,
 			},
 		},
 	],
-
-	retreat: 2,
-	regulationMark: "I",
 }
 
 export default card

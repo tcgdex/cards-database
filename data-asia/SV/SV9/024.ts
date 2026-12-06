@@ -26,15 +26,14 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "なみのり",
 			'zh-tw': "衝浪",
 			'zh-cn': "衝浪"
 		},
 
-		damage: 60
+		damage: 60,
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -42,18 +41,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 3,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807611,
 				tcgplayer: 614875,
+				cardtrader: 317080,
 			},
 		},
 	],
-
-	retreat: 3,
-	regulationMark: "I",
 }
 
 export default card

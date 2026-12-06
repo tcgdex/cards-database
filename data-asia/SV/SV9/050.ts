@@ -26,31 +26,29 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "どつく",
 			'zh-tw': "推擊",
 			'zh-cn': "推擊"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "きあいづき",
 			'zh-tw': "真氣突刺",
 			'zh-cn': "真氣突刺"
 		},
 
-		damage: 50,
-
 		effect: {
 			ja: "コインを1回投げウラなら、このワザは失敗。",
 			'zh-tw': "擲1次硬幣若為反面，則這個招式失敗。",
 			'zh-cn': "擲1次硬幣若為反面，則這個招式失敗。"
-		}
+		},
+
+		damage: 50,
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -58,18 +56,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807637,
 				tcgplayer: 614901,
+				cardtrader: 318137,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

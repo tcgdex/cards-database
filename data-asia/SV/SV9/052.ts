@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 120,
 	types: ["Fighting"],
 
+	evolveFrom: {
+		ja: "イワンコ"
+	},
+
 	description: {
 		ja: "鋭い ツメや キバで 獲物を 襲う。 信頼する トレーナーの 指示には 忠実に 従う。",
 		'zh-tw': "會用尖牙和利爪襲擊獵物。 只要是信賴的訓練家下的 指令，牠都會忠實地聽從。",
@@ -42,21 +46,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "クラッチファング",
 			'zh-tw': "抓擊獠牙",
 			'zh-cn': "抓擊獠牙"
 		},
 
-		damage: "40+",
-
 		effect: {
 			ja: "相手のバトルポケモンにのっているダメカンの数×40ダメージ追加。",
 			'zh-tw': "增加對手的戰鬥寶可夢身上放置的傷害指示物的數量×40點傷害。",
 			'zh-cn': "增加對手的戰鬥寶可夢身上放置的傷害指示物的數量×40點傷害。"
-		}
+		},
+
+		damage: "40+",
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -64,18 +67,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807639,
 				tcgplayer: 614903,
+				cardtrader: 317096,
 			},
 		},
 	],
-
-	retreat: 2,
-	regulationMark: "I",
 }
 
 export default card

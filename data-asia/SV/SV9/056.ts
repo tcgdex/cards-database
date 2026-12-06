@@ -26,25 +26,23 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "たいあたり",
 			'zh-tw': "撞擊",
 			'zh-cn': "撞擊"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Darkness", "Colorless"],
-
 		name: {
 			ja: "ガスでつつむ",
 			'zh-tw': "瓦斯包圍",
 			'zh-cn': "瓦斯包圍"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Darkness", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -52,18 +50,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807643,
 				tcgplayer: 614907,
+				cardtrader: 318141,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card
