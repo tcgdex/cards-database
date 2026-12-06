@@ -69,10 +69,22 @@ const card: Card = {
 		de: "In seiner Jugend hat es sechs hinreißende Schweife. Während es wächst, kommen noch weitere neue Schweife hinzu."
 	},
 
-	thirdParty: {
-		cardmarket: 293370,
-		tcgplayer: 124027
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293370,
+				tcgplayer: 124027
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293370,
+				tcgplayer: 124027
+			}
+		},
+	]
 }
 
 export default card

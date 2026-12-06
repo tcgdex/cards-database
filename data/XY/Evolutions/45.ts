@@ -103,10 +103,22 @@ const card: Card = {
 		de: "Seine steinharte Haut und sein ausgeprägtes Horn sind seine Markenzeichen. Achte auf das Horn, denn es enthält Gift."
 	},
 
-	thirdParty: {
-		cardmarket: 293400,
-		tcgplayer: 124058
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 293400,
+				tcgplayer: 124058
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293400,
+				tcgplayer: 124058
+			}
+		},
+	]
 }
 
 export default card
