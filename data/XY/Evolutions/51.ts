@@ -102,10 +102,7 @@ const card: Card = {
 		},
 		{
 			type: 'holo',
-			foil: 'cracked-ice',
-			thirdParty: {
-
-			}
+			foil: 'cracked-ice'
 		},
 		{
 			type: 'reverse',
