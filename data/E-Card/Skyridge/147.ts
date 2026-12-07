@@ -90,14 +90,14 @@ const card: Card = {
 			type: 'holo',
 			thirdParty: {
 				tcgplayer: 84485,
-				cardmarket: 275264
+				cardmarket: 275405
 			},
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 84485,
-				cardmarket: 275264
+				cardmarket: 275405
 			},
 		},
 		{
@@ -105,7 +105,8 @@ const card: Card = {
 			foil: 'cracked-ice',
 			size: 'jumbo',
 			thirdParty: {
-				tcgplayer: 210852
+				tcgplayer: 210852,
+				cardmarket: 362906
 			}
 		}
 	],

@@ -107,7 +107,8 @@ const card: Card = {
 			foil: 'cracked-ice',
 			size: 'jumbo',
 			thirdParty: {
-				tcgplayer: 210851
+				tcgplayer: 210851,
+				cardmarket: 362905
 			}
 		}
 	],
