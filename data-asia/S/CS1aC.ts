@@ -4,7 +4,7 @@ import serie from '../S'
 const set: Set = {
 	id: 'CS1aC',
 	name: {
-		'zh-cn': '横空出世 赫',
+		'zh-cn': '极巨争锋 雷',
 	},
 
 	serie: serie,
