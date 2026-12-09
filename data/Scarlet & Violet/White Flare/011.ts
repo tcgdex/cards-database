@@ -74,7 +74,7 @@ const card: Card = {
 			type: "reverse",
 			foil: "pokeball",
 			thirdParty: {
-				cardmarket: 836511,
+				cardmarket: 836512,
 				tcgplayer: 642371
 			}
 		},
@@ -82,7 +82,7 @@ const card: Card = {
 			type: "reverse",
 			foil: "masterball",
 			thirdParty: {
-				cardmarket: 836512,
+				cardmarket: 836511,
 				tcgplayer: 642299
 			}
 		},
