@@ -177,7 +177,7 @@ if (cluster.isPrimary) {
 	})
 
 	server.get('/', (_, res) => {
-		res.redirect('https://www.tcgdex.dev/?ref=api.tcgdex.net')
+		res.redirect('https://tcgdex.dev/?ref=api.tcgdex.net')
 	})
 
 	// simple endpoint for monitoring
