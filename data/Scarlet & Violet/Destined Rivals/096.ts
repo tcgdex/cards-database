@@ -122,6 +122,8 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			foil: "cosmos",
+			stamp: ["pokemon-center"],
 			thirdParty: {
 				cardmarket: 828209,
 			}
