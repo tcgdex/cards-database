@@ -71,6 +71,15 @@ const card: Card = {
 		en: "Current studies show it can evolve into an incredible eight different species of Pokémon.",
 		de: "Sein instabiles Erbmaterial ermöglicht es ihm, sich zu verschiedenen Pokémon zu entwickeln."
 	},
+	
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				tcgplayer: 197811
+			}
+		}
+	]
 }
 
 export default card
