@@ -125,7 +125,7 @@ if (cluster.isPrimary) {
 	const server = express()
 
 	// Route logging / Error logging for debugging
-	server.use((req, res, next) => {
+	server.use(function logger(req, res, next) {
 		const now = new Date()
 		//                   Date of request              User-Agent 32 first chars                                     request Method
 		const prefix = `\x1b[2m${now.toISOString()}\x1b[22m ${req.headers['user-agent']?.slice(0, 32).padEnd(32)} ${req.method.toUpperCase().padEnd(7)}`
@@ -158,7 +158,7 @@ if (cluster.isPrimary) {
 	})
 
 	// Set CORS global headers
-	server.use((req, res, next) => {
+	server.use(function fixer(req, res, next) {
 		res
 			.setHeader('Access-Control-Allow-Origin', '*')
 			.setHeader('Access-Control-Allow-Methods', 'GET,POST,OPTIONS')
