@@ -1,5 +1,8 @@
 import { objectGet, objectKeys, objectLoop, objectSize } from '@dzeio/object-util'
+import { trace as otelTrace, type Span } from '@opentelemetry/api'
 import { isNull } from '../../util'
+
+const tracer = otelTrace.getTracer("query-filter")
 
 interface QueryRootFilters<Obj extends object> {
 	/**
@@ -198,6 +201,7 @@ interface FilterResult<T extends object> {
  * @returns the filtered/ordered/paginated {@link data}
  */
 export function executeQuery<T extends object = Record<string, unknown>>(data: Array<T>, query: Query<T>, options?: { debug?: boolean }): FilterResult<T> {
+	const span = tracer.startSpan('executeFilter')
 	if (options?.debug) {
 		console.log('Query', query)
 	}
@@ -290,6 +294,8 @@ export function executeQuery<T extends object = Record<string, unknown>>(data: A
 		console.log('postLimit', filtered)
 	}
 
+	span.end()
+
 	return {
 		data: filtered,
 		rows: filtered.length,
@@ -350,7 +356,7 @@ function filterValue<T extends AllowedValues>(value: unknown, query: QueryValues
 	// loop through each keys of the query
 	// eslint-disable-next-line arrow-body-style
 	return objectLoop(query as any, (querySubValue: unknown, queryKey: string) => {
-		return filterItem(value, {[queryKey]: querySubValue } as QueryValues<T>)
+		return filterItem(value, { [queryKey]: querySubValue } as QueryValues<T>)
 	})
 }
 
