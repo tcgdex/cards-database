@@ -84,7 +84,7 @@ const card: Card = {
 	},
 
 	thirdParty: {
-		cardmarket: 678788
+		cardmarket: 289696
 	}
 }
 

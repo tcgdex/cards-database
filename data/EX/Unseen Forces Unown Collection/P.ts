@@ -70,7 +70,7 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 90183,
-				cardmarket: 276639
+				cardmarket: 276633
 			}
 		}
 	]
