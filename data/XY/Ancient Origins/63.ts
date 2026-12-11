@@ -84,10 +84,26 @@ const card: Card = {
 		en: "Thanks to its unstable genetic makeup, this special Pokémon conceals many different possible evolutions.",
 	},
 
-	thirdParty: {
-		cardmarket: 284244,
-		tcgplayer: 101485
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 284244,
+				tcgplayer: 101485
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				tcgplayer: 101485
+			}
+		},
+		{
+			type: 'normal',
+			stamp: ['build-a-bear']
+		},
+	],
+	
 }
 
 export default card
