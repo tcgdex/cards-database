@@ -54,11 +54,24 @@ const card: Card = {
 		en: "Current studies show it can evolve into an incredible eight different species of Pokémon.",
 		de: "Nach derzeitigem Forschungsstand kann es sich zu acht verschiedenen Pokémon entwickeln."
 	},
+	
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 396647,
+				tcgplayer: 197694
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 396647,
+				tcgplayer: 197694
+			}
+		}
+	]
 
-	thirdParty: {
-		cardmarket: 396647,
-		tcgplayer: 197694
-	}
 }
 
 export default card

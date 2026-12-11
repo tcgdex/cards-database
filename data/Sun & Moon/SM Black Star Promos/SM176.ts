@@ -104,6 +104,13 @@ const card: Card = {
 				cardmarket: 369353,
 				tcgplayer: 183562
 			}
+		},
+		{
+			type: "holo",
+			size: "jumbo",
+			thirdParty: {
+				tcgplayer: 211439
+			}
 		}
 	],
 }
