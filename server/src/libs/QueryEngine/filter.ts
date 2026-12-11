@@ -1,5 +1,5 @@
 import { objectGet, objectKeys, objectLoop, objectSize } from '@dzeio/object-util'
-import { trace as otelTrace, type Span } from '@opentelemetry/api'
+import { trace as otelTrace } from '@opentelemetry/api'
 import { isNull } from '../../util'
 
 const tracer = otelTrace.getTracer("query-filter")
