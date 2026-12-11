@@ -92,7 +92,7 @@ const card: Card = {
 		{
 			type: 'reverse',
 			foil: 'crosshatch',
-			stamp: ['city-chapionships', 'staff'],
+			stamp: ['city-championships', 'staff'],
 			thirdParty: {
 				tcgplayer: 232886
 			}
