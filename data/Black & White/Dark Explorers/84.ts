@@ -82,7 +82,7 @@ const card: Card = {
 		},
 		{
 			type: 'reverse',
-			foil: 'crosshatch'
+			foil: 'crosshatch',
 			stamp: ['city-championships'],
 			thirdParty: {
 				cardmarket: 449458,
