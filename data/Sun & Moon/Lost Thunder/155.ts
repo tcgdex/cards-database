@@ -78,6 +78,7 @@ const card: Card = {
 		{
 			type: 'holo',
 			foil: 'cracked-ice'
+		}
 	],
 	
 }

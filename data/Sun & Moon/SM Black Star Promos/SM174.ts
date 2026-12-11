@@ -109,7 +109,7 @@ const card: Card = {
 			type: "holo",
 			size: "jumbo",
 			thirdParty: {
-				tcgplayer: 21143
+				tcgplayer: 211433
 			}
 		}
 	],
