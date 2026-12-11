@@ -83,11 +83,22 @@ const card: Card = {
 		en: "A rare Pokémon that adapts to harsh environments by taking on different evolutionary forms.",
 		de: "Ein seltenes Pokémon, das sich seiner Umgebung anpasst, indem es sich in unterschiedliche Formen entwickelt."
 	},
-
-	thirdParty: {
-		cardmarket: 281744,
-		tcgplayer: 92260
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281744,
+				tcgplayer: 92260
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				tcgplayer: 92260
+			}
+		}
+	],
+	
 }
 
 export default card
