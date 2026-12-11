@@ -85,6 +85,7 @@ const card: Card = {
 		},
 		{
 			type: "reverse",
+			foil: "firework",
 			thirdParty: {
 				cardmarket: 274768,
 				tcgplayer: 84196
@@ -99,6 +100,7 @@ const card: Card = {
 		},
 		{
 			type: "reverse",
+			foil: "firework",
 			size: 'jumbo',
 			thirdParty: {
 				cardmarket: 274768,

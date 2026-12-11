@@ -76,12 +76,14 @@ const card: Card = {
 		},
 		{
 			type: "reverse",
+			foil: "firework",
 			thirdParty: {
 				tcgplayer: 85343
 			}
 		},
 		{
 			type: "reverse",
+			foil: "firework",
 			subtype: "shifted-energy-cost",
 		}
 	]
