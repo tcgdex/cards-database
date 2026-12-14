@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "エレズン",
 		'zh-tw': "毒電嬰"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Lightning"],
 
 	description: {
+		ja: "体内の 毒袋に 溜めた 毒素を 皮膚から 分泌。 触ると ピリピリと 痺れる。",
 		'zh-tw': "會從皮膚把體內的毒囊裡儲存著的毒素分泌出來。一旦觸碰牠就會感到麻麻的。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ビンタ",
 			'zh-tw': "巴掌"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "バチバチ",
 			'zh-tw': "劈哩啪啦"
 		},
 
@@ -41,7 +45,9 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [848]
 }
 
 export default card

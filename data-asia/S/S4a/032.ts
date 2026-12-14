@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ラプラスVMAX",
 		'zh-tw': "拉普拉斯VMAX"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "キョダイポンプ",
 			'zh-tw': "超極巨高壓水泵"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーの数×30ダメージ追加。",
 			'zh-tw': "增加這隻寶可夢身上附加的【水】能量的數量×30點傷害。"
 		},
 
@@ -33,7 +36,9 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "Triple Rare",
+	dexId: [131]
 }
 
 export default card

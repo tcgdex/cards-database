@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "スイクン",
 		'zh-tw': "水君"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "一瞬で 汚く 濁った 水も 清める 力を 持つ。 北風の 生まれ変わり という。",
 		'zh-tw': "體內蘊藏著泉水般溫柔的寶可夢。會用滑行般的動作在大地上奔跑，有著淨化濁水的力量。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "スプラッシュ",
 			'zh-tw': "飛濺"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "オーロラループ",
 			'zh-tw': "極光閉環"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーを2個選び、手札にもどす。",
 			'zh-tw': "選擇2個這隻寶可夢身上附加的【水】能量，放回手牌。"
 		},
 
@@ -45,7 +50,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [245]
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ザシアン",
 		'zh-tw': "蒼響"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "かつての 得物で 武装した。 キョダイマックスポケモンも 一刀の もとに 切り捨てる。",
 		'zh-tw': "用過去使用的兵器武裝自己。即使是超極巨化寶可夢，也能以一劍將之拿下。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "エナジーストリーム",
 			'zh-tw': "能量湍流"
 		},
 
 		effect: {
+			ja: "自分のトラッシュからエネルギーを1枚選び、このポケモンにつける。",
 			'zh-tw': "從自己的棄牌區選擇1張【鋼】能量卡，附於這隻寶可夢身上。"
 		},
 
@@ -32,10 +36,12 @@ const card: Card = {
 		cost: ["Metal", "Colorless"]
 	}, {
 		name: {
+			ja: "スマッシュエッジ",
 			'zh-tw': "粉碎刀鋒"
 		},
 
 		effect: {
+			ja: "コインを1回投げウラなら、このポケモンについているエネルギーを2個選び、トラッシュする。",
 			'zh-tw': "擲1次硬幣若為反面，則選擇2個這隻寶可夢身上附加的能量，將其丟棄。"
 		},
 
@@ -54,7 +60,9 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [888]
 }
 
 export default card
