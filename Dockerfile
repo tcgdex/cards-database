@@ -53,4 +53,4 @@ COPY --chown=bun:bun --from=build /usr/src/app/server/package.json ./package.jso
 EXPOSE 3000
 
 # run it !
-CMD ["bun", "run", "start"]
+CMD ["bun", "--preload", "./node_modules/@opentelemetry/auto-instrumentations-node/dist/register.cjs", "run", "start"]

@@ -37,4 +37,4 @@ COPY --chown=bun:bun ./server/generated ./generated
 EXPOSE 3000
 
 # run it !
-CMD ["bun", "src/index.ts"]
+CMD ["bun", "--preload", "./node_modules/@opentelemetry/auto-instrumentations-node/dist/register.cjs", "src/index.ts"]
