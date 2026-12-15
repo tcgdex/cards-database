@@ -69,6 +69,16 @@ const card: Card = {
 	description: {
 		en: "Thanks to its unstable genetic makeup, this special Pokémon conceals many different possible evolutions.",
 	},
+	
+	variants: [
+		{
+			type: 'holo',
+			foil: "cosmos",
+			thirdParty: {
+				cardmarket: 279888
+			}
+		},
+	],
 }
 
 export default card
