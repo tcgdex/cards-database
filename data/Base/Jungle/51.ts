@@ -108,6 +108,10 @@ const card: Card = {
 				tcgplayer: 45154
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["d-edition-error"]
+		}
 	],
 }
 
