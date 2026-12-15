@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "バイウールーV",
 		'zh-tw': "毛毛角羊V"
 	},
 
@@ -19,20 +20,24 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "やわらかウール",
 			'zh-tw': "柔軟羊毛"
 		},
 
 		effect: {
+			ja: "このポケモンが受けるワザのダメージは「-30」される。",
 			'zh-tw': "這隻寶可夢受到招式的傷害「-30」點。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "リベンジバースト",
 			'zh-tw': "復仇暴擊"
 		},
 
 		effect: {
+			ja: "相手がすでにとったサイドの枚数×30ダメージ追加。",
 			'zh-tw': "增加對手已經獲得的獎賞卡的張數×30點傷害。"
 		},
 
@@ -46,7 +51,9 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "Double rare",
+	dexId: [832]
 }
 
 export default card

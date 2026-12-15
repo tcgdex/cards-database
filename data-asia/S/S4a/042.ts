@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カムカメ",
 		'zh-tw': "咬咬龜"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "頭の ツノは 岩の 硬さ。 ツノで 戦い ひるんだ 隙に パクリと 噛みつき 離さない。",
 		'zh-tw': "有著不管看到什麼都會咬上去的習性。這似乎是因為長門牙的時候會癢的緣故。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "かみつく",
 			'zh-tw': "咬住"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "みずでっぽう",
 			'zh-tw': "水槍"
 		},
 
@@ -41,7 +45,9 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [833]
 }
 
 export default card

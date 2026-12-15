@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "アーマーガア",
 		'zh-tw': "鋼鎧鴉"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "ガラル地方の 空では 敵なし。 黒光りする 鋼の 姿は 相手を 威圧し 恐れさせる。",
 		'zh-tw': "在伽勒爾地區的空中所向無敵。牠那黑得發亮的鋼鐵之軀有著讓敵人畏懼的威懾力。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つつく",
 			'zh-tw': "啄"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "くろがねのつばさ",
 			'zh-tw': "黑金之翼"
 		},
 
 		effect: {
+			ja: "のぞむなら、このポケモンについているエネルギーを2個選び、トラッシュする。その場合、次の相手の番、このポケモンが受けるワザのダメージは「-100」される。",
 			'zh-tw': "若希望，選擇2個這隻寶可夢身上附加的能量，將其丟棄。這個情況下，在下個對手的回合，這隻寶可夢受到招式的傷害「-100」點。"
 		},
 
@@ -50,7 +55,9 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [823]
 }
 
 export default card

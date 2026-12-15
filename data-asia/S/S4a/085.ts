@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ドラメシヤ",
 		'zh-tw': "多龍梅西亞"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "古代の 海で 暮らしていた。 ゴーストポケモンとして よみがえり かつての すみかを さまよっている。",
 		'zh-tw': "曾經棲息在古代的大海。在重生為幽靈寶可夢後，會在昔日的住處徘徊。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "でんこうせっか",
 			'zh-tw': "電光一閃"
 		},
 
 		effect: {
+			ja: "コインを1回投げオモテなら、10ダメージ追加。",
 			'zh-tw': "擲1次硬幣若為正面，則增加10點傷害。"
 		},
 
@@ -43,7 +47,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [885]
 }
 
 export default card
