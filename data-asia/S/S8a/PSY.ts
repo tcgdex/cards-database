@@ -5,12 +5,14 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "基本超エネルギー",
 		'zh-tw': "基本超能量"
 	},
 
 	category: "Energy",
 	energyType: "Special",
-	regulationMark: "G"
+	regulationMark: "G",
+	rarity: "None"
 }
 
 export default card
