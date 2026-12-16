@@ -19,6 +19,7 @@ const card: Card = {
 	illustrator: "Saboteri",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [967],
 	hp: 120,
 	types: ["Dragon"],
 	stage: "Basic",

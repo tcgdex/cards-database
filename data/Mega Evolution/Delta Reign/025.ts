@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "kodama",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [226],
 	hp: 110,
 	types: ["Water"],
 	stage: "Basic",

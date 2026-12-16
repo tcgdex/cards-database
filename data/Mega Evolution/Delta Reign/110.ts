@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Taira Akitsu",
 	rarity: "Illustration rare",
 	category: "Pokemon",
+	dexId: [905],
 	hp: 120,
 	types: ["Psychic"],
 	stage: "Basic",

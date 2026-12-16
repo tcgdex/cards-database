@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Rond",
 	rarity: "Illustration rare",
 	category: "Pokemon",
+	dexId: [686],
 	hp: 60,
 	types: ["Darkness"],
 	stage: "Basic",

@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "HYOGONOSUKE",
 	rarity: "Uncommon",
 	category: "Pokemon",
+	dexId: [492],
 	hp: 80,
 	types: ["Grass"],
 	stage: "Basic",

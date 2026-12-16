@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Rianti Hidayat",
 	rarity: "Illustration rare",
 	category: "Pokemon",
+	dexId: [466],
 	hp: 140,
 	types: ["Lightning"],
 	stage: "Stage1",

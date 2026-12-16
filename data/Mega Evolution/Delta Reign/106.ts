@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Yoshimoto Yoshimon",
 	rarity: "Illustration rare",
 	category: "Pokemon",
+	dexId: [58],
 	hp: 80,
 	types: ["Fire"],
 	stage: "Basic",

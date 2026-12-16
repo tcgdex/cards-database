@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Hideki Ishikawa",
 	rarity: "Illustration rare",
 	category: "Pokemon",
+	dexId: [133],
 	hp: 70,
 	types: ["Colorless"],
 	stage: "Basic",

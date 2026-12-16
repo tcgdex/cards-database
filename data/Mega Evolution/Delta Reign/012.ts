@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Makura Tami",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [906],
 	hp: 70,
 	types: ["Grass"],
 	stage: "Basic",

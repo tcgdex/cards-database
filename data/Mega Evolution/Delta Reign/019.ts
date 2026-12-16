@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Felicia Chen",
 	rarity: "Rare",
 	category: "Pokemon",
+	dexId: [59],
 	hp: 150,
 	types: ["Fire"],
 	stage: "Stage1",

@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Susumu Maeya",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [922],
 	hp: 90,
 	types: ["Lightning"],
 	stage: "Stage1",

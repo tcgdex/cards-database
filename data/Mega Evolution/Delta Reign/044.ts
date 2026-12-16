@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Yuta Kawazu",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [97],
 	hp: 120,
 	types: ["Psychic"],
 	stage: "Stage1",

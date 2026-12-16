@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Aliya Chen",
 	rarity: "Uncommon",
 	category: "Pokemon",
+	dexId: [930],
 	hp: 150,
 	types: ["Grass"],
 	stage: "Stage2",

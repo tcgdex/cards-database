@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Narumi Sato",
 	rarity: "Illustration rare",
 	category: "Pokemon",
+	dexId: [298],
 	hp: 30,
 	types: ["Colorless"],
 	stage: "Basic",

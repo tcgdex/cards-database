@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Shiburingaru",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [333],
 	hp: 50,
 	types: ["Colorless"],
 	stage: "Basic",

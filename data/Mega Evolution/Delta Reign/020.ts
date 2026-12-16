@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "GOSSAN",
 	rarity: "Uncommon",
 	category: "Pokemon",
+	dexId: [126],
 	hp: 90,
 	types: ["Fire"],
 	stage: "Basic",

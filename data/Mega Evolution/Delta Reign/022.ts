@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Tonji Matsuno",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [324],
 	hp: 130,
 	types: ["Fire"],
 	stage: "Basic",

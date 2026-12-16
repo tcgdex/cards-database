@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Ryuta Fuse",
 	rarity: "Rare",
 	category: "Pokemon",
+	dexId: [467],
 	hp: 140,
 	types: ["Fire"],
 	stage: "Stage1",

@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "TOMATO MARKET",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [298],
 	hp: 30,
 	types: ["Colorless"],
 	stage: "Basic",
