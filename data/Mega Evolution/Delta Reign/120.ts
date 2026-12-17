@@ -3,6 +3,7 @@ import Set from "../Delta Reign"
 
 const card: Card = {
 	set: Set,
+	dexId: [746],
 
 	name: {
 		en: "Wishiwashi ex",
