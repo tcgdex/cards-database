@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Takeshi Nakamura",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [631],
 	hp: 110,
 	types: ["Fire"],
 	stage: "Basic",

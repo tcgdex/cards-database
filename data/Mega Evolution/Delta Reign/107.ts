@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Taiga Kasai",
 	rarity: "Illustration rare",
 	category: "Pokemon",
+	dexId: [467],
 	hp: 140,
 	types: ["Fire"],
 	stage: "Stage1",

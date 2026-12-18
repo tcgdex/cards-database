@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "REND",
 	rarity: "Illustration rare",
 	category: "Pokemon",
+	dexId: [284],
 	hp: 110,
 	types: ["Grass"],
 	stage: "Stage1",

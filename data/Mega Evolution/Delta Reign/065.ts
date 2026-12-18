@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Souichirou Gunjima",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [510],
 	hp: 110,
 	types: ["Darkness"],
 	stage: "Stage1",

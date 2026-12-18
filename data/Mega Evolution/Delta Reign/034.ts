@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Yukiko Baba",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [479],
 	hp: 80,
 	types: ["Lightning"],
 	stage: "Basic",

@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Kazuki Minami",
 	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [384],
 	hp: 280,
 	types: ["Colorless"],
 	stage: "Basic",

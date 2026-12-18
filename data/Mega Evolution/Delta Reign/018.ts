@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Teeziro",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [58],
 	hp: 80,
 	types: ["Fire"],
 	stage: "Basic",

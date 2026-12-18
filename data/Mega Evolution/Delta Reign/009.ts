@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "AKIRA EGAWA",
 	rarity: "Uncommon",
 	category: "Pokemon",
+	dexId: [640],
 	hp: 120,
 	types: ["Grass"],
 	stage: "Basic",

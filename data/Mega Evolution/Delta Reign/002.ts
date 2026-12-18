@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Gemi",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [283],
 	hp: 50,
 	types: ["Grass"],
 	stage: "Basic",

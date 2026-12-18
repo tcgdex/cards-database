@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "takuyoa",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [384],
 	hp: 280,
 	types: ["Colorless"],
 	stage: "Basic",

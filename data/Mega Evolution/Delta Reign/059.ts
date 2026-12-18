@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "UKUMO uiti",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [168],
 	hp: 100,
 	types: ["Darkness"],
 	stage: "Stage1",

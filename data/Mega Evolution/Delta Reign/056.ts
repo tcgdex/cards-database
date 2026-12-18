@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Jiro Sasumo",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [30],
 	hp: 90,
 	types: ["Darkness"],
 	stage: "Stage1",

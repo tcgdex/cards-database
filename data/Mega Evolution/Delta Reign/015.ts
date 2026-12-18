@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Kanami Ogata",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [928],
 	hp: 60,
 	types: ["Grass"],
 	stage: "Basic",

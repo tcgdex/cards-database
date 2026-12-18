@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Satoshi Ito",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [214],
 	hp: 130,
 	types: ["Grass"],
 	stage: "Basic",
