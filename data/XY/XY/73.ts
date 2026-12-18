@@ -108,11 +108,22 @@ const card: Card = {
 		en: "Each has the ability to fool a large group of people simultaneously. They protect their lair with illusory scenery.",
 		de: "Kann auf einen Schlag große Massen von Menschen täuschen. Es kreiert Illusionen, um sein Revier zu schützen."
 	},
-
-	thirdParty: {
-		cardmarket: 281410,
-		tcgplayer: 90756
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281410,
+				tcgplayer: 90756
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281410,
+				tcgplayer: 90756
+			}
+		}
+	]
 }
 
 export default card

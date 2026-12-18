@@ -106,11 +106,22 @@ const card: Card = {
 		en: "In the fever of an exciting battle, it showers embers from the gaps between its feathers and takes to the air.",
 		de: "Die Aufregung eines harten Kampfes veranlasst es dazu, im Flug Funken aus den Zwischenräumen seines Gefieders zu sprühen."
 	},
-
-	thirdParty: {
-		cardmarket: 281365,
-		tcgplayer: 89739
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281365,
+				tcgplayer: 89739
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281365,
+				tcgplayer: 89739
+			}
+		}
+	]
 }
 
 export default card

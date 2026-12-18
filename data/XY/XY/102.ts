@@ -75,11 +75,22 @@ const card: Card = {
 		en: "It has a gutsy spirit that makes it bravely take on tough foes. It flies in search of warm climates.",
 		de: "Es ist sehr mutig und stellt sich auch starken Gegnern. Es sucht ständig nach warmen Regionen."
 	},
-
-	thirdParty: {
-		cardmarket: 281439,
-		tcgplayer: 89737
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281439,
+				tcgplayer: 89737
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281439,
+				tcgplayer: 89737
+			}
+		}
+	]
 }
 
 export default card

@@ -102,11 +102,22 @@ const card: Card = {
 		en: "It busily makes its nest with stacks of branches and roots it has cut up with its sharp incisors.",
 		de: "Emsig durchbeißt es mit seinen scharfen Vorderzähnen Wurzeln und Äste und baut daraus sein Nest."
 	},
-
-	thirdParty: {
-		cardmarket: 281444,
-		tcgplayer: 83822
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281444,
+				tcgplayer: 83822
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281444,
+				tcgplayer: 83822
+			}
+		}
+	]
 }
 
 export default card

@@ -101,11 +101,22 @@ const card: Card = {
 		en: "It is thought that Conkeldurr taught humans how to make concrete more than 2,000 years ago.",
 		de: "Man nimmt an, dass es der Menschheit vor ca. 2 000 Jahren das Betonmischen beigebracht hat."
 	},
-
-	thirdParty: {
-		cardmarket: 281404,
-		tcgplayer: 84421
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281404,
+				tcgplayer: 84421
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281404,
+				tcgplayer: 84421
+			}
+		}
+	]
 }
 
 export default card

@@ -99,11 +99,22 @@ const card: Card = {
 		en: "Emanations from its fingertips solidify the air into invisible walls that repel even harsh attacks.",
 		de: "Seine Fingerspitzen sondern etwas ab, das die Luft zu einer schützenden Wand werden lässt."
 	},
-
-	thirdParty: {
-		cardmarket: 281428,
-		tcgplayer: 87596
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281428,
+				tcgplayer: 87596
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281428,
+				tcgplayer: 87596
+			}
+		}
+	]
 }
 
 export default card

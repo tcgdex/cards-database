@@ -92,11 +92,22 @@ const card: Card = {
 		en: "After heightening its will to fight by whipping itself with its three tails, it charges at full speed.",
 		de: "Es kämpft mit vollem Einsatz, nachdem es sich mit seinen drei Schweifen auspeitschte, um sich anzustacheln."
 	},
-
-	thirdParty: {
-		cardmarket: 281437,
-		tcgplayer: 89767
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281437,
+				tcgplayer: 89767
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281437,
+				tcgplayer: 89767
+			}
+		}
+	]
 }
 
 export default card

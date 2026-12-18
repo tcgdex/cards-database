@@ -101,11 +101,22 @@ const card: Card = {
 		en: "With their powerful ears, they can heft boulders of a ton or more with ease. They can be a big help at construction sites.",
 		de: "Seine großen Ohren besitzen die Kraft, selbst Felsen, die 1 t schwer sind, mühelos hochzuheben. Es wird daher oft auf Baustellen eingesetzt."
 	},
-
-	thirdParty: {
-		cardmarket: 281449,
-		tcgplayer: 84816
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281449,
+				tcgplayer: 84816
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281449,
+				tcgplayer: 84816
+			}
+		}
+	]
 }
 
 export default card

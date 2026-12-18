@@ -101,10 +101,22 @@ const card: Card = {
 		de: "Der Panzer, der seinen Körper umgibt, bietet ihm Schutz vor Angreifern und straft direkte Angriffe postwendend mit spitzen Stacheln ab."
 	},
 
-	thirdParty: {
-		cardmarket: 281350,
-		tcgplayer: 88489
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281350,
+				tcgplayer: 88489
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281350,
+				tcgplayer: 88489
+			}
+		}
+	]
 }
 
 export default card

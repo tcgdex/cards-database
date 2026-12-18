@@ -83,11 +83,22 @@ const card: Card = {
 		en: "It hides in the darkness of caves. Its diet of gems has transformed its eyes into gemstones.",
 		de: "Es versteckt sich im Dunkeln von Höhlen. Seine Augen sind Edelsteine."
 	},
-
-	thirdParty: {
-		cardmarket: 281405,
-		tcgplayer: 88857
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281405,
+				tcgplayer: 88857
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281405,
+				tcgplayer: 88857
+			}
+		}
+	]
 }
 
 export default card

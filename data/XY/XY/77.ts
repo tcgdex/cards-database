@@ -108,11 +108,22 @@ const card: Card = {
 		en: "It wields the most compelling hypnotic powers of any Pokémon, and it forces others to do whatever it wants.",
 		de: "Unter allen Pokémon verfügt es über die stärksten hypnotischen Kräfte, mit denen es Gegner nach Belieben kontrollieren kann."
 	},
-
-	thirdParty: {
-		cardmarket: 281413,
-		tcgplayer: 87137
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281413,
+				tcgplayer: 87137
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281413,
+				tcgplayer: 87137
+			}
+		}
+	]
 }
 
 export default card

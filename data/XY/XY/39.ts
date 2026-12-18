@@ -67,11 +67,22 @@ const card: Card = {
 		en: "It secretes flexible bubbles from its chest and back. The bubbles reduce the damage it would otherwise take when attacked.",
 		de: "Es stößt aus Brust und Rücken elastische Blasen aus, mit denen es gegnerische Angriffe abfängt und so den erlittenen Schaden verringert."
 	},
-
-	thirdParty: {
-		cardmarket: 281376,
-		tcgplayer: 85567
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281376,
+				tcgplayer: 85567
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281376,
+				tcgplayer: 85567
+			}
+		}
+	]
 }
 
 export default card

@@ -90,11 +90,22 @@ const card: Card = {
 		en: "They have gentle hearts. Because they rarely fight, many have been caught. Their number has dwindled.",
 		de: "Sie sind gutmütig. Da sie selten kämpfen, wurden sie oft gefangen. Ihre Anzahl ist stark reduziert."
 	},
-
-	thirdParty: {
-		cardmarket: 281372,
-		tcgplayer: 86625
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281372,
+				tcgplayer: 86625
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281372,
+				tcgplayer: 86625
+			}
+		}
+	]
 }
 
 export default card

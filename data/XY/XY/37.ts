@@ -84,11 +84,22 @@ const card: Card = {
 		en: "The water stored inside the tuft on its head is full of nutrients. It waters plants with it using its tail.",
 		de: "Das Büschel auf seinem Kopf enthält eine sehr nahrhafte Flüssigkeit, mit der es über seinen Schweif Pflanzen wässert."
 	},
-
-	thirdParty: {
-		cardmarket: 281374,
-		tcgplayer: 87930
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281374,
+				tcgplayer: 87930
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281374,
+				tcgplayer: 87930
+			}
+		}
+	]
 }
 
 export default card

@@ -102,11 +102,22 @@ const card: Card = {
 		en: "Cloyster that live in seas with harsh tidal currents grow large, sharp spikes on their shells.",
 		de: "Austos, die im Meer mit starker Strömung leben, werden groß und entwickeln scharfe Stacheln."
 	},
-
-	thirdParty: {
-		cardmarket: 281369,
-		tcgplayer: 84375
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281369,
+				tcgplayer: 84375
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281369,
+				tcgplayer: 84375
+			}
+		}
+	]
 }
 
 export default card

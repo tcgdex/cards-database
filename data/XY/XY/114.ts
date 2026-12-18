@@ -91,11 +91,22 @@ const card: Card = {
 		en: "Trimming its fluffy fur not only makes it more elegant but also increases the swiftness of its movements.",
 		de: "Schneidet man sein Fell zurecht, wird es nicht nur schöner, sondern auch beweglicher."
 	},
-
-	thirdParty: {
-		cardmarket: 281451,
-		tcgplayer: 85586
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281451,
+				tcgplayer: 85586
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281451,
+				tcgplayer: 85586
+			}
+		}
+	]
 }
 
 export default card

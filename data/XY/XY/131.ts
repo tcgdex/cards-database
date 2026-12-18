@@ -26,11 +26,22 @@ const card: Card = {
 	},
 
 	energyType: "Special",
-
-	thirdParty: {
-		cardmarket: 281468,
-		tcgplayer: 88549
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281468,
+				tcgplayer: 88549
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281468,
+				tcgplayer: 88549
+			}
+		}
+	]
 }
 
 export default card

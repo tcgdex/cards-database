@@ -96,11 +96,22 @@ const card: Card = {
 		en: "Protected by an armor-like hide, it is capable of living in molten lava of 3,600 degrees Fahrenheit.",
 		de: "Durch seine panzerähnliche Körperhülle kann es in bis zu 2 000 °C heißer Lava leben."
 	},
-
-	thirdParty: {
-		cardmarket: 281398,
-		tcgplayer: 88736
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281398,
+				tcgplayer: 88736
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281398,
+				tcgplayer: 88736
+			}
+		}
+	]
 }
 
 export default card

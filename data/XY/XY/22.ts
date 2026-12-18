@@ -84,11 +84,22 @@ const card: Card = {
 		en: "Very intelligent, it roasts berries before eating them. It likes to help people.",
 		de: "Ein kultiviertes Pokémon, das Beeren vor dem Verzehr stets anbrät. Es bietet den Menschen gerne seine Hilfe an."
 	},
-
-	thirdParty: {
-		cardmarket: 281359,
-		tcgplayer: 87945
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281359,
+				tcgplayer: 87945
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281359,
+				tcgplayer: 87945
+			}
+		}
+	]
 }
 
 export default card

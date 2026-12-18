@@ -102,10 +102,22 @@ const card: Card = {
 		de: "Es ist so stark, dass es selbst 50 t schwere Panzer umkippen kann. Es schützt seine Artgenossen, indem es sich ihnen als Schild anbietet."
 	},
 
-	thirdParty: {
-		cardmarket: 281351,
-		tcgplayer: 84267
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281351,
+				tcgplayer: 84267
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281351,
+				tcgplayer: 84267
+			}
+		}
+	]
 }
 
 export default card

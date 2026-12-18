@@ -99,11 +99,22 @@ const card: Card = {
 		en: "It has a twig stuck in its tail. With friction from its tail fur, it sets the twig on fire and launches into battle.",
 		de: "In seinem Schweif steckt ein Zweig, den es bei Bedarf mit der Reibungswärme seiner Schweifhaare anzündet und im Kampf einsetzt."
 	},
-
-	thirdParty: {
-		cardmarket: 281362,
-		tcgplayer: 83948
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281362,
+				tcgplayer: 83948
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281362,
+				tcgplayer: 83948
+			}
+		}
+	]
 }
 
 export default card

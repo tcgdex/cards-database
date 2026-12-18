@@ -69,11 +69,22 @@ const card: Card = {
 		en: "A common sight in volcanic areas, it slowly slithers around in a constant search for warm places.",
 		de: "Es hält sich ständig bei Vulkanen auf und ist stets kriechend auf der Suche nach warmen Aufenthaltsorten."
 	},
-
-	thirdParty: {
-		cardmarket: 281357,
-		tcgplayer: 89347
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281357,
+				tcgplayer: 89347
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281357,
+				tcgplayer: 89347
+			}
+		}
+	]
 }
 
 export default card

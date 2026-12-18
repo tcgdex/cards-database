@@ -61,10 +61,22 @@ const card: Card = {
 		de: "Wird es von einem fliegenden Pokémon angegriffen, verstreut es schwarzen Puder. Der giftige Puder löst bei Berührung Paralyse aus."
 	},
 
-	thirdParty: {
-		cardmarket: 281352,
-		tcgplayer: 88943
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281352,
+				tcgplayer: 88943
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281352,
+				tcgplayer: 88943
+			}
+		}
+	]
 }
 
 export default card

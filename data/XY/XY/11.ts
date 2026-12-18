@@ -95,10 +95,22 @@ const card: Card = {
 		de: "Wer sich mit diesem temperamentvollen Pokémon anlegt, bekommt seinen mit Dornen bestückten Schweif zu spüren."
 	},
 
-	thirdParty: {
-		cardmarket: 281348,
-		tcgplayer: 89224
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281348,
+				tcgplayer: 89224
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281348,
+				tcgplayer: 89224
+			}
+		}
+	]
 }
 
 export default card

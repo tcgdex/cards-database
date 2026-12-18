@@ -85,10 +85,22 @@ const card: Card = {
 		de: "Schwächelnden Pokémon gibt es ein paar der Kräuter auf seinem Kopf ab und hilft ihnen so wieder auf die Beine."
 	},
 
-	thirdParty: {
-		cardmarket: 281347,
-		tcgplayer: 87938
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281347,
+				tcgplayer: 87938
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281347,
+				tcgplayer: 87938
+			}
+		}
+	]
 }
 
 export default card

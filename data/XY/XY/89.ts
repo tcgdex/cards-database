@@ -107,11 +107,22 @@ const card: Card = {
 		en: "Their fur feels so good that if two of them snuggle together, they won't want to be separated.",
 		de: "Sein Fell ist so flauschig, dass, wenn zwei zusammenstehen, sie nicht getrennt werden möchten."
 	},
-
-	thirdParty: {
-		cardmarket: 281426,
-		tcgplayer: 90601
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281426,
+				tcgplayer: 90601
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281426,
+				tcgplayer: 90601
+			}
+		}
+	]
 }
 
 export default card

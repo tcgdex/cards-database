@@ -85,10 +85,22 @@ const card: Card = {
 		de: "Man sagt, es sei eines der ersten Pokémon, die mit Menschen zusammengelebt haben. Es ist sehr ruhig und friedfertig."
 	},
 
-	thirdParty: {
-		cardmarket: 281355,
-		tcgplayer: 89251
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281355,
+				tcgplayer: 89251
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281355,
+				tcgplayer: 89251
+			}
+		}
+	]
 }
 
 export default card

@@ -101,10 +101,106 @@ const card: Card = {
 		de: "Vivillon kommen weltweit mit den unterschiedlichsten Musterungen vor. Das Klima ihres Habitats hat Einfluss auf ihre Flügelmusterung."
 	},
 
-	thirdParty: {
-		cardmarket: 281354,
-		tcgplayer: 90395
-	}
+	variants: [
+		{
+			type: "holo",
+			subtype: "Meadow Pattern - Pink",
+			thirdParty: {
+				cardmarket: 281354,
+				tcgplayer: 91249
+			}
+		},
+		{
+			type: "reverse",
+			subtype: "Meadow Pattern - Pink",
+			thirdParty: {
+				cardmarket: 281354,
+				tcgplayer: 91249
+			}
+		},
+		{
+			type: "holo",
+			subtype: "High Plains Pattern - Orange",
+			languages: ["en"],
+			thirdParty: {
+				cardmarket: 700737,
+				tcgplayer: 90395
+			}
+		},
+		{
+			type: "reverse",
+			subtype: "High Plains Pattern - Orange",
+			languages: ["en"],
+			thirdParty: {
+				cardmarket: 700737,
+				tcgplayer: 90395
+			}
+		},
+		{
+			type: "holo",
+			subtype: "Savanna Pattern - Green",
+			languages: ["pt", "pt-br", "pt-pt"],
+			thirdParty: {
+				cardmarket: 700742
+			}
+		},
+		{
+			type: "reverse",
+			subtype: "Savanna Pattern - Green",
+			languages: ["pt", "pt-br", "pt-pt"],
+			thirdParty: {
+				cardmarket: 700742
+			}
+		},
+		{
+			type: "holo",
+			subtype: "Icy Snow Pattern - White",
+			languages: ["ru"],
+			thirdParty: {
+				cardmarket: 700744
+			}
+		},
+		{
+			type: "reverse",
+			subtype: "Icy Snow Pattern - White",
+			languages: ["ru"],
+			thirdParty: {
+				cardmarket: 700744
+			}
+		},
+		{
+			type: "holo",
+			subtype: "Marine Pattern - Blue",
+			languages: ["es", "it"],
+			thirdParty: {
+				cardmarket: 700740
+			}
+		},
+		{
+			type: "reverse",
+			subtype: "Marine Pattern - Blue",
+			languages: ["es", "it"],
+			thirdParty: {
+				cardmarket: 700740
+			}
+		},
+		{
+			type: "holo",
+			subtype: "Continental Pattern - Yellow",
+			languages: ["de"],
+			thirdParty: {
+				cardmarket: 700739
+			}
+		},
+		{
+			type: "reverse",
+			subtype: "Continental Pattern - Yellow",
+			languages: ["de"],
+			thirdParty: {
+				cardmarket: 700739
+			}
+		}
+	]
 }
 
 export default card

@@ -100,11 +100,22 @@ const card: Card = {
 		en: "A flame burns inside its body. It scatters embers from its head and tail to sear its opponents.",
 		de: "Es entfacht in seinem Körper ein Feuer und verkohlt Gegner mit Funken aus seinem Kopf und Schweif."
 	},
-
-	thirdParty: {
-		cardmarket: 281360,
-		tcgplayer: 89230
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281360,
+				tcgplayer: 89230
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281360,
+				tcgplayer: 89230
+			}
+		}
+	]
 }
 
 export default card

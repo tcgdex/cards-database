@@ -99,11 +99,22 @@ const card: Card = {
 		en: "From its beak, it expels embers that set the tall grass on fire. Then it pounces on the bewildered prey that pop out of the grass.",
 		de: "Es speit Funken aus seinem Schnabel und fängt die Beute, die überrascht aus dem angesengten Gras hervorspringt."
 	},
-
-	thirdParty: {
-		cardmarket: 281364,
-		tcgplayer: 85506
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281364,
+				tcgplayer: 85506
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281364,
+				tcgplayer: 85506
+			}
+		}
+	]
 }
 
 export default card

@@ -61,11 +61,22 @@ const card: Card = {
 		en: "The older it gets, the longer it grows. At night, it wraps its long body around tree branches to rest.",
 		de: "Mit dem Alter wird der Körper dieses Pokémon immer länger. Es schläft um Äste gewickelt."
 	},
-
-	thirdParty: {
-		cardmarket: 281384,
-		tcgplayer: 85104
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281384,
+				tcgplayer: 85104
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281384,
+				tcgplayer: 85104
+			}
+		}
+	]
 }
 
 export default card

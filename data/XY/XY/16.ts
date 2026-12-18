@@ -95,10 +95,22 @@ const card: Card = {
 		de: "Es lebt versteckt im schattigen Dickicht. Wird es von einem Feind angegriffen, stellt es sein Fell zur Abschreckung zu scharfen Spitzen auf."
 	},
 
-	thirdParty: {
-		cardmarket: 281353,
-		tcgplayer: 89444
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281353,
+				tcgplayer: 89444
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281353,
+				tcgplayer: 89444
+			}
+		}
+	]
 }
 
 export default card

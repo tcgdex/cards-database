@@ -95,11 +95,22 @@ const card: Card = {
 		en: "This very loyal Pokémon helps Trainers, and it also takes care of other Pokémon.",
 		de: "Dieses äußerst treue Pokémon geht nicht nur seinem Trainer zur Hand, sondern hilft auch anderen Pokémon."
 	},
-
-	thirdParty: {
-		cardmarket: 281446,
-		tcgplayer: 86072
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281446,
+				tcgplayer: 86072
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281446,
+				tcgplayer: 86072
+			}
+		}
+	]
 }
 
 export default card

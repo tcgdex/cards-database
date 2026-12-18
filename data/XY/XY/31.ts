@@ -61,11 +61,22 @@ const card: Card = {
 		en: "Its hard shell repels any kind of attack. It is vulnerable only when its shell is open.",
 		de: "Eine harte Schale schützt dieses Pokémon. Nur wenn es diese öffnet, wird es verwundbar."
 	},
-
-	thirdParty: {
-		cardmarket: 281368,
-		tcgplayer: 89139
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281368,
+				tcgplayer: 89139
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281368,
+				tcgplayer: 89139
+			}
+		}
+	]
 }
 
 export default card

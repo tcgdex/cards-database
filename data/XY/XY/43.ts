@@ -109,11 +109,22 @@ const card: Card = {
 		en: "When its electricity builds, its muscles are stimulated, and it becomes more aggressive than usual.",
 		de: "Wenn es sich auflädt, zucken seine Muskeln und es wird aggressiver und kampflustiger."
 	},
-
-	thirdParty: {
-		cardmarket: 281380,
-		tcgplayer: 88523
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281380,
+				tcgplayer: 88523
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281380,
+				tcgplayer: 88523
+			}
+		}
+	]
 }
 
 export default card

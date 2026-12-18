@@ -26,11 +26,22 @@ const card: Card = {
 	},
 
 	trainerType: "Tool",
-
-	thirdParty: {
-		cardmarket: 281456,
-		tcgplayer: 86009
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281456,
+				tcgplayer: 86009
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281456,
+				tcgplayer: 86009
+			}
+		}
+	]
 }
 
 export default card

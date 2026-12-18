@@ -101,11 +101,22 @@ const card: Card = {
 		en: "The pattern on its belly appears to be a frightening face. Weak foes will flee just at the sight of the pattern.",
 		de: "Das Muster auf seinem Bauch ähnelt einer Fratze. Schwache Gegner nehmen bereits beim Anblick Reißaus."
 	},
-
-	thirdParty: {
-		cardmarket: 281385,
-		tcgplayer: 83571
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281385,
+				tcgplayer: 83571
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281385,
+				tcgplayer: 83571
+			}
+		}
+	]
 }
 
 export default card

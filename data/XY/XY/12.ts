@@ -68,10 +68,22 @@ const card: Card = {
 		de: "Wenn es seine Kraft auf die sonst eher weichen Stacheln auf seinem Kopf konzentriert, werden diese robust genug, um damit Steine zu zertrümmern."
 	},
 
-	thirdParty: {
-		cardmarket: 281349,
-		tcgplayer: 84269
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281349,
+				tcgplayer: 84269
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281349,
+				tcgplayer: 84269
+			}
+		}
+	]
 }
 
 export default card

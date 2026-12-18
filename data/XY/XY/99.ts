@@ -108,11 +108,22 @@ const card: Card = {
 		en: "An enemy that takes its eyes off any of the three heads—even for a second—will get pecked severely.",
 		de: "Lässt ein Feind auch nur einen der drei Köpfe für nur eine Sekunde aus den Augen, wird er sofort gepickt."
 	},
-
-	thirdParty: {
-		cardmarket: 281436,
-		tcgplayer: 84856
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281436,
+				tcgplayer: 84856
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281436,
+				tcgplayer: 84856
+			}
+		}
+	]
 }
 
 export default card

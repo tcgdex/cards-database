@@ -77,11 +77,22 @@ const card: Card = {
 		en: "The long hair around its face provides an amazing radar that lets it sense subtle changes in its surroundings.",
 		de: "Das lange Fell um sein Gesicht fungiert als Hightech-Radar, mit dem es fein säuberlich seine Umgebung abtastet."
 	},
-
-	thirdParty: {
-		cardmarket: 281445,
-		tcgplayer: 86802
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281445,
+				tcgplayer: 86802
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281445,
+				tcgplayer: 86802
+			}
+		}
+	]
 }
 
 export default card

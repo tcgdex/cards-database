@@ -101,11 +101,22 @@ const card: Card = {
 		en: "In battle, it digs through the ground and strikes the unsuspecting foe from an unexpected direction.",
 		de: "Im Kampf gräbt es sich ein und attackiert den Gegner aus einer unvorhersehbaren Richtung."
 	},
-
-	thirdParty: {
-		cardmarket: 281396,
-		tcgplayer: 85005
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281396,
+				tcgplayer: 85005
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281396,
+				tcgplayer: 85005
+			}
+		}
+	]
 }
 
 export default card

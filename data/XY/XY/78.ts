@@ -99,11 +99,22 @@ const card: Card = {
 		en: "When this legendary Pokémon's wings and tail feathers spread wide and glow red, it absorbs the life force of all living creatures.",
 		de: "Wenn Schwingen und Schwanzgefieder dieses Legendären Pokémon rot leuchten, entzieht es Lebewesen deren Energie."
 	},
-
-	thirdParty: {
-		cardmarket: 281415,
-		tcgplayer: 90697
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281415,
+				tcgplayer: 90697
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281415,
+				tcgplayer: 90697
+			}
+		}
+	]
 }
 
 export default card

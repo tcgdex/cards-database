@@ -86,11 +86,22 @@ const card: Card = {
 		en: "It moves along below the sand's surface, except for its nose and eyes. A dark membrane shields its eyes from the sun.",
 		de: "Wenn es sich durch den Sand gräbt, ragen nur noch Nase und Augen hervor. Die schwarze Haut dient als Augenschutz."
 	},
-
-	thirdParty: {
-		cardmarket: 281406,
-		tcgplayer: 88917
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281406,
+				tcgplayer: 88917
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281406,
+				tcgplayer: 88917
+			}
+		}
+	]
 }
 
 export default card

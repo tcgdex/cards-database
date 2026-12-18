@@ -68,10 +68,22 @@ const card: Card = {
 		de: "Es lebt bevorzugt in Wäldern und in hohem Gras. Auf dem Kopf trägt es einen circa 5 cm langen, spitzen, giftigen Stachel."
 	},
 
-	thirdParty: {
-		cardmarket: 281340,
-		tcgplayer: 90548
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281340,
+				tcgplayer: 90548
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281340,
+				tcgplayer: 90548
+			}
+		}
+	]
 }
 
 export default card

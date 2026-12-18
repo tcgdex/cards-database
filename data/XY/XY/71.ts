@@ -111,11 +111,22 @@ const card: Card = {
 		en: "Very violent Pokémon, they try to clamp down on anything that moves in front of their eyes.",
 		de: "Ein äußerst grausames Pokémon. Es greift jeden, der ihm unter die Augen kommt, mit seinen scharfen Reißzähnen an."
 	},
-
-	thirdParty: {
-		cardmarket: 281408,
-		tcgplayer: 86545
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281408,
+				tcgplayer: 86545
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281408,
+				tcgplayer: 86545
+			}
+		}
+	]
 }
 
 export default card

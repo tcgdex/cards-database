@@ -95,11 +95,22 @@ const card: Card = {
 		en: "Its brittle shell occasionally spouts intense flames that circulate throughout its body.",
 		de: "Aus seinem porösen Schneckengehäuse sprudeln Feuerfontänen, die seinen Körper durchfluten."
 	},
-
-	thirdParty: {
-		cardmarket: 281358,
-		tcgplayer: 87018
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281358,
+				tcgplayer: 87018
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281358,
+				tcgplayer: 87018
+			}
+		}
+	]
 }
 
 export default card

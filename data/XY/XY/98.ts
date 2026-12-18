@@ -76,11 +76,22 @@ const card: Card = {
 		en: "A two-headed Pokémon that was discovered as a sudden mutation. It runs at a pace of over 60 miles per hour.",
 		de: "Dieses zweiköpfige Pokémon gilt als plötzliche Mutation. Es rennt bis zu 100 km/h schnell."
 	},
-
-	thirdParty: {
-		cardmarket: 281435,
-		tcgplayer: 84867
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281435,
+				tcgplayer: 84867
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281435,
+				tcgplayer: 84867
+			}
+		}
+	]
 }
 
 export default card

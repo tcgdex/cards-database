@@ -77,11 +77,22 @@ const card: Card = {
 		en: "Protected by a hard shell, it spins its body like a wheel and crashes furiously into its enemies.",
 		de: "Von einem harten Schutzpanzer umgeben. Es greift seine Gegner an, indem es mit Karacho wie ein Rad in sie hineinrollt."
 	},
-
-	thirdParty: {
-		cardmarket: 281389,
-		tcgplayer: 90573
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281389,
+				tcgplayer: 90573
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281389,
+				tcgplayer: 90573
+			}
+		}
+	]
 }
 
 export default card

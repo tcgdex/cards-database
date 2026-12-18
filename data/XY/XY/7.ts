@@ -94,10 +94,22 @@ const card: Card = {
 		de: "Leuchten die Sterne am Nachthimmel, schwirrt es umher und verstreut einen strahlenden, leuchtenden Puder."
 	},
 
-	thirdParty: {
-		cardmarket: 281344,
-		tcgplayer: 86696
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281344,
+				tcgplayer: 86696
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281344,
+				tcgplayer: 86696
+			}
+		}
+	]
 }
 
 export default card

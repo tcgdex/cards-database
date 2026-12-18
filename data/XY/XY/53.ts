@@ -102,11 +102,22 @@ const card: Card = {
 		en: "It clasps its prey with the claws on its neck until it stops moving. Then it finishes it off with deadly poison.",
 		de: "Lähmt seine Beute,indem es sie mit den Zacken an seinem Hals aufspießt. Mit einer Ladung Gift gibt es ihr den Rest."
 	},
-
-	thirdParty: {
-		cardmarket: 281390,
-		tcgplayer: 88971
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281390,
+				tcgplayer: 88971
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281390,
+				tcgplayer: 88971
+			}
+		}
+	]
 }
 
 export default card

@@ -77,11 +77,22 @@ const card: Card = {
 		en: "It can throw bubble-covered pebbles with precise control, hitting empty cans up to a hundred feet away.",
 		de: "Es kann kleine in Blasen gehüllte Steine mit solcher Präzision werfen, dass es selbst 30 m entfernte Dosen problemlos trifft."
 	},
-
-	thirdParty: {
-		cardmarket: 281377,
-		tcgplayer: 85570
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281377,
+				tcgplayer: 85570
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281377,
+				tcgplayer: 85570
+			}
+		}
+	]
 }
 
 export default card

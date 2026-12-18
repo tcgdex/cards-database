@@ -91,11 +91,22 @@ const card: Card = {
 		en: "Opponents who stare at the flashing of the light-emitting spots on its body become dazed and lose their will to fight.",
 		de: "Gegner, die auf die blinkenden Punkte an seinem Körper blicken, werden geblendet und verlieren den Willen zu kämpfen."
 	},
-
-	thirdParty: {
-		cardmarket: 281411,
-		tcgplayer: 86284
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281411,
+				tcgplayer: 86284
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281411,
+				tcgplayer: 86284
+			}
+		}
+	]
 }
 
 export default card

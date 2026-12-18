@@ -91,10 +91,22 @@ const card: Card = {
 		de: "Sein süßer Duft leitet Volbeat an, über 200 verschiedene Lichtmuster an den Nachthimmel zu malen."
 	},
 
-	thirdParty: {
-		cardmarket: 281346,
-		tcgplayer: 86269
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281346,
+				tcgplayer: 86269
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281346,
+				tcgplayer: 86269
+			}
+		}
+	]
 }
 
 export default card

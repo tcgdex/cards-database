@@ -91,10 +91,22 @@ const card: Card = {
 		de: "Es kommuniziert mit anderen, indem es sein Hinterteil zum Leuchten bringt. Es liebt Illumises Duft."
 	},
 
-	thirdParty: {
-		cardmarket: 281345,
-		tcgplayer: 90401
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281345,
+				tcgplayer: 90401
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281345,
+				tcgplayer: 90401
+			}
+		}
+	]
 }
 
 export default card

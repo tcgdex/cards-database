@@ -92,11 +92,22 @@ const card: Card = {
 		en: "It explodes in response to even minor stimuli. It is feared, with the nickname of \"The Bomb Ball.\"",
 		de: "Es explodiert schon bei kleinsten Reizen. Sein Spitzname „Die Bombenkugel“ spiegelt die Furcht der Menschen wider."
 	},
-
-	thirdParty: {
-		cardmarket: 281382,
-		tcgplayer: 85163
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281382,
+				tcgplayer: 85163
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281382,
+				tcgplayer: 85163
+			}
+		}
+	]
 }
 
 export default card

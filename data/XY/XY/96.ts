@@ -98,11 +98,22 @@ const card: Card = {
 		en: "Legends say it can share eternal life. It slept for a thousand years in the form of a tree before its revival.",
 		de: "Legenden nach kann dieses Pokémon ewiges Leben spenden. In Gestalt eines Baumes ist es aus seinem tausendjährigen Schlaf erwacht."
 	},
-
-	thirdParty: {
-		cardmarket: 281433,
-		tcgplayer: 90669
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281433,
+				tcgplayer: 90669
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281433,
+				tcgplayer: 90669
+			}
+		}
+	]
 }
 
 export default card

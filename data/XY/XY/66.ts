@@ -102,11 +102,22 @@ const card: Card = {
 		en: "With strengthened bodies, they skillfully wield steel beams to take down buildings.",
 		de: "Diese durchtrainierten Muskelprotze sind im Umgang mit Stahlträgern versiert und können damit ganze Häuser abreißen."
 	},
-
-	thirdParty: {
-		cardmarket: 281403,
-		tcgplayer: 85984
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281403,
+				tcgplayer: 85984
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281403,
+				tcgplayer: 85984
+			}
+		}
+	]
 }
 
 export default card

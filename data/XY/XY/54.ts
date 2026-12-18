@@ -91,11 +91,22 @@ const card: Card = {
 		en: "These Pokémon are created when spirits possess rotten tree stumps. They prefer to live in abandoned forests.",
 		de: "Bei diesen Pokémon handelt es sich um verrottete und von Geistern besessene Baumstümpfe, die sich in von Menschen gemiedene Wälder zurückziehen."
 	},
-
-	thirdParty: {
-		cardmarket: 281391,
-		tcgplayer: 88006
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281391,
+				tcgplayer: 88006
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281391,
+				tcgplayer: 88006
+			}
+		}
+	]
 }
 
 export default card

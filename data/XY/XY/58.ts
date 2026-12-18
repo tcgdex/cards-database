@@ -83,11 +83,22 @@ const card: Card = {
 		en: "Lives about one yard underground where it feeds on plant roots. It sometimes appears aboveground.",
 		de: "Dieses Pokémon lebt 1 m unter der Erde. Es frisst Wurzeln und kommt selten an die Oberfläche."
 	},
-
-	thirdParty: {
-		cardmarket: 281395,
-		tcgplayer: 84827
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281395,
+				tcgplayer: 84827
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281395,
+				tcgplayer: 84827
+			}
+		}
+	]
 }
 
 export default card

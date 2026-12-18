@@ -106,11 +106,22 @@ const card: Card = {
 		en: "This pitiless Pokémon commands a group of Pawniard to hound prey into immobility. It then moves in to finish the prey off.",
 		de: "Ein kaltblütiges Pokémon, das Gegner zunächst mit einer Schar von Gladiantri lähmt und dann zweiteilt."
 	},
-
-	thirdParty: {
-		cardmarket: 281419,
-		tcgplayer: 83846
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281419,
+				tcgplayer: 83846
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281419,
+				tcgplayer: 83846
+			}
+		}
+	]
 }
 
 export default card

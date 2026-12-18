@@ -68,11 +68,22 @@ const card: Card = {
 		en: "It discovers what is going on around it by using the feelers on its head and tail. It is brutally aggressive.",
 		de: "Mit seinen Ruten und den Fühlern an seinem Kopf tastet es die Umgebung ab. Ein überaus aggressiver Geselle."
 	},
-
-	thirdParty: {
-		cardmarket: 281388,
-		tcgplayer: 90297
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281388,
+				tcgplayer: 90297
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281388,
+				tcgplayer: 90297
+			}
+		}
+	]
 }
 
 export default card

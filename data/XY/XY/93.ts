@@ -100,11 +100,22 @@ const card: Card = {
 		en: "It devises various scents, pleasant and unpleasant, and emits scents that its enemies dislike in order to gain an edge in battle.",
 		de: "Es produziert verschiedene Düfte. Im Kampf verschafft es sich einen Vorteil, indem es einen Duft verströmt, der dem Gegner zuwider ist."
 	},
-
-	thirdParty: {
-		cardmarket: 281430,
-		tcgplayer: 83627
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281430,
+				tcgplayer: 83627
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281430,
+				tcgplayer: 83627
+			}
+		}
+	]
 }
 
 export default card

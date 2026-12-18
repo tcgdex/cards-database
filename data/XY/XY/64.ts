@@ -85,11 +85,22 @@ const card: Card = {
 		en: "Solar energy is the source of its power, so it is strong during the daytime. When it spins, its body shines.",
 		de: "Da es seine Energie aus Sonnenlicht gewinnt, ist es tagsüber am stärksten. Wenn es sich dreht, leuchtet es."
 	},
-
-	thirdParty: {
-		cardmarket: 281401,
-		tcgplayer: 89432
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281401,
+				tcgplayer: 89432
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281401,
+				tcgplayer: 89432
+			}
+		}
+	]
 }
 
 export default card

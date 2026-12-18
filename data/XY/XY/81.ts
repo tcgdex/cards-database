@@ -90,11 +90,22 @@ const card: Card = {
 		en: "Blades comprise this Pokémon's entire body. If battling dulls the blades, it sharpens them on stones by the river.",
 		de: "Sein Körper ist mit Klingen übersät, die es an Felsen eines Fussbettes schärft, wenn sie im Kampf schartig werden."
 	},
-
-	thirdParty: {
-		cardmarket: 281418,
-		tcgplayer: 87972
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281418,
+				tcgplayer: 87972
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281418,
+				tcgplayer: 87972
+			}
+		}
+	]
 }
 
 export default card

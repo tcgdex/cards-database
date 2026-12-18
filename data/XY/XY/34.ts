@@ -100,11 +100,22 @@ const card: Card = {
 		en: "Its central core glows with the seven colors of the rainbow. Some people value the core as a gem.",
 		de: "Der Kern dieses Pokémon leuchtet in den Farben des Regenbogens. Sein Kern gilt als Edelstein."
 	},
-
-	thirdParty: {
-		cardmarket: 281371,
-		tcgplayer: 89539
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281371,
+				tcgplayer: 89539
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281371,
+				tcgplayer: 89539
+			}
+		}
+	]
 }
 
 export default card

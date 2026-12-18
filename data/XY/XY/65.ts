@@ -68,11 +68,22 @@ const card: Card = {
 		en: "These Pokémon appear at building sites and help out with construction. They always carry squared logs.",
 		de: "Trägt stets einen Holzbalken bei sich. Es taucht hier und da auf Baustellen auf und hilft dort den Arbeitern aus."
 	},
-
-	thirdParty: {
-		cardmarket: 281402,
-		tcgplayer: 89917
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281402,
+				tcgplayer: 89917
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281402,
+				tcgplayer: 89917
+			}
+		}
+	]
 }
 
 export default card

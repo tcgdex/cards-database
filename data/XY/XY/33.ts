@@ -68,11 +68,22 @@ const card: Card = {
 		en: "Even if its body is torn, it can regenerate as long as the glowing central core remains intact.",
 		de: "Auch wenn sein Körper nicht mehr intakt ist, kann es sich regenerieren, wenn der Kern leuchtet."
 	},
-
-	thirdParty: {
-		cardmarket: 281370,
-		tcgplayer: 89554
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281370,
+				tcgplayer: 89554
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281370,
+				tcgplayer: 89554
+			}
+		}
+	]
 }
 
 export default card

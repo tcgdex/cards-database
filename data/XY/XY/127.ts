@@ -26,11 +26,22 @@ const card: Card = {
 	},
 
 	trainerType: "Supporter",
-
-	thirdParty: {
-		cardmarket: 281464,
-		tcgplayer: 89105
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281464,
+				tcgplayer: 89105
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281464,
+				tcgplayer: 89105
+			}
+		}
+	]
 }
 
 export default card

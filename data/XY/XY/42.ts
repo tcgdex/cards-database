@@ -97,11 +97,22 @@ const card: Card = {
 		en: "It raises its tail to check its surroundings. The tail is sometimes struck by lightning in this pose.",
 		de: "Es streckt seinen Schwanz nach oben, um seine Umgebung zu prüfen. Häufig fährt ein Blitz hinein."
 	},
-
-	thirdParty: {
-		cardmarket: 281379,
-		tcgplayer: 88106
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281379,
+				tcgplayer: 88106
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281379,
+				tcgplayer: 88106
+			}
+		}
+	]
 }
 
 export default card

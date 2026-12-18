@@ -90,11 +90,22 @@ const card: Card = {
 		en: "It continuously sheds and grows. The tip of its head is prized as a treasure because of its beauty.",
 		de: "Es häutet sich ständig und wächst. Seine Kopfspitze wurde als Schatz der Schönheit ausgezeichnet."
 	},
-
-	thirdParty: {
-		cardmarket: 281373,
-		tcgplayer: 84444
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281373,
+				tcgplayer: 84444
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281373,
+				tcgplayer: 84444
+			}
+		}
+	]
 }
 
 export default card

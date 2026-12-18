@@ -106,11 +106,22 @@ const card: Card = {
 		en: "It can distinguish the faintest of scents. It puts its sensitive sense of smell to use by helping pastry chefs in their work.",
 		de: "Es verfügt über einen feinen Geruchssinn, mit dem es selbst die schwächsten Gerüche erkennen kann. Es hilft deshalb oft in Konditoreien aus."
 	},
-
-	thirdParty: {
-		cardmarket: 281432,
-		tcgplayer: 89349
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281432,
+				tcgplayer: 89349
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281432,
+				tcgplayer: 89349
+			}
+		}
+	]
 }
 
 export default card

@@ -98,11 +98,22 @@ const card: Card = {
 		en: "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
 		de: "Es stellt Wurfsterne aus komprimiertem Wasser her, die durch ihre hohe Drehgeschwindigkeit beim Werfen sogar Metall durchtrennen."
 	},
-
-	thirdParty: {
-		cardmarket: 281378,
-		tcgplayer: 85902
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281378,
+				tcgplayer: 85902
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281378,
+				tcgplayer: 85902
+			}
+		}
+	]
 }
 
 export default card

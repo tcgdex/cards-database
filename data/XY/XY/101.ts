@@ -90,11 +90,22 @@ const card: Card = {
 		en: "When spotted, this Pokémon escapes backwards by furiously boring into the ground with its tail.",
 		de: "Wird es entdeckt, flüchtet dieses Pokémon, indem es sich mit seinem Schweif in den Boden gräbt."
 	},
-
-	thirdParty: {
-		cardmarket: 281438,
-		tcgplayer: 85015
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281438,
+				tcgplayer: 85015
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281438,
+				tcgplayer: 85015
+			}
+		}
+	]
 }
 
 export default card

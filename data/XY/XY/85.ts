@@ -108,11 +108,22 @@ const card: Card = {
 		en: "Generations of kings were attended by these Pokémon, which used their spectral power to manipulate and control people and Pokémon.",
 		de: "Generationen von Königen hatten dieses Pokémon an ihrer Seite. Mit seiner mysteriösen Kraft kann es Menschen und Pokémon gleichermaßen kontrollieren."
 	},
-
-	thirdParty: {
-		cardmarket: 281422,
-		tcgplayer: 83462
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281422,
+				tcgplayer: 83462
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281422,
+				tcgplayer: 83462
+			}
+		}
+	]
 }
 
 export default card

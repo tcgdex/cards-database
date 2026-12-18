@@ -102,11 +102,22 @@ const card: Card = {
 		en: "From holes in its palms, it fires out Geodude. Its carapace can withstand volcanic eruptions.",
 		de: "Es feuert Kleinstein aus seinen Handflächen. Durch seinen Schützer erträgt es sogar Vulkanausbrüche."
 	},
-
-	thirdParty: {
-		cardmarket: 281399,
-		tcgplayer: 88747
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 281399,
+				tcgplayer: 88747
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281399,
+				tcgplayer: 88747
+			}
+		}
+	]
 }
 
 export default card

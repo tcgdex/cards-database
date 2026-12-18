@@ -60,11 +60,22 @@ const card: Card = {
 		en: "It bounces constantly, using its tail like a spring. The shock of bouncing keeps its heart beating.",
 		de: "Es hüpft beständig umher, wobei es seinen Schweif als Feder verwendet. Nur so bleibt sein Herz aktiv."
 	},
-
-	thirdParty: {
-		cardmarket: 281386,
-		tcgplayer: 89480
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281386,
+				tcgplayer: 89480
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281386,
+				tcgplayer: 89480
+			}
+		}
+	]
 }
 
 export default card

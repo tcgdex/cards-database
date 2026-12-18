@@ -99,11 +99,22 @@ const card: Card = {
 		en: "It dislikes dirty places. It often searches for a comfortable place in which to groom itself.",
 		de: "Hasst schmutzige Orte. Behagt ihm ein Platz, fängt es sofort an, sein glänzendes Fell zu pflegen."
 	},
-
-	thirdParty: {
-		cardmarket: 281442,
-		tcgplayer: 84743
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281442,
+				tcgplayer: 84743
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281442,
+				tcgplayer: 84743
+			}
+		}
+	]
 }
 
 export default card

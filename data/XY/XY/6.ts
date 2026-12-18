@@ -62,10 +62,22 @@ const card: Card = {
 		de: "Wird es kalt, versammeln sich viele Ledyba von nah und fern, um sich gegenseitig Wärme zu schenken."
 	},
 
-	thirdParty: {
-		cardmarket: 281343,
-		tcgplayer: 86706
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281343,
+				tcgplayer: 86706
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281343,
+				tcgplayer: 86706
+			}
+		}
+	]
 }
 
 export default card

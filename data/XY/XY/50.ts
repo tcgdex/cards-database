@@ -102,11 +102,22 @@ const card: Card = {
 		en: "It uses black pearls to amplify its psychic power. It does a strange dance to control foes' minds.",
 		de: "Mit schwarzen Perlen verstärkt es seine Psycho-Kräfte. Mit einem Tanz kontrolliert es seine Gegner."
 	},
-
-	thirdParty: {
-		cardmarket: 281387,
-		tcgplayer: 85973
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281387,
+				tcgplayer: 85973
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281387,
+				tcgplayer: 85973
+			}
+		}
+	]
 }
 
 export default card

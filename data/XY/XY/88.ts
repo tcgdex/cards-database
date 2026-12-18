@@ -75,11 +75,22 @@ const card: Card = {
 		en: "It captivates foes with its huge, round eyes, then lulls them to sleep by singing a soothing melody.",
 		de: "Es fesselt die Gegner mit seinen großen, runden Augen und versetzt sie in Schlaf, indem es eine beruhigende Melodie singt."
 	},
-
-	thirdParty: {
-		cardmarket: 281424,
-		tcgplayer: 86323
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281424,
+				tcgplayer: 86323
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281424,
+				tcgplayer: 86323
+			}
+		}
+	]
 }
 
 export default card

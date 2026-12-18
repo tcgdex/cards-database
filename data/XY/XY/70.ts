@@ -102,11 +102,22 @@ const card: Card = {
 		en: "They live in groups of a few individuals. Protective membranes shield their eyes from sandstorms.",
 		de: "Bildet mit mehreren Artgenossen ein Rudel. Eine Membran schützt seine Augen vor Sandstürmen."
 	},
-
-	thirdParty: {
-		cardmarket: 281407,
-		tcgplayer: 86540
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281407,
+				tcgplayer: 86540
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281407,
+				tcgplayer: 86540
+			}
+		}
+	]
 }
 
 export default card

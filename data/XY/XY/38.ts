@@ -93,11 +93,22 @@ const card: Card = {
 		en: "The high-pressure water expelled from its tail is so powerful, it can destroy a concrete wall.",
 		de: "Es schießt mit so hohem Druck Wasser aus seinem Schweif, dass selbst Betonwände den Kürzeren ziehen."
 	},
-
-	thirdParty: {
-		cardmarket: 281375,
-		tcgplayer: 89220
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281375,
+				tcgplayer: 89220
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281375,
+				tcgplayer: 89220
+			}
+		}
+	]
 }
 
 export default card

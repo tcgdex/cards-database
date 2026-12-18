@@ -90,11 +90,22 @@ const card: Card = {
 		en: "It emits a scent that enraptures those who smell it. This fragrance changes depending on what it has eaten.",
 		de: "Der von ihm verströmte Duft verzückt jeden, der ihn riecht. Je nachdem, was es frisst, ändert sich sein Duft."
 	},
-
-	thirdParty: {
-		cardmarket: 281429,
-		tcgplayer: 89481
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 281429,
+				tcgplayer: 89481
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 281429,
+				tcgplayer: 89481
+			}
+		}
+	]
 }
 
 export default card
