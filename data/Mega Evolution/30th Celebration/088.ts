@@ -75,7 +75,7 @@ const card: Card = {
 	regulationMark: "J",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907695,
