@@ -10,7 +10,8 @@ const set: Set = {
 		es: "Fulgor Negro",
 		fr: "Foudre Noire",
 		it: "Luce Nera",
-		pt: "Raio Preto"
+		pt: "Raio Preto",
+		'es-mx': 'Fulgor Negro'
 	},
 
 	serie: serie,
