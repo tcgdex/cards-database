@@ -10,7 +10,8 @@ const set: Set = {
 		es: "SVP Black Star Promos",
 		fr: "SVP Black Star Promos",
 		it: "SVP Black Star Promos",
-		pt: "SVP Black Star Promos"
+		pt: "SVP Black Star Promos",
+		'es-mx': 'SVP Black Star Promos'
 	},
 
 	serie: serie,
