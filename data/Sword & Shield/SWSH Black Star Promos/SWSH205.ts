@@ -4,6 +4,7 @@ import Set from "../SWSH Black Star Promos"
 const card: Card = {
 	dexId: [902],
 	set: Set,
+	illustrator: "Pani Kobayashi",
 
 	name: {
 		fr: "Paragruel de Hisui",

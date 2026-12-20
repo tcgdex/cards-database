@@ -4,6 +4,7 @@ import Set from "../SWSH Black Star Promos"
 const card: Card = {
 	dexId: [146],
 	set: Set,
+	illustrator: "Shinji Kanda",
 
 	name: {
 		fr: "Sulfura",
