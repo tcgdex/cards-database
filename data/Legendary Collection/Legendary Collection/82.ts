@@ -63,6 +63,7 @@ const card: Card = {
 	variants: [
 		{
 			type: "reverse",
+			foil: "firework",
 			thirdParty: {
 				tcgplayer: 87715
 			}

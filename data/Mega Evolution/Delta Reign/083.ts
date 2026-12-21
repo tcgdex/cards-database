@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Akira Komayama",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [352],
 	hp: 90,
 	types: ["Colorless"],
 	stage: "Basic",

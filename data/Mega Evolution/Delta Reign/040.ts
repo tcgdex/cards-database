@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Yukihiro Tada",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [940],
 	hp: 60,
 	types: ["Lightning"],
 	stage: "Basic",

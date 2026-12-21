@@ -43,7 +43,7 @@ const card: Card = {
 	],
 	retreat: 2,
 	regulationMark: "E",
-	illustrator: "Misa Tsutsui",
+	illustrator: "sui",
 
 	description: {
 		en: "Be cautious of the ectoplasmic body surrounding its soul. You'll become stiff as stone if you touch it.",

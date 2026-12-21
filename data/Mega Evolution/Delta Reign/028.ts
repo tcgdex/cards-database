@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Nurikabe",
 	rarity: "Uncommon",
 	category: "Pokemon",
+	dexId: [593],
 	hp: 120,
 	types: ["Water"],
 	stage: "Stage1",

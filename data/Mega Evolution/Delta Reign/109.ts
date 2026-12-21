@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Tetsu Kayama",
 	rarity: "Illustration rare",
 	category: "Pokemon",
+	dexId: [871],
 	hp: 80,
 	types: ["Lightning"],
 	stage: "Basic",

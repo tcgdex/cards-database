@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "トロッゴン",
 		'zh-tw': "大炭車"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "体内で 石炭を つくりだす。 昔の ガラルでは 落とした 石炭を 生活に 利用した。",
 		'zh-tw': "能在體內製造煤炭。在過去，伽勒爾人曾經用牠身上掉下來的煤炭生活。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ぶつかる",
 			'zh-tw': "衝撞"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ヒートスタンプ",
 			'zh-tw': "高溫重壓"
 		},
 
@@ -41,7 +45,9 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [838]
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ドラパルトVMAX",
 		'zh-tw': "多龍巴魯托VMAX"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ひきさく",
 			'zh-tw': "撕裂"
 		},
 
 		effect: {
+			ja: "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。",
 			'zh-tw': "這個招式的傷害不計算對手的戰鬥寶可夢身上的附加效果。"
 		},
 
@@ -27,10 +30,12 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "ダイファントム",
 			'zh-tw': "極巨幻影"
 		},
 
 		effect: {
+			ja: "ダメカン5個を、相手のベンチポケモンに好きなようにのせる。",
 			'zh-tw': "將5個傷害指示物以任意方式放置於對手的備戰寶可夢身上。"
 		},
 
@@ -49,7 +54,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "Triple Rare",
+	dexId: [887]
 }
 
 export default card

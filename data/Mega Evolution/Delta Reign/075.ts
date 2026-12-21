@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Mitsuhiro Arita",
 	rarity: "Rare",
 	category: "Pokemon",
+	dexId: [784],
 	hp: 160,
 	types: ["Dragon"],
 	stage: "Stage2",

@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Anesaki Dynamic",
 	rarity: "Uncommon",
 	category: "Pokemon",
+	dexId: [491],
 	hp: 120,
 	types: ["Darkness"],
 	stage: "Basic",

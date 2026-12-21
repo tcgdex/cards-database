@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Izucch",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [27],
 	hp: 60,
 	types: ["Fighting"],
 	stage: "Basic",

@@ -81,10 +81,20 @@ const card: Card = {
 			}
 		},
 		{
-			type: 'holo',
-			stamp: ['regional-championships'],
+			type: 'reverse',
+			foil: 'crosshatch',
+			stamp: ['city-championships'],
 			thirdParty: {
-				cardmarket: 449458
+				cardmarket: 449458,
+				tcgplayer: 209530
+			}
+		},
+		{
+			type: 'reverse',
+			foil: 'crosshatch',
+			stamp: ['city-championships', 'staff'],
+			thirdParty: {
+				tcgplayer: 232886
 			}
 		},
 		{

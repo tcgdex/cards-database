@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "toriyufu",
 	rarity: "Rare",
 	category: "Pokemon",
+	dexId: [487],
 	hp: 130,
 	types: ["Psychic"],
 	stage: "Basic",

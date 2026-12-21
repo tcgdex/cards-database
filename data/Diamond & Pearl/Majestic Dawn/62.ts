@@ -88,7 +88,7 @@ const card: Card = {
 			type: "reverse"
 		},
 		{
-			type: "normal",
+			type: "reverse",
 			stamp: ["platinum"]
 		}
 	]

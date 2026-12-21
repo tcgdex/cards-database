@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Julie Hang",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [318],
 	hp: 70,
 	types: ["Darkness"],
 	stage: "Basic",

@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Kazumasa Yasukuni",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [319],
 	hp: 120,
 	types: ["Darkness"],
 	stage: "Stage1",

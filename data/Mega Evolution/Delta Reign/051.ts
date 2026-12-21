@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Kedamahadaitai Yawarakai",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [95],
 	hp: 120,
 	types: ["Fighting"],
 	stage: "Basic",

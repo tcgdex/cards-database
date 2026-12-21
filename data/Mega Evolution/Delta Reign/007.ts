@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Masako Tomii",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [416],
 	hp: 120,
 	types: ["Grass"],
 	stage: "Stage1",

@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Sanosuke Sakuma",
 	rarity: "Uncommon",
 	category: "Pokemon",
+	dexId: [907],
 	hp: 90,
 	types: ["Grass"],
 	stage: "Stage1",

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ゴースト",
 		'zh-tw': "鬼斯通"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "ガス状の 舌で なめられると 体の 震えが 止まらなくなり やがては 死 に いたるという。",
 		'zh-tw': "據說如果被牠氣體狀的舌頭舔到，身體就會無法停止顫抖，最終將會導致死亡。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "あくむ",
 			'zh-tw': "惡夢"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをねむりにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【睡眠】。"
 		},
 
@@ -32,6 +36,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ホロウショット",
 			'zh-tw': "陰森射擊"
 		},
 
@@ -50,7 +55,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [93]
 }
 
 export default card

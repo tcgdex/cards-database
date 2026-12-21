@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "takashi shiraishi",
 	rarity: "Common",
 	category: "Pokemon",
+	dexId: [661],
 	hp: 60,
 	types: ["Colorless"],
 	stage: "Basic",

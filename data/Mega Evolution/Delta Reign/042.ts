@@ -17,6 +17,7 @@ const card: Card = {
 	illustrator: "Atsushi Furusawa",
 	rarity: "Uncommon",
 	category: "Pokemon",
+	dexId: [1008],
 	hp: 120,
 	types: ["Lightning"],
 	stage: "Basic",

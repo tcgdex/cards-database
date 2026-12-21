@@ -125,6 +125,13 @@ const card: Card = {
 				tcgplayer: 124051
 			}
 		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 293394,
+				tcgplayer: 124051
+			}
+		},
 	]
 }
 

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "メタモンVMAX",
 		'zh-tw': "百變怪VMAX"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ダイヘンシン",
 			'zh-tw': "極巨變身"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンが持っているワザを1つ選び、このワザとして使う。",
 			'zh-tw': "選擇對手的戰鬥寶可夢持有的1個招式，作為這個招式使用。"
 		},
 
@@ -32,7 +35,9 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "Triple Rare",
+	dexId: [132]
 }
 
 export default card
