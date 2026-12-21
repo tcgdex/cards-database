@@ -37,7 +37,7 @@ const card: Card = {
 	],
 	retreat: 3,
 	regulationMark: "E",
-	illustrator: "Misa Tsutsui",
+	illustrator: "sui",
 
 	description: {
 		en: "The toxic liquid it launches from its right arm is so virulent that it can kill a weakened creature instantly.",

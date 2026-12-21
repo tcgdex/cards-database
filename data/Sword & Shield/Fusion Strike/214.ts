@@ -27,7 +27,7 @@ const card: Card = {
 	],
 	retreat: 1,
 	regulationMark: "E",
-	illustrator: "Misa Tsutsui",
+	illustrator: "sui",
 
 	description: {
 		en: "It's very sensitive to danger. The sound of Corviknight's flapping will have Bunnelby digging a hole to hide underground in moments.",
