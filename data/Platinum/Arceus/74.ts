@@ -62,7 +62,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "×2"
+			value: "+10"
 		},
 	],
 

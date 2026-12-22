@@ -71,7 +71,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Water",
-			value: "×2"
+			value: "+20"
 		},
 	],
 

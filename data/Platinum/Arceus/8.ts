@@ -87,7 +87,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Colorless",
-			value: "×2"
+			value: "+30"
 		},
 	],
 

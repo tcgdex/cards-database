@@ -74,7 +74,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Metal",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
