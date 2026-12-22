@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Stonjourner V",
-		fr: "Dolman-V",
+		fr: "Dolman V",
 		es: "Stonjourner V",
-		it: "Stonjourner-V",
+		it: "Stonjourner V",
 		pt: "Stonjourner V",
-		de: "Humanolith-V"
+		de: "Humanolith V"
 	},
 
 	illustrator: "5ban Graphics",

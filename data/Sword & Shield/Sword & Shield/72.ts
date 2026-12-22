@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Tapu Koko V",
-		fr: "Tokorico-V",
+		fr: "Tokorico V",
 		es: "Tapu Koko V",
-		it: "Tapu Koko-V",
+		it: "Tapu Koko V",
 		pt: "Tapu Koko V",
-		de: "Kapu-Riki-V"
+		de: "Kapu-Riki V"
 	},
 
 	illustrator: "PLANETA Tsuji",

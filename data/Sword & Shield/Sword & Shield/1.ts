@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Celebi V",
-		fr: "Celebi-V",
+		fr: "Celebi V",
 		es: "Celebi V",
-		it: "Celebi-V",
+		it: "Celebi V",
 		pt: "Celebi V",
-		de: "Celebi-V"
+		de: "Celebi V"
 	},
 
 	illustrator: "PLANETA Igarashi",

@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Wobbuffet V",
-		fr: "Qulbutoké-V",
+		fr: "Qulbutoké V",
 		es: "Wobbuffet V",
-		it: "Wobbuffet-V",
+		it: "Wobbuffet V",
 		pt: "Wobbuffet V",
-		de: "Woingenau-V"
+		de: "Woingenau V"
 	},
 
 	illustrator: "Ayaka Yoshida",
