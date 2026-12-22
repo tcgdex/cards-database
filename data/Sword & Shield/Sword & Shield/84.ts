@@ -92,12 +92,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436544,
+				tcgplayer: 208390,
+				cardtrader: 129185
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436544,
+				tcgplayer: 208390,
+				cardtrader: 129185
+			}
+		}
+	],
 
 	description: {
 		en: "Its tongue is made of gas. If licked, its victim starts shaking constantly until death eventually comes.",
@@ -105,11 +117,6 @@ const card: Card = {
 	},
 
 	dexId: [93],
-
-	thirdParty: {
-		cardmarket: 436544,
-		tcgplayer: 208390
-	}
 }
 
 export default card

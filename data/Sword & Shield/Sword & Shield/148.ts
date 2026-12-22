@@ -76,12 +76,31 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			thirdParty: {
+				tcgplayer: 476084
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436834,
+				tcgplayer: 208468,
+				cardtrader: 129303
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436834,
+				tcgplayer: 208468,
+				cardtrader: 129303
+			}
+		}
+	],
 
 	description: {
 		en: "It knows the forest inside and out. If it comes across a wounded Pokémon, Oranguru will gather medicinal herbs to treat it.",
@@ -89,11 +108,6 @@ const card: Card = {
 	},
 
 	dexId: [765],
-
-	thirdParty: {
-		cardmarket: 436834,
-		tcgplayer: 208468
-	}
 }
 
 export default card

@@ -52,12 +52,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436484,
+				tcgplayer: 208369,
+				cardtrader: 129160
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436484,
+				tcgplayer: 208369,
+				cardtrader: 129160
+			}
+		}
+	],
 
 	description: {
 		en: "Joltik can be found clinging to other Pokémon. It's soaking up static electricity because it can't produce a charge on its own.",
@@ -65,11 +77,6 @@ const card: Card = {
 	},
 
 	dexId: [595],
-
-	thirdParty: {
-		cardmarket: 436484,
-		tcgplayer: 208369
-	}
 }
 
 export default card

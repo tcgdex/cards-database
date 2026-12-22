@@ -59,12 +59,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436759,
+				tcgplayer: 208441,
+				cardtrader: 129271
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436759,
+				tcgplayer: 208441,
+				cardtrader: 129271
+			}
+		}
+	],
 
 	description: {
 		en: "It defends itself by launching spikes, but its aim isn't very good at first. Only after a lot of practice will it improve.",
@@ -72,11 +84,6 @@ const card: Card = {
 	},
 
 	dexId: [597],
-
-	thirdParty: {
-		cardmarket: 436759,
-		tcgplayer: 208441
-	}
 }
 
 export default card

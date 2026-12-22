@@ -86,12 +86,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436699,
+				tcgplayer: 208428,
+				cardtrader: 129248
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436699,
+				tcgplayer: 208428,
+				cardtrader: 129248
+			}
+		}
+	],
 
 	description: {
 		en: "This very aggressive Pokémon will recklessly challenge opponents stronger than itself.",
@@ -99,11 +111,6 @@ const card: Card = {
 	},
 
 	dexId: [264],
-
-	thirdParty: {
-		cardmarket: 436699,
-		tcgplayer: 208428
-	}
 }
 
 export default card

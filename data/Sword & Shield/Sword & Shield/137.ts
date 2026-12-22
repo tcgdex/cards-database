@@ -101,12 +101,24 @@ const card: Card = {
 	retreat: 4,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436794,
+				tcgplayer: 208448,
+				cardtrader: 129285
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436794,
+				tcgplayer: 208448,
+				cardtrader: 129285
+			}
+		}
+	],
 
 	description: {
 		en: "These Pokémon live in herds. Their trunks have incredible grip strength, strong enough to crush giant rocks into powder.",
@@ -114,11 +126,6 @@ const card: Card = {
 	},
 
 	dexId: [879],
-
-	thirdParty: {
-		cardmarket: 436794,
-		tcgplayer: 208448
-	}
 }
 
 export default card

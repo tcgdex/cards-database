@@ -96,12 +96,24 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436439,
+				tcgplayer: 208358,
+				cardtrader: 129142
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436439,
+				tcgplayer: 208358,
+				cardtrader: 129142
+			}
+		}
+	],
 
 	description: {
 		en: "This Pokémon rapidly extends its retractable neck to sink its sharp fangs into distant enemies and take them down.",
@@ -109,11 +121,6 @@ const card: Card = {
 	},
 
 	dexId: [834],
-
-	thirdParty: {
-		cardmarket: 436439,
-		tcgplayer: 208358
-	}
 }
 
 export default card

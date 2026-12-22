@@ -86,12 +86,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436664,
+				tcgplayer: 208418,
+				cardtrader: 129232
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436664,
+				tcgplayer: 208418,
+				cardtrader: 129232
+			}
+		}
+	],
 
 	description: {
 		en: "Its unique style of coiling allows it to blast sand out of its sand sac more efficiently.",
@@ -99,11 +111,6 @@ const card: Card = {
 	},
 
 	dexId: [844],
-
-	thirdParty: {
-		cardmarket: 436664,
-		tcgplayer: 208418
-	}
 }
 
 export default card

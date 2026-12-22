@@ -98,22 +98,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436304,
+				tcgplayer: 208306,
+				cardtrader: 129079
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436304,
+				tcgplayer: 208306,
+				cardtrader: 129079
+			}
+		}
+	],
 
 	description: {
 		en: "Only female Salazzle exist. They emit a gas laden with pheromones to captivate male Salandit.",
 		de: "Es existieren nur weibliche Exemplare. Sie stoßen Pheromongase aus, mit denen sie sich männliche Molunk hörig machen."
 	},
-
-	thirdParty: {
-		cardmarket: 436304,
-		tcgplayer: 208306
-	}
 }
 
 export default card

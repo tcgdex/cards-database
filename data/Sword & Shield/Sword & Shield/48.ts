@@ -67,22 +67,29 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436394,
+				tcgplayer: 208347,
+				cardtrader: 129119
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436394,
+				tcgplayer: 208347,
+				cardtrader: 129119
+			}
+		}
+	],
 
 	description: {
 		en: "A smart and kindhearted Pokémon, it glides across the surface of the sea while its beautiful song echoes around it.",
 		de: "Ein intelligentes und herzensgutes Pokémon. Während es auf dem Meer schwimmt, lässt es seinen herrlichen Gesang erklingen."
 	},
-
-	thirdParty: {
-		cardmarket: 427241,
-		tcgplayer: 208347
-	}
 }
 
 export default card

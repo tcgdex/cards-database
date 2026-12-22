@@ -93,12 +93,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436864,
+				tcgplayer: 208476,
+				cardtrader: 129315
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436864,
+				tcgplayer: 208476,
+				cardtrader: 129315
+			}
+		}
+	],
 
 	description: {
 		en: "Its majestic horns are meant only to impress the opposite gender. They never see use in battle.",
@@ -106,11 +118,6 @@ const card: Card = {
 	},
 
 	dexId: [832],
-
-	thirdParty: {
-		cardmarket: 436864,
-		tcgplayer: 208476
-	}
 }
 
 export default card

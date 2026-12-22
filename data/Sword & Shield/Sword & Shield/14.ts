@@ -86,12 +86,24 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 427196,
+				tcgplayer: 208293,
+				cardtrader: 129053
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 427196,
+				tcgplayer: 208293,
+				cardtrader: 129053
+			}
+		}
+	],
 
 	description: {
 		en: "By drumming, it taps into the power of its special tree stump. The roots of the stump follow its direction in battle.",
@@ -99,11 +111,6 @@ const card: Card = {
 	},
 
 	dexId: [812],
-
-	thirdParty: {
-		cardmarket: 427196,
-		tcgplayer: 208293
-	}
 }
 
 export default card

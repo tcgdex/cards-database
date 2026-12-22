@@ -28,17 +28,24 @@ const card: Card = {
 	energyType: "Special",
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
-
-	thirdParty: {
-		cardmarket: 437024,
-		tcgplayer: 208521
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 437024,
+				tcgplayer: 208521,
+				cardtrader: 129378
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 437024,
+				tcgplayer: 208521,
+				cardtrader: 129378
+			}
+		}
+	],
 }
 
 export default card

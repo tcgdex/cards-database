@@ -99,12 +99,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436549,
+				tcgplayer: 208393,
+				cardtrader: 129187
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436549,
+				tcgplayer: 208393,
+				cardtrader: 129187
+			}
+		}
+	],
 
 	description: {
 		en: "On the night of a full moon, if shadows move on their own and laugh, it must be Gengar's doing.",
@@ -112,11 +124,6 @@ const card: Card = {
 	},
 
 	dexId: [94],
-
-	thirdParty: {
-		cardmarket: 436549,
-		tcgplayer: 208393
-	}
 }
 
 export default card

@@ -74,12 +74,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436494,
+				tcgplayer: 208371,
+				cardtrader: 129165
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436494,
+				tcgplayer: 208371,
+				cardtrader: 129165
+			}
+		}
+	],
 
 	description: {
 		en: "This Pokémon is very popular as a herding dog in the Galar region. As it runs, it generates electricity from the base of its tail.",
@@ -87,11 +99,6 @@ const card: Card = {
 	},
 
 	dexId: [835],
-
-	thirdParty: {
-		cardmarket: 436494,
-		tcgplayer: 208371
-	}
 }
 
 export default card

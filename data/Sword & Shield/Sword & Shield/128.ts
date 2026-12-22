@@ -92,12 +92,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436749,
+				tcgplayer: 208439,
+				cardtrader: 129267
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436749,
+				tcgplayer: 208439,
+				cardtrader: 129267
+			}
+		}
+	],
 
 	description: {
 		en: "What appears to be an iron helmet is actually hardened hair. This Pokémon lives for the thrill of battle.",
@@ -105,11 +117,6 @@ const card: Card = {
 	},
 
 	dexId: [863],
-
-	thirdParty: {
-		cardmarket: 436749,
-		tcgplayer: 208439
-	}
 }
 
 export default card

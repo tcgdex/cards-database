@@ -25,9 +25,9 @@ const card: Card = {
 		en: "Snorlax V",
 		fr: "Ronflex-V",
 		es: "Snorlax V",
-		it: "Snorlax V",
+		it: "Snorlax-V",
 		pt: "Snorlax V",
-		de: "Relaxo V"
+		de: "Relaxo-V"
 	},
 
 	stage: "VMAX",
@@ -70,19 +70,18 @@ const card: Card = {
 	retreat: 4,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437119,
+				tcgplayer: 208459,
+				cardtrader: 129399
+			}
+		}
+	],
 
 	dexId: [143],
-
-	thirdParty: {
-		cardmarket: 437119,
-		tcgplayer: 208459
-	}
 }
 
 export default card

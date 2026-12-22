@@ -60,12 +60,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436689,
+				tcgplayer: 208423,
+				cardtrader: 129242
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436689,
+				tcgplayer: 208423,
+				cardtrader: 129242
+			}
+		}
+	],
 
 	description: {
 		en: "It stands in grasslands, watching the sun's descent from zenith to horizon. This Pokémon has a talent for delivering dynamic kicks.",
@@ -73,11 +85,6 @@ const card: Card = {
 	},
 
 	dexId: [874],
-
-	thirdParty: {
-		cardmarket: 427191,
-		tcgplayer: 208423
-	}
 }
 
 export default card

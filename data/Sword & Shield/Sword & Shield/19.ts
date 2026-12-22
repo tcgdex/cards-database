@@ -91,12 +91,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436264,
+				tcgplayer: 208298,
+				cardtrader: 129063
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436264,
+				tcgplayer: 208298,
+				cardtrader: 129063
+			}
+		}
+	],
 
 	description: {
 		en: "It emits psychic energy to observe and study what's around it—and what's around it can include things over six miles away.",
@@ -104,11 +116,6 @@ const card: Card = {
 	},
 
 	dexId: [826],
-
-	thirdParty: {
-		cardmarket: 436264,
-		tcgplayer: 208298
-	}
 }
 
 export default card

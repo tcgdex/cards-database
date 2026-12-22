@@ -89,22 +89,29 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436389,
+				tcgplayer: 208346,
+				cardtrader: 129117
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436389,
+				tcgplayer: 208346,
+				cardtrader: 129117
+			}
+		}
+	],
 
 	description: {
 		en: "Using its horn, it bores holes in riverbed boulders, making nests to prevent its eggs from washing away.",
 		de: "Es laicht in Löchern, die es mit seinem Horn in Felsen des Flussbettes gebohrt hat, damit seine Eier nicht vom Wasser fortgespült werden."
 	},
-
-	thirdParty: {
-		cardmarket: 436389,
-		tcgplayer: 208346
-	}
 }
 
 export default card

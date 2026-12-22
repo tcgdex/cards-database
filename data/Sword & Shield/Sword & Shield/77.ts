@@ -60,12 +60,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436514,
+				tcgplayer: 208375,
+				cardtrader: 129173
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436514,
+				tcgplayer: 208375,
+				cardtrader: 129173
+			}
+		}
+	],
 
 	description: {
 		en: "It feeds on seaweed, using its teeth to scrape it off rocks. Electric current flows from the tips of its spines.",
@@ -73,11 +85,6 @@ const card: Card = {
 	},
 
 	dexId: [871],
-
-	thirdParty: {
-		cardmarket: 436514,
-		tcgplayer: 208375
-	}
 }
 
 export default card

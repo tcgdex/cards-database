@@ -98,12 +98,24 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436564,
+				tcgplayer: 208397,
+				cardtrader: 129192
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436564,
+				tcgplayer: 208397,
+				cardtrader: 129192
+			}
+		}
+	],
 
 	description: {
 		en: "It drowses and dreams all the time. It's best to leave it be if it's just woken up, as it's a terrible grump when freshly roused from sleep.",
@@ -111,11 +123,6 @@ const card: Card = {
 	},
 
 	dexId: [518],
-
-	thirdParty: {
-		cardmarket: 436564,
-		tcgplayer: 208397
-	}
 }
 
 export default card

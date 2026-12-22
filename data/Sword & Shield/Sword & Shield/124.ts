@@ -92,12 +92,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436729,
+				tcgplayer: 208435,
+				cardtrader: 129259
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436729,
+				tcgplayer: 208435,
+				cardtrader: 129259
+			}
+		}
+	],
 
 	description: {
 		en: "It bounces toward opponents and gouges them with poisonous claws. No more than a scratch is needed to knock out its adversaries.",
@@ -105,11 +117,6 @@ const card: Card = {
 	},
 
 	dexId: [454],
-
-	thirdParty: {
-		cardmarket: 436729,
-		tcgplayer: 208435
-	}
 }
 
 export default card

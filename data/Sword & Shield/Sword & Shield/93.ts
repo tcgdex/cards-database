@@ -62,12 +62,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436584,
+				tcgplayer: 208402,
+				cardtrader: 129201
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436584,
+				tcgplayer: 208402,
+				cardtrader: 129201
+			}
+		}
+	],
 
 	description: {
 		en: "A team of Diglett triplets. It triggers huge earthquakes by burrowing 60 miles underground.",
@@ -75,11 +87,6 @@ const card: Card = {
 	},
 
 	dexId: [51],
-
-	thirdParty: {
-		cardmarket: 436584,
-		tcgplayer: 208402
-	}
 }
 
 export default card

@@ -88,22 +88,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436209,
+				tcgplayer: 208272,
+				cardtrader: 129038
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436209,
+				tcgplayer: 208272,
+				cardtrader: 129038
+			}
+		}
+	],
 
 	description: {
 		en: "It scatters cotton all over the place as a prank. If it gets wet, it'll become too heavy to move and have no choice but to answer for its mischief.",
 		de: "Es verstreut Watte, um Leute zu ärgern. Es hört damit auf, wenn es nass wird, weil es dann zu schwer ist und sich nicht mehr bewegen kann."
 	},
-
-	thirdParty: {
-		cardmarket: 436209,
-		tcgplayer: 208272
-	}
 }
 
 export default card

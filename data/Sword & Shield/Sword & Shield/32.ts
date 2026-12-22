@@ -86,12 +86,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436319,
+				tcgplayer: 208310,
+				cardtrader: 129087
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436319,
+				tcgplayer: 208310,
+				cardtrader: 129087
+			}
+		}
+	],
 
 	description: {
 		en: "It kicks berries right off the branches of trees and then juggles them with its feet, practicing its footwork.",
@@ -99,11 +111,6 @@ const card: Card = {
 	},
 
 	dexId: [814],
-
-	thirdParty: {
-		cardmarket: 436319,
-		tcgplayer: 208310
-	}
 }
 
 export default card

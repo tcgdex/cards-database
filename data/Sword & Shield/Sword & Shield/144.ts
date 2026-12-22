@@ -93,12 +93,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436814,
+				tcgplayer: 208463,
+				cardtrader: 129295
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436814,
+				tcgplayer: 208463,
+				cardtrader: 129295
+			}
+		}
+	],
 
 	description: {
 		en: "When it needs to think, it rotates its head 180 degrees to sharpen its intellectual power.",
@@ -106,11 +118,6 @@ const card: Card = {
 	},
 
 	dexId: [164],
-
-	thirdParty: {
-		cardmarket: 436814,
-		tcgplayer: 208463
-	}
 }
 
 export default card

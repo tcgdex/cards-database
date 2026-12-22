@@ -91,12 +91,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436669,
+				tcgplayer: 208419,
+				cardtrader: 129234
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436669,
+				tcgplayer: 208419,
+				cardtrader: 129234
+			}
+		}
+	],
 
 	description: {
 		en: "When it contracts its body, over 220 pounds of sand sprays from its nose. If it ever runs out of sand, it becomes disheartened.",
@@ -104,11 +116,6 @@ const card: Card = {
 	},
 
 	dexId: [844],
-
-	thirdParty: {
-		cardmarket: 436664,
-		tcgplayer: 208419
-	}
 }
 
 export default card

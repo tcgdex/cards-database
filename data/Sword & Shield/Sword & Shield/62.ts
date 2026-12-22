@@ -75,12 +75,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436444,
+				tcgplayer: 208359,
+				cardtrader: 129144
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436444,
+				tcgplayer: 208359,
+				cardtrader: 129144
+			}
+		}
+	],
 
 	description: {
 		en: "It's so strong that it can knock out some opponents in a single hit, but it also may forget what it's battling midfight.",
@@ -88,11 +100,6 @@ const card: Card = {
 	},
 
 	dexId: [845],
-
-	thirdParty: {
-		cardmarket: 436444,
-		tcgplayer: 208359
-	}
 }
 
 export default card

@@ -92,12 +92,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436429,
+				tcgplayer: 208356,
+				cardtrader: 129138
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436429,
+				tcgplayer: 208356,
+				cardtrader: 129138
+			}
+		}
+	],
 
 	description: {
 		en: "It has many hidden capabilities, such as fingertips that can shoot water and a membrane on its back that it can use to glide through the air.",
@@ -105,11 +117,6 @@ const card: Card = {
 	},
 
 	dexId: [818],
-
-	thirdParty: {
-		cardmarket: 427216,
-		tcgplayer: 208356
-	}
 }
 
 export default card

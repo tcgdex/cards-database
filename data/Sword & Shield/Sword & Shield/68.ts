@@ -75,12 +75,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436474,
+				tcgplayer: 208367,
+				cardtrader: 129156
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436474,
+				tcgplayer: 208367,
+				cardtrader: 129156
+			}
+		}
+	],
 
 	description: {
 		en: "Its antennae, which evolved from a fin, have both positive and negative charges flowing through them.",
@@ -88,11 +100,6 @@ const card: Card = {
 	},
 
 	dexId: [170],
-
-	thirdParty: {
-		cardmarket: 436469,
-		tcgplayer: 208367
-	}
 }
 
 export default card
