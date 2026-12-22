@@ -4,7 +4,8 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Arceus",
-		de: "Arceus"
+		de: "Arceus",
+		fr: "Arceus"
 	},
 
 	illustrator: "Wataru Kawahara",
@@ -31,11 +32,13 @@ const card: Card = {
 			],
 			name: {
 				en: "Bright Flame",
-				de: "Helle Flamme"
+				de: "Helle Flamme",
+				fr: "Flamme éclatante"
 			},
 			effect: {
 				en: "Flip a coin. If tails, discard 2 Energy attached to Arceus.",
-				de: "Wirf 1 Münze. Bei „Zahl“ entferne 2 Energien, die an Arceus angelegt sind, und lege sie auf deinen Ablagestapel."
+				de: "Wirf 1 Münze. Bei „Zahl“ entferne 2 Energien, die an Arceus angelegt sind, und lege sie auf deinen Ablagestapel.",
+				fr: "Lancez une pièce. Si c'est pile, défaussez 2 Énergies attachées à Arceus."
 			},
 			damage: 80,
 
@@ -60,8 +63,9 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				cardmarket: 278861,
-				tcgplayer: 83594
+				cardmarket: 278863,
+				tcgplayer: 83594,
+				cardtrader: 125883
 			}
 		}
 	]

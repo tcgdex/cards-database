@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Lopunny",
-		de: "Schlapor"
+		en: "Lopunny LV. 40",
+		de: "Schlapor",
+		it: "Lopunny",
+		es: "Lopunny"
 	},
 
 	illustrator: "Kyoko Umemoto",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Buneary",
-		de: "Haspiror"
+		de: "Haspiror",
+		it: "Buneary",
+		es: "Buneary"
 	},
 
 	stage: "Stage1",
@@ -49,7 +53,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Hover Heal",
-				de: "Heilgleiten"
+				de: "Heilgleiten",
+				it: "Volteggiacura",
+				es: "Curación flotante"
 			},
 			effect: {
 				en: "Remove all Special Conditions from Lopunny.",
@@ -63,7 +69,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -79,14 +85,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86827,
-				cardmarket: 278893
+				cardmarket: 278893,
+				cardtrader: 125726
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278893,
-				tcgplayer: 86827
+				tcgplayer: 86827,
+				cardtrader: 125726
 			}
 		},
 	],

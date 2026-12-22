@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Porygon-Z G",
-		de: "Porygon-Z G"
+		en: "Porygon-Z G LV. 56",
+		de: "Porygon-Z G",
+		it: "Porygon-Z",
+		es: "Porygon-Z"
 	},
 
 	illustrator: "Nobuyuki Fujimoto",
@@ -45,7 +47,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Ambush",
-				de: "Hinterhalt"
+				de: "Hinterhalt",
+				it: "Imboscata",
+				es: "Emboscada"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 20 damage plus 40 more damage.",
@@ -70,14 +74,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88320,
-				cardmarket: 278898
+				cardmarket: 278898,
+				cardtrader: 125736
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278898,
-				tcgplayer: 88320
+				tcgplayer: 88320,
+				cardtrader: 125736
 			}
 		},
 	],

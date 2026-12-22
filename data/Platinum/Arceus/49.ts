@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Wormadam Plant Cloak",
-		de: "Burmadame Pflanzenumhang"
+		en: "Wormadam Plant Cloak LV. 46",
+		de: "Burmadame Pflanzenumhang",
+		it: "Wormadam Manto Pianta",
+		es: "Wormadam Tronco Planta"
 	},
 
 	illustrator: "Kouki Saitou",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Burmy Plant Cloak",
-		de: "Burmy Pflanzenumhang"
+		de: "Burmy Pflanzenumhang",
+		it: "Burmy Manto Pianta",
+		es: "Burmy Tronco Planta"
 	},
 
 	stage: "Stage1",
@@ -34,7 +38,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Magical Needle",
-				de: "Zaubernadel"
+				de: "Zaubernadel",
+				it: "Agomagico",
+				es: "Aguja mágica"
 			},
 			effect: {
 				en: "Remove 2 damage counters from 1 of your Benched Pokémon.",
@@ -51,7 +57,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Cloak Scale",
-				de: "Umhang-Schuppe"
+				de: "Umhang-Schuppe",
+				it: "Manto Scaglia",
+				es: "Escama de tronco"
 			},
 			effect: {
 				en: "If you have Wormadam Sandy Cloak in play, the Defending Pokémon is now Burned, Confused, and Poisoned.",
@@ -65,7 +73,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -81,14 +89,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90641,
-				cardmarket: 278921
+				cardmarket: 278921,
+				cardtrader: 125782
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278921,
-				tcgplayer: 90641
+				tcgplayer: 90641,
+				cardtrader: 125782
 			}
 		},
 	],

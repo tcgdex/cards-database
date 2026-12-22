@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Gastly",
-		de: "Nebulak"
+		en: "Gastly LV. 15",
+		de: "Nebulak",
+		it: "Gastly",
+		es: "Gastly"
 	},
 
 	illustrator: "Mitsuhiro Arita",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Gnaw",
-				de: "Nagen"
+				de: "Nagen",
+				it: "Rosicchiamento",
+				es: "Roer"
 			},
 
 			damage: 10,
@@ -42,7 +46,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Suffocating Gas",
-				de: "Würgegas"
+				de: "Würgegas",
+				it: "Gas Soffocante",
+				es: "Gas asfixiante"
 			},
 
 			damage: 20,
@@ -53,7 +59,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Darkness",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -76,14 +82,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85655,
-				cardmarket: 278908
+				cardmarket: 278936,
+				cardtrader: 125812
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278908,
-				tcgplayer: 85655
+				cardmarket: 278936,
+				tcgplayer: 85655,
+				cardtrader: 125812
 			}
 		},
 	],

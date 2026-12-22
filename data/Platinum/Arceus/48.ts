@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Shelgon",
-		de: "Draschel"
+		en: "Shelgon LV. 34",
+		de: "Draschel",
+		it: "Shelgon",
+		es: "Shelgon"
 	},
 
 	illustrator: "Atsuko Nishida",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Bagon",
-		de: "Kindwurm"
+		de: "Kindwurm",
+		it: "Bagon",
+		es: "Bagon"
 	},
 
 	stage: "Stage1",
@@ -34,7 +38,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Scrunch",
-				de: "Zähneknirschen"
+				de: "Zähneknirschen",
+				it: "Schiacciamento",
+				es: "Acurruque"
 			},
 			effect: {
 				en: "Flip a coin. If heads, prevent all damage done to Shelgon during your opponent's next turn.",
@@ -50,7 +56,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Dragon Bump",
-				de: "Drachenrempler"
+				de: "Drachenrempler",
+				it: "Dragoscontro",
+				es: "Bote dragón"
 			},
 			effect: {
 				en: "If Shelgon has any basic Fire Energy and any basic Water Energy attached to it, this attack does 40 damage plus 20 more damage.",
@@ -64,7 +72,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Colorless",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -80,14 +88,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 89129,
-				cardmarket: 278920
+				cardmarket: 278920,
+				cardtrader: 125780
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278920,
-				tcgplayer: 89129
+				tcgplayer: 89129,
+				cardtrader: 125780
 			}
 		},
 	],

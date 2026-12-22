@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Wingull",
-		de: "Wingull"
+		en: "Wingull LV. 8",
+		de: "Wingull",
+		it: "Wingull",
+		es: "Wingull"
 	},
 
 	illustrator: "Naoyo Kimura",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Rain Splash",
-				de: "Regenplatscher"
+				de: "Regenplatscher",
+				it: "Spruzzapioggia",
+				es: "Golpe de lluvia"
 			},
 
 			damage: 20,
@@ -40,7 +44,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Lightning",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -63,14 +67,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90611,
-				cardmarket: 278952
+				cardmarket: 278953,
+				cardtrader: 125846
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278952,
-				tcgplayer: 90611
+				cardmarket: 278953,
+				tcgplayer: 90611,
+				cardtrader: 125846
 			}
 		},
 	],

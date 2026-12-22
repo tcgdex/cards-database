@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Tangela",
-		de: "Tangela"
+		en: "Tangela LV. 15",
+		de: "Tangela",
+		it: "Tangela",
+		es: "Tangela"
 	},
 
 	illustrator: "Mitsuhiro Arita",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Absorb",
-				de: "Absorber"
+				de: "Absorber",
+				it: "Assorbimento",
+				es: "Absorber"
 			},
 			effect: {
 				en: "Remove 1 damage counter from Tangela.",
@@ -45,7 +49,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Sleep Powder",
-				de: "Schlafpuder"
+				de: "Schlafpuder",
+				it: "Sonnifero",
+				es: "Somnífero"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Asleep.",
@@ -59,7 +65,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -82,14 +88,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 89746,
-				cardmarket: 278948
+				cardmarket: 278948,
+				cardtrader: 125836
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278948,
-				tcgplayer: 89746
+				tcgplayer: 89746,
+				cardtrader: 125836
 			}
 		},
 	],

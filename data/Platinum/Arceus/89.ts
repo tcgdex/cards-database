@@ -4,7 +4,9 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Old Amber",
-		de: "Altbernstein"
+		de: "Altbernstein",
+		it: "Ambra Antica",
+		es: "Ámbar Viejo"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -40,14 +42,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87849,
-				cardmarket: 278961
+				cardmarket: 278961,
+				cardtrader: 125862
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278961,
-				tcgplayer: 87849
+				tcgplayer: 87849,
+				cardtrader: 125862
 			}
 		},
 	],

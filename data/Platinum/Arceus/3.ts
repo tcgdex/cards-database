@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Heatran",
-		de: "Heatran"
+		en: "Heatran LV. 58",
+		de: "Heatran",
+		it: "Heatran",
+		es: "Heatran"
 	},
 
 	illustrator: "Keiko Moritsugu",
@@ -30,7 +32,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Fire Fang",
-				de: "Feuerzahn"
+				de: "Feuerzahn",
+				it: "Fuocozanna",
+				es: "Colmillo Ígneo"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Burned.",
@@ -48,7 +52,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Magma Mantle",
-				de: "Magmahülle"
+				de: "Magmahülle",
+				it: "Magma-manto",
+				es: "Manto magma"
 			},
 			effect: {
 				en: "Discard the top 3 cards of your deck. This attack does 60 damage plus 20 more damage for each Fire or Metal Energy card you discarded.",
@@ -78,14 +84,16 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 86050,
-				cardmarket: 278875
+				cardmarket: 278875,
+				cardtrader: 125690
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278875,
-				tcgplayer: 86050
+				tcgplayer: 86050,
+				cardtrader: 125690
 			}
 		},
 	],

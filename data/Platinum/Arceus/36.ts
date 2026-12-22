@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Gastly",
-		de: "Nebulak"
+		en: "Gastly LV. 16",
+		de: "Nebulak",
+		it: "Gastly",
+		es: "Gastly"
 	},
 
 	illustrator: "kawayoo",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Lick",
-				de: "Schlecker"
+				de: "Schlecker",
+				it: "Leccata",
+				es: "Lengüetazo"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
@@ -45,7 +49,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Night Shade",
-				de: "Nachtnebel"
+				de: "Nachtnebel",
+				it: "Ombra Notturna",
+				es: "Tinieblas"
 			},
 			effect: {
 				en: "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -59,7 +65,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Darkness",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -82,14 +88,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85654,
-				cardmarket: 278908
+				cardmarket: 278908,
+				cardtrader: 125756
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278908,
-				tcgplayer: 85654
+				tcgplayer: 85654,
+				cardtrader: 125756
 			}
 		},
 	],

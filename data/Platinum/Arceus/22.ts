@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Manectric",
-		de: "Voltenso"
+		en: "Manectric LV. 46",
+		de: "Voltenso",
+		it: "Manectric",
+		es: "Manectric"
 	},
 
 	illustrator: "Mana Ibe",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Electrike",
-		de: "Frizelbliz"
+		de: "Frizelbliz",
+		it: "Electrike",
+		es: "Electrike"
 	},
 
 	stage: "Stage1",
@@ -35,7 +39,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Second Bite",
-				de: "Wunde Stelle"
+				de: "Wunde Stelle",
+				it: "Punto Dolente",
+				es: "Punto débil"
 			},
 			effect: {
 				en: "Does 20 damage plus 10 more damage for each damage counter on the Defending Pokémon.",
@@ -52,7 +58,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Swift",
-				de: "Sternschauer"
+				de: "Sternschauer",
+				it: "Comete",
+				es: "Rapidez"
 			},
 			effect: {
 				en: "This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon.",
@@ -66,7 +74,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -87,14 +95,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87163,
-				cardmarket: 278894
+				cardmarket: 278894,
+				cardtrader: 125728
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278894,
-				tcgplayer: 87163
+				tcgplayer: 87163,
+				cardtrader: 125728
 			}
 		},
 	],

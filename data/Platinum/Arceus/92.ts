@@ -4,7 +4,9 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Dome Fossil",
-		de: "Domfossil"
+		de: "Domfossil",
+		it: "Domofossile",
+		es: "Fósil Domo"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -41,14 +43,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84869,
-				cardmarket: 278964
+				cardmarket: 278964,
+				cardtrader: 125868
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278964,
-				tcgplayer: 84869
+				tcgplayer: 84869,
+				cardtrader: 125868
 			}
 		},
 	],

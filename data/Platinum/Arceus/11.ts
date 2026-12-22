@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Toxicroak",
-		de: "Toxiquak"
+		en: "Toxicroak LV. 44",
+		de: "Toxiquak",
+		it: "Toxicroak",
+		es: "Toxicroak"
 	},
 
 	illustrator: "Kouki Saitou",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Croagunk",
-		de: "Glibunkel"
+		de: "Glibunkel",
+		it: "Croagunk",
+		es: "Croagunk"
 	},
 
 	stage: "Stage1",
@@ -34,7 +38,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Corner",
-				de: "Bedrängen"
+				de: "Bedrängen",
+				it: "Trappola",
+				es: "Arrinconar"
 			},
 			effect: {
 				en: "The Defending Pokémon can't retreat during your opponent's next turn.",
@@ -50,7 +56,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Convert Blow",
-				de: "Umwandlungsschlag"
+				de: "Umwandlungsschlag",
+				it: "Convertisoffio",
+				es: "Convertir golpe"
 			},
 			effect: {
 				en: "If Toxicroak has any Psychic Energy attached to it, the Defending Pokémon is now Poisoned. If Toxicroak has any Fighting Energy attached to it, this attack does 30 damage plus 30 more damage.",
@@ -64,7 +72,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Psychic",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -80,14 +88,16 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 90009,
-				cardmarket: 278883
+				cardmarket: 278883,
+				cardtrader: 125706
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278883,
-				tcgplayer: 90009
+				tcgplayer: 90009,
+				cardtrader: 125706
 			}
 		},
 	],

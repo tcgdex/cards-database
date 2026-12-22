@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Rattata",
-		de: "Rattfratz"
+		en: "Rattata LV. 12",
+		de: "Rattfratz",
+		it: "Rattata",
+		es: "Rattata"
 	},
 
 	illustrator: "Miki Tanaka",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Lunge",
-				de: "Ausfall"
+				de: "Ausfall",
+				it: "Affondo",
+				es: "Embestida"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
@@ -43,7 +47,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -57,14 +61,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88619,
-				cardmarket: 278945
+				cardmarket: 278945,
+				cardtrader: 125830
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278945,
-				tcgplayer: 88619
+				tcgplayer: 88619,
+				cardtrader: 125830
 			}
 		},
 	],

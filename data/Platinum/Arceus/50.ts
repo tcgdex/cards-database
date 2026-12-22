@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Wormadam Sandy Cloak",
-		de: "Burmadame Sandumhang"
+		en: "Wormadam Sandy Cloak LV. 45",
+		de: "Burmadame Sandumhang",
+		it: "Wormadam Manto Sabbia",
+		es: "Wormadam Tronco Arena"
 	},
 
 	illustrator: "Atsuko Nishida",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Burmy Sandy Cloak",
-		de: "Burmy Sandumhang"
+		de: "Burmy Sandumhang",
+		it: "Burmy Manto Sabbia",
+		es: "Burmy Tronco Arena"
 	},
 
 	stage: "Stage1",
@@ -34,7 +38,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Hang Down",
-				de: "Herunterhängen"
+				de: "Herunterhängen",
+				it: "Tirar Giù",
+				es: "Prender"
 			},
 
 			damage: 30,
@@ -48,7 +54,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Cloak Headbutt",
-				de: "Umhang-Kopfnuss"
+				de: "Umhang-Kopfnuss",
+				it: "Manto Bottintensta",
+				es: "Cabezazo tronco"
 			},
 			effect: {
 				en: "If you have Wormadam Trash Cloak in play, this attack does 60 damage plus 30 more damage.",
@@ -62,7 +70,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -85,14 +93,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90644,
-				cardmarket: 278922
+				cardmarket: 278922,
+				cardtrader: 125784
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278922,
-				tcgplayer: 90644
+				tcgplayer: 90644,
+				cardtrader: 125784
 			}
 		},
 	],

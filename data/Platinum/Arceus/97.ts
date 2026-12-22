@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Gengar LV.X",
-		de: "Gengar"
+		en: "Gengar LV. X",
+		de: "Gengar",
+		it: "Gengar",
+		es: "Gengar"
 	},
 	illustrator: "Shizurow",
 	rarity: "Rare Holo LV.X",
@@ -43,7 +45,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Compound Pain",
-				de: "Schmerzverbund"
+				de: "Schmerzverbund",
+				it: "Peggiopena",
+				es: "Hurgar en la Herida"
 			},
 			effect: {
 				en: "This attack does 30 damage to each of your opponent's Pokémon that already has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -69,7 +73,9 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				tcgplayer: 85682
+				tcgplayer: 85682,
+				cardmarket: 278969,
+				cardtrader: 125875
 			}
 		},
 	],

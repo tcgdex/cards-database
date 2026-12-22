@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Wormadam Trash Cloak",
-		de: "Burmadame Lumpenumhang"
+		en: "Wormadam Trash Cloak LV. 44",
+		de: "Burmadame Lumpenumhang",
+		it: "Wormadam Manto Scarti",
+		es: "Wormadam Tronco Basura"
 	},
 
 	illustrator: "Miki Tanaka",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Burmy Trash Cloak",
-		de: "Burmy Lumpenumhang"
+		de: "Burmy Lumpenumhang",
+		it: "Burmy Manto Scarti",
+		es: "Burmy Tronco Basura"
 	},
 
 	stage: "Stage1",
@@ -34,7 +38,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Cloak Shard",
-				de: "Umhang-Scherbe"
+				de: "Umhang-Scherbe",
+				it: "Manto Frammento",
+				es: "Astilla de tronco"
 			},
 			effect: {
 				en: "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. If you have Wormadam Plant Cloak in play, this attack does 40 damage to that Pokémon instead. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -49,7 +55,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Serve Trash",
-				de: "Müll servieren"
+				de: "Müll servieren",
+				it: "Serviscarti",
+				es: "Servir basura"
 			},
 			effect: {
 				en: "You may search your opponent's discard pile for any 1 card, show it to your opponent, and put it on top of his or her deck.",
@@ -63,7 +71,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -86,14 +94,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90646,
-				cardmarket: 278923
+				cardmarket: 278923,
+				cardtrader: 125786
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278923,
-				tcgplayer: 90646
+				tcgplayer: 90646,
+				cardtrader: 125786
 			}
 		},
 	],

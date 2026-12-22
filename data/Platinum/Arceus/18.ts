@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Glalie",
-		de: "Firnontor"
+		en: "Glalie LV. 46",
+		de: "Firnontor",
+		it: "Glalie",
+		es: "Glalie"
 	},
 
 	illustrator: "Hiroki Fuchino",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Snorunt",
-		de: "Schneppke"
+		de: "Schneppke",
+		it: "Snorunt",
+		es: "Snorunt"
 	},
 
 	stage: "Stage1",
@@ -35,7 +39,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Wreck",
-				de: "Abreißen"
+				de: "Abreißen",
+				it: "Naufragio",
+				es: "Naufragio"
 			},
 			effect: {
 				en: "If there is any Stadium card in play, this attack does 20 damage plus 50 more damage. Discard that Stadium card.",
@@ -52,7 +58,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Avalanche",
-				de: "Lawine"
+				de: "Lawine",
+				it: "Slavina",
+				es: "Alud"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -66,7 +74,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Metal",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -82,14 +90,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85756,
-				cardmarket: 278890
+				cardmarket: 278890,
+				cardtrader: 125720
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278890,
-				tcgplayer: 85756
+				tcgplayer: 85756,
+				cardtrader: 125720
 			}
 		},
 	],

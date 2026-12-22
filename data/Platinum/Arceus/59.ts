@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Charmander",
-		de: "Glumanda"
+		en: "Charmander LV. 13",
+		de: "Glumanda",
+		it: "Charmander",
+		es: "Charmander"
 	},
 
 	illustrator: "Suwama Chiaki",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Call for Friends",
-				de: "Freundesruf"
+				de: "Freundesruf",
+				it: "Cerca Amici",
+				es: "Llamar a los amigos"
 			},
 			effect: {
 				en: "Search your deck for a Fire Basic Pokémon, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
@@ -44,7 +48,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Steady Firebreathing",
-				de: "Stetiger Feuerhauch"
+				de: "Stetiger Feuerhauch",
+				it: "Soffiofuoco Mirato",
+				es: "Lanzallamas continuo"
 			},
 
 			damage: 20,
@@ -55,7 +61,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Water",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -71,14 +77,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84217,
-				cardmarket: 278931
+				cardmarket: 278931,
+				cardtrader: 125802
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278931,
-				tcgplayer: 84217
+				tcgplayer: 84217,
+				cardtrader: 125802
 			}
 		},
 	],

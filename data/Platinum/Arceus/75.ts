@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Snorunt",
-		de: "Schneppke"
+		en: "Snorunt LV. 16",
+		de: "Schneppke",
+		it: "Snorunt",
+		es: "Snorunt"
 	},
 
 	illustrator: "Yuka Morii",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Ice Breath",
-				de: "Eishauch"
+				de: "Eishauch",
+				it: "Ghiacciospiro",
+				es: "Aliento gélido"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
@@ -44,7 +48,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Double Headbutt",
-				de: "Doppelte Kopfnuss"
+				de: "Doppelte Kopfnuss",
+				it: "Doppio Bottintesta",
+				es: "Cabezazo doble"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 20 damage times the number of heads.",
@@ -58,7 +64,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Metal",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -74,14 +80,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 89403,
-				cardmarket: 278947
+				cardmarket: 278947,
+				cardtrader: 125834
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278947,
-				tcgplayer: 89403
+				tcgplayer: 89403,
+				cardtrader: 125834
 			}
 		},
 	],

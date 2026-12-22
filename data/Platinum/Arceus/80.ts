@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Wingull",
-		de: "Wingull"
+		en: "Wingull LV. 5",
+		de: "Wingull",
+		it: "Wingull",
+		es: "Wingull"
 	},
 
 	illustrator: "Kyoko Umemoto",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Glide",
-				de: "Gleiten"
+				de: "Gleiten",
+				it: "Aliante",
+				es: "Planeo"
 			},
 
 			damage: 10,
@@ -42,7 +46,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Slashing Strike",
-				de: "Schlitzender Schlag"
+				de: "Schlitzender Schlag",
+				it: "Lacerattacco",
+				es: "Golpe cuchillazo"
 			},
 			effect: {
 				en: "During your next turn, Wingull can't use Slashing Strike.",
@@ -56,7 +62,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Lightning",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -79,14 +85,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90610,
-				cardmarket: 278952
+				cardmarket: 278952,
+				cardtrader: 125844
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278952,
-				tcgplayer: 90610
+				tcgplayer: 90610,
+				cardtrader: 125844
 			}
 		},
 	],

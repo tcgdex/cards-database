@@ -4,7 +4,9 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Lucky Egg",
-		de: "Glücks-Ei"
+		de: "Glücks-Ei",
+		it: "Fortunuovo",
+		es: "Huevo afortunado"
 	},
 
 	illustrator: "Nobuyuki Fujimoto",
@@ -24,14 +26,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86892,
-				cardmarket: 278960
+				cardmarket: 278960,
+				cardtrader: 125860
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278960,
-				tcgplayer: 86892
+				tcgplayer: 86892,
+				cardtrader: 125860
 			}
 		},
 	],

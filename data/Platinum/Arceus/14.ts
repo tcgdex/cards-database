@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Bronzong",
-		de: "Bronzong"
+		en: "Bronzong LV. 49",
+		de: "Bronzong",
+		it: "Bronzong",
+		es: "Bronzong"
 	},
 
 	illustrator: "Atsuko Nishida",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Bronzor",
-		de: "Bronzel"
+		de: "Bronzel",
+		it: "Bronzor",
+		es: "Bronzor"
 	},
 
 	stage: "Stage1",
@@ -35,7 +39,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Oracle Arrow",
-				de: "Orakelpfeil"
+				de: "Orakelpfeil",
+				it: "Frecciaoracolo",
+				es: "Flecha Oráculo"
 			},
 			effect: {
 				en: "Choose 1 of your opponent's Pokémon that has any damage counters on it. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -51,7 +57,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Antigravity",
-				de: "Anti-Schwerkraft"
+				de: "Anti-Schwerkraft",
+				it: "Antigravità",
+				es: "Antigravedad"
 			},
 			effect: {
 				en: "The Retreat Cost for Bronzong is 0 until the end of your next turn.",
@@ -65,7 +73,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -88,14 +96,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 83995,
-				cardmarket: 278886
+				cardmarket: 278886,
+				cardtrader: 125712
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278886,
-				tcgplayer: 83995
+				tcgplayer: 83995,
+				cardtrader: 125712
 			}
 		},
 	],

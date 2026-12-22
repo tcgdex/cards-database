@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Graveler",
-		de: "Georok"
+		en: "Graveler LV. 37",
+		de: "Georok",
+		it: "Graveler",
+		es: "Graveler"
 	},
 
 	illustrator: "Sachiko Adachi",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Geodude",
-		de: "Kleinstein"
+		de: "Kleinstein",
+		it: "Geodude",
+		es: "Geodude"
 	},
 
 	stage: "Stage1",
@@ -35,7 +39,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Tackle",
-				de: "Tackle"
+				de: "Tackle",
+				it: "Azione",
+				es: "Placaje"
 			},
 
 			damage: 30,
@@ -49,7 +55,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Double-edge",
-				de: "Risikotackle"
+				de: "Risikotackle",
+				it: "Sdoppiatore",
+				es: "Doble Filo"
 			},
 			effect: {
 				en: "Graveler does 10 damage to itself.",
@@ -63,7 +71,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Grass",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -86,14 +94,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85894,
-				cardmarket: 278909
+				cardmarket: 278909,
+				cardtrader: 125758
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278909,
-				tcgplayer: 85894
+				tcgplayer: 85894,
+				cardtrader: 125758
 			}
 		},
 	],

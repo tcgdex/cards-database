@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Geodude",
-		de: "Kleinstein"
+		en: "Geodude LV. 14",
+		de: "Kleinstein",
+		it: "Geodude",
+		es: "Geodude"
 	},
 
 	illustrator: "Motofumi Fujiwara",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Stone Barrage",
-				de: "Fels-Stakkato"
+				de: "Fels-Stakkato",
+				it: "Sassaiola",
+				es: "Bombardeo roca"
 			},
 			effect: {
 				en: "Flip a coin until you get tails. This attack does 10 damage times the number of heads.",
@@ -43,7 +47,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Grass",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -66,14 +70,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85693,
-				cardmarket: 278937
+				cardmarket: 278937,
+				cardtrader: 125814
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278937,
-				tcgplayer: 85693
+				tcgplayer: 85693,
+				cardtrader: 125814
 			}
 		},
 	],
