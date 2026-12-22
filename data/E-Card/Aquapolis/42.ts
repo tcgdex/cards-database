@@ -81,14 +81,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 90361,
-				cardmarket: 275068
+				cardmarket: 275114,
+				cardtrader: 110153
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 90361,
-				cardmarket: 275068
+				cardmarket: 275114,
+				cardtrader: 110153
 			}
 		},
 	]
