@@ -73,11 +73,24 @@ const card: Card = {
 	description: {
 		en: "It flashes the light-emitting spots on its body, which drains its opponent's will to fight. It takes the opportunity to scuttle away and hide.",
 	},
-
-	thirdParty: {
-		cardmarket: 284226,
-		tcgplayer: 101465
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284226,
+				tcgplayer: 101465,
+				cardtrader: 109927
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284226,
+				tcgplayer: 101465,
+				cardtrader: 109927
+			}
+		}
+	],
 }
 
 export default card

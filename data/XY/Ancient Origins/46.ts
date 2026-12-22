@@ -104,11 +104,24 @@ const card: Card = {
 	description: {
 		en: "It lures prey close with hypnotic motions, then wraps its tentacles around it before finishing it off with digestive fluids.",
 	},
-
-	thirdParty: {
-		cardmarket: 284227,
-		tcgplayer: 101466
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284227,
+				tcgplayer: 101466,
+				cardtrader: 109929
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284227,
+				tcgplayer: 101466,
+				cardtrader: 109929
+			}
+		}
+	],
 }
 
 export default card

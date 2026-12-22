@@ -106,11 +106,27 @@ const card: Card = {
 	description: {
 		en: "It accumulates negative ions in the atmosphere to blast out 10,000-volt lightning bolts.",
 	},
-
-	thirdParty: {
-		cardmarket: 284207,
-		tcgplayer: 101447
-	}
+	variants: [
+		{
+			type: "normal"
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284207,
+				tcgplayer: 101447,
+				cardtrader: 109895
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284207,
+				tcgplayer: 101447,
+				cardtrader: 109895
+			}
+		}
+	],
 }
 
 export default card

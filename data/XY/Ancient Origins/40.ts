@@ -85,11 +85,24 @@ const card: Card = {
 	description: {
 		en: "The same rocks that form its body have been found in ground layers around the world.",
 	},
-
-	thirdParty: {
-		cardmarket: 284221,
-		tcgplayer: 101462
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284221,
+				tcgplayer: 101462,
+				cardtrader: 109919
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284221,
+				tcgplayer: 101462,
+				cardtrader: 109919
+			}
+		}
+	],
 }
 
 export default card

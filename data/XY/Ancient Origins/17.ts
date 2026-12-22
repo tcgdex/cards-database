@@ -98,11 +98,27 @@ const card: Card = {
 	description: {
 		en: "When volcanic ash darkened the atmosphere, it is said that Volcarona's fire provided a replacement for the sun.",
 	},
-
-	thirdParty: {
-		cardmarket: 284198,
-		tcgplayer: 100622
-	}
+	variants: [
+		{
+			type: "normal"
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284198,
+				tcgplayer: 100622,
+				cardtrader: 109879
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284198,
+				tcgplayer: 100622,
+				cardtrader: 109879
+			}
+		}
+	],
 }
 
 export default card

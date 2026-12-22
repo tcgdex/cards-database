@@ -101,11 +101,24 @@ const card: Card = {
 	description: {
 		en: "It is formed by two Beldum joining together. Its two brains are linked, amplifying its psychic power.",
 	},
-
-	thirdParty: {
-		cardmarket: 284229,
-		tcgplayer: 101470
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284229,
+				tcgplayer: 101470,
+				cardtrader: 109933
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284229,
+				tcgplayer: 101470,
+				cardtrader: 109933
+			}
+		}
+	],
 }
 
 export default card

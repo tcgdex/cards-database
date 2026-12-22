@@ -8,7 +8,7 @@ const card: Card = {
 		es: "Energía Destello",
 		it: "Energia Flash",
 		pt: "Energia Lampejante",
-		de: "BlitzEnergie"
+		de: "Blitz-Energie"
 	},
 
 	illustrator: "5ban Graphics",
@@ -26,11 +26,24 @@ const card: Card = {
 	},
 
 	energyType: "Special",
-
-	thirdParty: {
-		cardmarket: 284264,
-		tcgplayer: 101505
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284264,
+				tcgplayer: 101505,
+				cardtrader: 110001
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284264,
+				tcgplayer: 101505,
+				cardtrader: 110001
+			}
+		}
+	],
 }
 
 export default card

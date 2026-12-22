@@ -5,10 +5,10 @@ const card: Card = {
 	name: {
 		en: "Ace Trainer",
 		fr: "Top Dresseur",
-		es: "Entrenadores Guay",
+		es: "Entrenadores Guays",
 		it: "Fantallenatori",
 		pt: "Treinador Ás",
-		de: "AssTrainer"
+		de: "Ass-Trainer"
 	},
 
 	illustrator: "Ken Sugimori",
@@ -26,11 +26,29 @@ const card: Card = {
 	},
 
 	trainerType: "Supporter",
-
-	thirdParty: {
-		cardmarket: 284250,
-		tcgplayer: 101491
-	}
+	variants: [
+		{
+			type: "normal"
+		},
+		{
+			type: "normal",
+			stamp: ["ace-trainer"],
+			thirdParty: {
+				cardmarket: 284250,
+				tcgplayer: 101491,
+				cardtrader: 109973
+			}
+		},
+		{
+			type: "reverse",
+			stamp: ["ace-trainer"],
+			thirdParty: {
+				cardmarket: 284250,
+				tcgplayer: 101491,
+				cardtrader: 109973
+			}
+		}
+	],
 }
 
 export default card

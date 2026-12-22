@@ -66,11 +66,24 @@ const card: Card = {
 	description: {
 		en: "In the distant past, it was somewhat stronger than the horribly weak descendants that exist today.",
 	},
-
-	thirdParty: {
-		cardmarket: 284200,
-		tcgplayer: 101440
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284200,
+				tcgplayer: 101440,
+				cardtrader: 109882
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284200,
+				tcgplayer: 101440,
+				cardtrader: 109882
+			}
+		}
+	],
 }
 
 export default card

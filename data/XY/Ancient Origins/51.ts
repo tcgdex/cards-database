@@ -99,11 +99,24 @@ const card: Card = {
 	description: {
 		en: "Its body is said to be harder than any kind of metal. A study has revealed that its body is hollow.",
 	},
-
-	thirdParty: {
-		cardmarket: 284232,
-		tcgplayer: 101473
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284232,
+				tcgplayer: 101473,
+				cardtrader: 109939
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284232,
+				tcgplayer: 101473,
+				cardtrader: 109939
+			}
+		}
+	],
 }
 
 export default card

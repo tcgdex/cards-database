@@ -51,10 +51,10 @@ const card: Card = {
 			effect: {
 				en: "Once during your turn (before your attack), you may heal 20 damage from each of your Pokémon.",
 				fr: "Une seule fois pendant votre tour (avant votre attaque), vous pouvez soigner 20 dégâts à chacun de vos Pokémon.",
-				es: "Una vez durante tu turno, puedes curar 20 puntos de daño a cada uno de tus Pokémon.",
-				it: "Una sola volta durante il tuo turno, puoi curare ciascuno dei tuoi Pokémon da 20 danni.",
+				es: "Una vez durante tu turno (antes de tu ataque), puedes curar 20 puntos de daño a cada uno de tus Pokémon.",
+				it: "Una sola volta durante il tuo turno, prima di attaccare, puoi curare ciascuno dei tuoi Pokémon da 20 danni.",
 				pt: "Uma vez durante o seu turno, você poderá curar 20 pontos de dano de cada um dos seus Pokémon.",
-				de: "Einmal während deines Zuges kannst du 20 Schadenspunkte bei jedem deiner Pokémon heilen."
+				de: "Einmal während deines Zuges (vor deinem Angriff) kannst du 20 Schadenspunkte bei jedem deiner Pokémon heilen."
 			},
 		},
 	],
@@ -105,11 +105,27 @@ const card: Card = {
 	description: {
 		en: "It has the power to predict the future. Its power peaks when it is protecting its Trainer.",
 	},
-
-	thirdParty: {
-		cardmarket: 284235,
-		tcgplayer: 101476
-	}
+	variants: [
+		{
+			type: "normal"
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284235,
+				tcgplayer: 101476,
+				cardtrader: 109945
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284235,
+				tcgplayer: 101476,
+				cardtrader: 109945
+			}
+		}
+	],
 }
 
 export default card

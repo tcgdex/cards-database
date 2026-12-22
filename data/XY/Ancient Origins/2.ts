@@ -69,11 +69,24 @@ const card: Card = {
 	description: {
 		en: "The honey it drools from its mouth smells so atrocious, it can curl noses more than a mile away.",
 	},
-
-	thirdParty: {
-		cardmarket: 284183,
-		tcgplayer: 100614
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284183,
+				tcgplayer: 100614,
+				cardtrader: 109851
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284183,
+				tcgplayer: 100614,
+				cardtrader: 109851
+			}
+		}
+	],
 }
 
 export default card

@@ -5,7 +5,7 @@ const card: Card = {
 	name: {
 		en: "M Rayquaza EX",
 		fr: "M-Rayquaza EX",
-		es: "M-Rayquaza EX",
+		es: "M Rayquaza EX",
 		it: "M Rayquaza EX",
 		pt: "M-Rayquaza EX",
 		de: "M-Rayquaza EX"
@@ -39,11 +39,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			cost: [
-				"Colorless",
-				"Colorless",
-				"Colorless",
-			],
+			cost: ["Colorless", "Colorless", "Colorless", "Colorless", "Colorless", "Colorless"],
 			name: {
 				en: "Emerald Break",
 				fr: "Bris'Émeraude",
@@ -103,11 +99,23 @@ const card: Card = {
 			de: "{title}: Wenn 1 deiner Pokémon zu diesem Pokémon wird, heile allen Schaden bei diesem Pokémon."
 		}
 	}],
-
-	thirdParty: {
-		cardmarket: 284279,
-		tcgplayer: 101520
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284279,
+				tcgplayer: 101520,
+				cardtrader: 110017
+			}
+		},
+		{
+			type: "holo",
+			size: "jumbo",
+			thirdParty: {
+				tcgplayer: 211509
+			}
+		}
+	],
 }
 
 export default card

@@ -8,7 +8,7 @@ const card: Card = {
 		es: "Correo de Entrenadores",
 		it: "Posta Allenatori",
 		pt: "Correio de Treinadores",
-		de: "TrainerPost"
+		de: "Trainer-Post"
 	},
 
 	illustrator: "Toyste Beach",
@@ -26,11 +26,16 @@ const card: Card = {
 	},
 
 	trainerType: "Item",
-
-	thirdParty: {
-		cardmarket: 284281,
-		tcgplayer: 101522
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284281,
+				tcgplayer: 101522,
+				cardtrader: 110019
+			}
+		}
+	],
 }
 
 export default card

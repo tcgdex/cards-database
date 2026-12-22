@@ -66,11 +66,24 @@ const card: Card = {
 	description: {
 		en: "Its scientific name is \"Oddium Wanderus.\" At night, it is said to walk nearly 1,000 feet on its two roots.",
 	},
-
-	thirdParty: {
-		cardmarket: 284182,
-		tcgplayer: 100613
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284182,
+				tcgplayer: 100613,
+				cardtrader: 109849
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284182,
+				tcgplayer: 100613,
+				cardtrader: 109849
+			}
+		}
+	],
 }
 
 export default card

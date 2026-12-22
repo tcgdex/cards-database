@@ -4,8 +4,8 @@ import Set from '../Ancient Origins'
 const card: Card = {
 	name: {
 		en: "M Sceptile EX",
-		fr: "M-Jungko EX",
-		es: "M-Sceptile EX",
+		fr: "M Jungko EX",
+		es: "M Sceptile EX",
 		it: "M Sceptile EX",
 		pt: "M-Sceptile EX",
 		de: "M-Gewaldro EX"
@@ -39,10 +39,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			cost: [
-				"Grass",
-				"Colorless",
-			],
+			cost: ["Grass", "Grass", "Colorless", "Colorless"],
 			name: {
 				en: "Jagged Saber",
 				fr: "Sabre Tranchant",
@@ -95,11 +92,16 @@ const card: Card = {
 			de: "{title}: Verhindere alle Effekte von Fähigkeiten gegnerischer Pokémon, die diesem Pokémon zugefügt werden."
 		}
 	}],
-
-	thirdParty: {
-		cardmarket: 284189,
-		tcgplayer: 100618
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284189,
+				tcgplayer: 100618,
+				cardtrader: 109862
+			}
+		}
+	],
 }
 
 export default card

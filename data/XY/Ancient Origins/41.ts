@@ -102,11 +102,24 @@ const card: Card = {
 	description: {
 		en: "It flies across the sky at Mach speeds. Removing the seal on its chest makes its internal energy go out of control.",
 	},
-
-	thirdParty: {
-		cardmarket: 284216,
-		tcgplayer: 101463
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284222,
+				tcgplayer: 101463,
+				cardtrader: 109921
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284222,
+				tcgplayer: 101463,
+				cardtrader: 109921
+			}
+		}
+	],
 }
 
 export default card

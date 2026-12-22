@@ -82,11 +82,24 @@ const card: Card = {
 	description: {
 		en: "It's covered in a slimy membrane that makes any punches or kicks slide off it harmlessly.",
 	},
-
-	thirdParty: {
-		cardmarket: 284239,
-		tcgplayer: 101480
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284239,
+				tcgplayer: 101480,
+				cardtrader: 109952
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284239,
+				tcgplayer: 101480,
+				cardtrader: 109952
+			}
+		}
+	],
 }
 
 export default card

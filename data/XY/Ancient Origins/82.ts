@@ -8,7 +8,7 @@ const card: Card = {
 		es: "Energía Peligrosa",
 		it: "Energia Pericolo",
 		pt: "Energia Perigoso",
-		de: "GefahrEnergie"
+		de: "Gefahr-Energie"
 	},
 
 	illustrator: "5ban Graphics",
@@ -26,11 +26,24 @@ const card: Card = {
 	},
 
 	energyType: "Special",
-
-	thirdParty: {
-		cardmarket: 284263,
-		tcgplayer: 101504
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284263,
+				tcgplayer: 101504,
+				cardtrader: 109999
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284263,
+				tcgplayer: 101504,
+				cardtrader: 109999
+			}
+		}
+	],
 }
 
 export default card

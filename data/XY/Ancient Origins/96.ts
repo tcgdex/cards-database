@@ -4,11 +4,11 @@ import Set from '../Ancient Origins'
 const card: Card = {
 	name: {
 		en: "Primal Kyogre EX",
-		fr: "PrimoKyogre EX",
+		fr: "Primo-Kyogre EX",
 		es: "Kyogre Primigenio EX",
 		it: "Archeo Kyogre EX",
 		pt: "Kyogre PrimitivoEX",
-		de: "ProtoKyogre EX"
+		de: "Proto-Kyogre EX"
 	},
 
 	illustrator: "5ban Graphics",
@@ -97,11 +97,23 @@ const card: Card = {
 			de: "{title}: Wenn 1 deiner Pokémon zu diesem Pokémon wird, heile allen Schaden bei diesem Pokémon."
 		}
 	}],
-
-	thirdParty: {
-		cardmarket: 284277,
-		tcgplayer: 101518
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284277,
+				tcgplayer: 101518,
+				cardtrader: 110015
+			}
+		},
+		{
+			type: "holo",
+			size: "jumbo",
+			thirdParty: {
+				tcgplayer: 211511
+			}
+		}
+	],
 }
 
 export default card
