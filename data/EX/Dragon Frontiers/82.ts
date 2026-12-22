@@ -27,7 +27,12 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 277287,
+				tcgplayer: 90085,
+				cardtrader: 115698
+			}
 		},
 		{
 			type: "normal",
@@ -40,6 +45,14 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["paul-atanassov"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277287,
+				tcgplayer: 90085,
+				cardtrader: 115698
+			}
 		},
 	]
 }

@@ -84,7 +84,12 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "holo"
+			type: "holo",
+			thirdParty: {
+				cardmarket: 277206,
+				tcgplayer: 83549,
+				cardtrader: 115535
+			}
 		},
 		{
 			type: "holo",
@@ -93,6 +98,14 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["tom-roos"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277206,
+				tcgplayer: 83549,
+				cardtrader: 115535
+			}
 		}
 	]
 }

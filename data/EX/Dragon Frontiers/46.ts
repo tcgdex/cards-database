@@ -50,11 +50,24 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 277251,
+				tcgplayer: 84942,
+				cardtrader: 115625
+			}
 		},
 		{
 			type: "normal",
 			stamp: ["set-logo"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277251,
+				tcgplayer: 84942,
+				cardtrader: 115625
+			}
 		}
 	]
 }

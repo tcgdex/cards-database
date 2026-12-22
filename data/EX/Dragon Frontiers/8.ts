@@ -83,11 +83,24 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "holo"
+			type: "holo",
+			thirdParty: {
+				cardmarket: 277213,
+				tcgplayer: 87781,
+				cardtrader: 115549
+			}
 		},
 		{
 			type: "holo",
 			stamp: ["set-logo"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277213,
+				tcgplayer: 87781,
+				cardtrader: 115549
+			}
 		}
 	]
 }
