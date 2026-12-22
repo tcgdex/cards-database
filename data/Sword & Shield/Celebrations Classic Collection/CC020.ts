@@ -62,7 +62,7 @@ const card: Card = {
 			type: 'holo',
 			stamp: ['25th-celebration'],
 			thirdParty: {
-				cardmarket: 576747,
+				cardmarket: 576790,
 				tcgplayer: 250301
 			}
 		},
