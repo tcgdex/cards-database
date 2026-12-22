@@ -3,12 +3,12 @@ import Set from '../Ancient Origins'
 
 const card: Card = {
 	name: {
-		en: "Primal Kyogre-EX",
-		fr: "Primo-Kyogre-EX",
-		es: "Kyogre Primigenio-EX",
-		it: "Archeo Kyogre-EX",
+		en: "Primal Kyogre EX",
+		fr: "Primo-Kyogre EX",
+		es: "Kyogre Primigenio EX",
+		it: "Archeo Kyogre EX",
 		pt: "Kyogre PrimitivoEX",
-		de: "Proto-Kyogre-EX"
+		de: "Proto-Kyogre EX"
 	},
 
 	illustrator: "5ban Graphics",
