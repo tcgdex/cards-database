@@ -27,7 +27,12 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 277278,
+				tcgplayer: 84425,
+				cardtrader: 115679
+			}
 		},
 		{
 			type: "normal",
@@ -48,6 +53,14 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["tristan-robinson"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277278,
+				tcgplayer: 84425,
+				cardtrader: 115679
+			}
 		}
 	]
 }

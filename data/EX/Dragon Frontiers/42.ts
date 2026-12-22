@@ -73,7 +73,12 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 277247,
+				tcgplayer: 90342,
+				cardtrader: 115617
+			}
 		},
 		{
 			type: "normal",
@@ -82,6 +87,14 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["jun-hasebe"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277247,
+				tcgplayer: 90342,
+				cardtrader: 115617
+			}
 		}
 	]
 }
