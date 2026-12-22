@@ -72,13 +72,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Rockruff",
+		de: "Wuffels",
+		fr: "Rocabot",
+		it: "Rockruff",
+		es: "Rockruff",
+		pt: "Rockruff"
+	},
 	variants: [
 		{
 			type: "normal",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907692,
-				tcgplayer: 716481
+				tcgplayer: 716481,
+				cardtrader: 406746
 			}
 		}
 	],

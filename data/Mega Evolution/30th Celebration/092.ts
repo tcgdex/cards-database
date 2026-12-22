@@ -55,13 +55,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Eevee",
+		de: "Evoli",
+		fr: "Évoli",
+		it: "Eevee",
+		es: "Eevee",
+		pt: "Eevee"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907699,
-				tcgplayer: 696835
+				tcgplayer: 696835,
+				cardtrader: 406753
 			}
 		}
 	],

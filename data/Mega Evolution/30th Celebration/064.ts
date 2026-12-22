@@ -35,11 +35,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "This attack does 50 damage to each of your opponent's Pokémon <em>ex</em>. <em>(Don't apply Weakness and Resistance for Benched Pokémon.)</em>",
-			fr: "Cette attaque inflige 50 dégâts à chacun des Pokémon-<em>ex</em> de votre adversaire. <em>(N'appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc.)</em>",
-			de: "Diese Attacke fügt jedem Pokémon-<em>ex</em> deines Gegners 50 Schadenspunkte zu. <em>(Wende Schwäche und Resistenz bei Pokémon auf der Bank nicht an.)</em>",
-			es: "Este ataque hace 50 puntos de daño a cada uno de los Pokémon <em>ex</em> de tu rival. <em>(No apliques Debilidad y Resistencia a los Pokémon en Banca)</em>.",
-			it: "Questo attacco infligge 50 danni a ciascuno dei Pokémon-<em>ex</em> del tuo avversario. <em>Non applicare debolezza e resistenza ai Pokémon in panchina</em>.",
+			en: "This attack does 50 damage to each of your opponent’s Pokémon ex. (Don’t apply Weakness and Resistance for Benched Pokémon.)",
+			fr: "Cette attaque inflige 50 dégâts à chacun des Pokémon-ex de votre adversaire. (N’appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc.)",
+			de: "Diese Attacke fügt jedem Pokémon-ex deines Gegners 50 Schadenspunkte zu. (Wende Schwäche und Resistenz bei Pokémon auf der Bank nicht an.)",
+			es: "Este ataque hace 50 puntos de daño a cada uno de los Pokémon ex de tu rival. (No apliques Debilidad y Resistencia a los Pokémon en Banca).",
+			it: "Questo attacco infligge 50 danni a ciascuno dei Pokémon-ex del tuo avversario. Non applicare debolezza e resistenza ai Pokémon in panchina.",
 			'es-mx': "Este ataque hace 50 puntos de daño a cada uno de los Pokémon <em>ex</em> de tu rival. <em>(No apliques Debilidad y Resistencia a los Pokémon en Banca).</em>",
 			pt: "Este ataque causa 50 pontos de dano a cada um dos Pokémon ex do seu oponente. (Não aplique Fraqueza e Resistência aos Pokémon no Banco.)"
 		},
@@ -88,7 +88,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907671,
-				tcgplayer: 716463
+				tcgplayer: 716463,
+				cardtrader: 406725
 			}
 		}
 	],

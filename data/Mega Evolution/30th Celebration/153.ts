@@ -31,7 +31,7 @@ const card: Card = {
 			es: "Armonía Colorida",
 			it: "Armonia Variopinta",
 			'es-mx': "Armonía Colorida",
-			pt: "Harmonia Colorida 50×"
+			pt: "Harmonia Colorida"
 		},
 
 		effect: {
@@ -55,13 +55,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Eevee",
+		de: "Evoli",
+		fr: "Évoli",
+		it: "Eevee",
+		es: "Eevee",
+		pt: "Eevee"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907758,
-				tcgplayer: 716231
+				tcgplayer: 716231,
+				cardtrader: 406814
 			}
 		}
 	],

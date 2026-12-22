@@ -39,11 +39,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "If your opponent's Active Pokémon is a Pokémon <em>ex</em>, this attack does 80 more damage.",
-			fr: "Si le Pokémon Actif de votre adversaire est un Pokémon-<em>ex</em>, cette attaque inflige 80 dégâts supplémentaires.",
-			de: "Wenn das Aktive Pokémon deines Gegners ein Pokémon-<em>ex</em> ist, fügt diese Attacke 80 Schadenspunkte mehr zu.",
-			es: "Si el Pokémon Activo de tu rival es un Pokémon <em>ex</em>, este ataque hace 80 puntos de daño más.",
-			it: "Se il Pokémon attivo del tuo avversario è un Pokémon-<em>ex</em>, questo attacco infligge 80 danni in più.",
+			en: "If your opponent’s Active Pokémon is a Pokémon ex, this attack does 80 more damage.",
+			fr: "Si le Pokémon Actif de votre adversaire est un Pokémon-ex, cette attaque inflige 80 dégâts supplémentaires.",
+			de: "Wenn das Aktive Pokémon deines Gegners ein Pokémon-ex ist, fügt diese Attacke 80 Schadenspunkte mehr zu.",
+			es: "Si el Pokémon Activo de tu rival es un Pokémon ex, este ataque hace 80 puntos de daño más.",
+			it: "Se il Pokémon attivo del tuo avversario è un Pokémon-ex, questo attacco infligge 80 danni in più.",
 			'es-mx': "Si el Pokémon Activo de tu rival es un Pokémon <em>ex</em>, este ataque hace 80 puntos de daño más.",
 			pt: "Se o Pokémon Ativo do seu oponente for um Pokémon ex, este ataque causará 80 pontos de dano a mais."
 		},
@@ -65,7 +65,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907656,
-				tcgplayer: 712949
+				tcgplayer: 712949,
+				cardtrader: 406710
 			}
 		}
 	],

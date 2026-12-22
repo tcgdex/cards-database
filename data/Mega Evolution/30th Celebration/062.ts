@@ -52,11 +52,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "Discard 2 <span class=\"energy-symbol Lightning\" title=\"Lightning\">Lightning</span> Energy from this Pokémon.",
-			fr: "Défaussez 2 Énergies <span class=\"energy-symbol Lightning\" title=\"Électrique\">Lightning</span> de ce Pokémon.",
-			de: "Lege 2 <span class=\"energy-symbol Lightning\" title=\"Elektro\">Lightning</span>-Energien von diesem Pokémon auf deinen Ablagestapel.",
-			es: "Descarta 2 Energías <span class=\"energy-symbol Lightning\" title=\"Rayo\">Lightning</span> de este Pokémon.",
-			it: "Scarta due Energie <span class=\"energy-symbol Lightning\" title=\"Lampo\">Lightning</span> da questo Pokémon.",
+			en: "Discard 2 {L} Energy from this Pokémon.",
+			fr: "Défaussez 2 Énergies {L} de ce Pokémon.",
+			de: "Lege 2 {L}-Energien von diesem Pokémon auf deinen Ablagestapel.",
+			es: "Descarta 2 Energías {L} de este Pokémon.",
+			it: "Scarta due Energie {L} da questo Pokémon.",
 			'es-mx': "Descarta 2 Energías <span class=\"energy-symbol Lightning\" title=\"Rayo\">Lightning</span> de este Pokémon.",
 			pt: "Descarte 2 Energias Lightning deste Pokémon."
 		},
@@ -78,7 +78,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907669,
-				tcgplayer: 716461
+				tcgplayer: 716461,
+				cardtrader: 406723
 			}
 		}
 	],

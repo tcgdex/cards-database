@@ -31,7 +31,7 @@ const card: Card = {
 			es: "Insolación",
 			it: "Batosta Solare",
 			'es-mx': "Derrumbe Solar",
-			pt: "Surra Solar 30×"
+			pt: "Surra Solar"
 		},
 
 		effect: {
@@ -60,13 +60,22 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Eevee",
+		de: "Evoli",
+		fr: "Évoli",
+		it: "Eevee",
+		es: "Eevee",
+		pt: "Eevee"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907677,
-				tcgplayer: 696834
+				tcgplayer: 696834,
+				cardtrader: 406731
 			}
 		}
 	],

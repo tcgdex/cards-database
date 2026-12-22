@@ -19,7 +19,11 @@ const card: Card = {
 	category: "Trainer",
 	effect: {
 		en: "Switch your Active Pokémon with 1 of your Benched Pokémon.",
-		pt: "Troque o seu Pokémon Ativo por 1 dos seus Pokémon no Banco."
+		pt: "Troque o seu Pokémon Ativo por 1 dos seus Pokémon no Banco.",
+		de: "Tausche dein Aktives Pokémon gegen 1 Pokémon auf deiner Bank aus.",
+		fr: "Échangez votre Pokémon Actif contre l’un de vos Pokémon de Banc.",
+		it: "Scambia il tuo Pokémon attivo con uno nella tua panchina.",
+		es: "Cambia tu Pokémon Activo por uno de tus Pokémon en Banca."
 	},
 
 	trainerType: "Item",
@@ -30,7 +34,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907734,
-				tcgplayer: 716516
+				tcgplayer: 716516,
+				cardtrader: 406788
 			}
 		}
 	],

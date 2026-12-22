@@ -35,7 +35,7 @@ const card: Card = {
 			es: "Cola Férrea",
 			it: "Codacciaio",
 			'es-mx': "Cola de Hierro",
-			pt: "Cauda de Ferro 20×"
+			pt: "Cauda de Ferro"
 		},
 
 		effect: {
@@ -65,7 +65,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907646,
-				tcgplayer: 712943
+				tcgplayer: 712943,
+				cardtrader: 406700
 			}
 		}
 	],

@@ -73,13 +73,22 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Zorua",
+		de: "Zorua",
+		fr: "Zorua",
+		it: "Zorua",
+		es: "Zorua",
+		pt: "Zorua"
+	},
 	variants: [
 		{
 			type: "normal",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907703,
-				tcgplayer: 716489
+				tcgplayer: 716489,
+				cardtrader: 406757
 			}
 		}
 	],

@@ -71,13 +71,22 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Cherubi",
+		de: "Kikugi",
+		fr: "Ceribou",
+		it: "Cherubi",
+		es: "Cherubi",
+		pt: "Cherubi"
+	},
 	variants: [
 		{
 			type: "normal",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907613,
-				tcgplayer: 716441
+				tcgplayer: 716441,
+				cardtrader: 406668
 			}
 		}
 	],

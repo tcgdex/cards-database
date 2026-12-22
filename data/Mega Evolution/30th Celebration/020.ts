@@ -39,11 +39,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "Switch this Pokémon with 1 of your Benched Pokémon. If you do, switch out your opponent's Active Pokémon to the Bench. <em>(Your opponent chooses the new Active Pokémon.)</em>",
-			fr: "Échangez ce Pokémon contre l'un de vos Pokémon de Banc. Dans ce cas, envoyez le Pokémon Actif de votre adversaire sur le Banc. <em>(Votre adversaire choisit le nouveau Pokémon Actif.)</em>",
-			de: "Tausche dieses Pokémon gegen 1 Pokémon auf deiner Bank aus. Wenn du das machst, wechsle das Aktive Pokémon deines Gegners auf seine Bank aus. <em>(Dein Gegner wählt das neue Aktive Pokémon.)</em>",
-			es: "Cambia este Pokémon por uno de tus Pokémon en Banca. Si lo haces, mueve el Pokémon Activo de tu rival a la Banca. <em>(Tu rival elige el nuevo Pokémon Activo)</em>.",
-			it: "Scambia questo Pokémon con uno nella tua panchina. Se lo fai, sposta il Pokémon attivo del tuo avversario nella sua panchina. <em>Il tuo avversario sceglie il nuovo Pokémon attivo</em>.",
+			en: "Switch this Pokémon with 1 of your Benched Pokémon. If you do, switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)",
+			fr: "Échangez ce Pokémon contre l’un de vos Pokémon de Banc. Dans ce cas, envoyez le Pokémon Actif de votre adversaire sur le Banc. (Votre adversaire choisit le nouveau Pokémon Actif.)",
+			de: "Tausche dieses Pokémon gegen 1 Pokémon auf deiner Bank aus. Wenn du das machst, wechsle das Aktive Pokémon deines Gegners auf seine Bank aus. (Dein Gegner wählt das neue Aktive Pokémon.)",
+			es: "Cambia este Pokémon por uno de tus Pokémon en Banca. Si lo haces, mueve el Pokémon Activo de tu rival a la Banca. (Tu rival elige el nuevo Pokémon Activo).",
+			it: "Scambia questo Pokémon con uno nella tua panchina. Se lo fai, sposta il Pokémon attivo del tuo avversario nella sua panchina. Il tuo avversario sceglie il nuovo Pokémon attivo.",
 			'es-mx': "Cambia este Pokémon por 1 de tus Pokémon en Banca. Si lo haces, mueve el Pokémon Activo de tu rival a la Banca. <em>(Tu rival elige el nuevo Pokémon Activo).</em>",
 			pt: "Troque este Pokémon por 1 dos seus Pokémon no Banco. Se fizer isso, mande o Pokémon Ativo do seu oponente para o Banco. (O seu oponente escolhe o novo Pokémon Ativo.)"
 		},
@@ -65,7 +65,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907627,
-				tcgplayer: 716453
+				tcgplayer: 716453,
+				cardtrader: 406681
 			}
 		}
 	],

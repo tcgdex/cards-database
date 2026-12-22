@@ -89,7 +89,9 @@ const card: Card = {
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
-				cardmarket: 908354
+				cardmarket: 908354,
+				tcgplayer: 717605,
+				cardtrader: 406813
 			}
 		}
 	],

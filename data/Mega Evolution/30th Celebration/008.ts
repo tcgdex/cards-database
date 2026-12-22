@@ -83,13 +83,22 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Spewpa",
+		de: "Puponcho",
+		fr: "Pérégrain",
+		it: "Spewpa",
+		es: "Spewpa",
+		pt: "Spewpa"
+	},
 	variants: [
 		{
 			type: "normal",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907614,
-				tcgplayer: 716442
+				tcgplayer: 716442,
+				cardtrader: 406669
 			}
 		}
 	],

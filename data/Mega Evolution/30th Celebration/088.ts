@@ -73,13 +73,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Nidoran♀",
+		de: "Nidoran♀",
+		fr: "Nidoran♀",
+		it: "Nidoran♀",
+		es: "Nidoran♀",
+		pt: "Nidoran♀"
+	},
 	variants: [
 		{
 			type: "normal",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907695,
-				tcgplayer: 716484
+				tcgplayer: 716484,
+				cardtrader: 406749
 			}
 		}
 	],

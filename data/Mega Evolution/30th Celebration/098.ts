@@ -62,13 +62,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Deino",
+		de: "Kapuno",
+		fr: "Solochi",
+		it: "Deino",
+		es: "Deino",
+		pt: "Deino"
+	},
 	variants: [
 		{
 			type: "normal",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907705,
-				tcgplayer: 716491
+				tcgplayer: 716491,
+				cardtrader: 406759
 			}
 		}
 	],

@@ -71,13 +71,22 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Hisuian Zorua",
+		de: "Hisui-Zorua",
+		fr: "Zorua de Hisui",
+		it: "Zorua di Hisui",
+		es: "Zorua de Hisui",
+		pt: "Zorua de Hisui"
+	},
 	variants: [
 		{
 			type: "normal",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907730,
-				tcgplayer: 716512
+				tcgplayer: 716512,
+				cardtrader: 406784
 			}
 		}
 	],

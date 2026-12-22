@@ -38,11 +38,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "Put up to 3 <span class=\"energy-symbol Dragon\" title=\"Dragon\">Dragon</span> Pokémon from your discard pile onto your Bench.",
-			fr: "Placez jusqu'à 3 Pokémon <span class=\"energy-symbol Dragon\" title=\"Dragon\">Dragon</span> de votre pile de défausse sur votre Banc.",
-			de: "Lege bis zu 3 <span class=\"energy-symbol Dragon\" title=\"Drache\">Dragon</span>-Pokémon aus deinem Ablagestapel auf deine Bank.",
-			es: "Pon hasta 3 Pokémon <span class=\"energy-symbol Dragon\" title=\"Dragón\">Dragon</span> de tu pila de descartes en tu Banca.",
-			it: "Prendi fino a tre Pokémon <span class=\"energy-symbol Dragon\" title=\"Drago\">Dragon</span> dalla tua pila degli scarti e mettili nella tua panchina.",
+			en: "Put up to 3 {N} Pokémon from your discard pile onto your Bench.",
+			fr: "Placez jusqu’à 3 Pokémon {N} de votre pile de défausse sur votre Banc.",
+			de: "Lege bis zu 3 {N}-Pokémon aus deinem Ablagestapel auf deine Bank.",
+			es: "Pon hasta 3 Pokémon {N} de tu pila de descartes en tu Banca.",
+			it: "Prendi fino a tre Pokémon {N} dalla tua pila degli scarti e mettili nella tua panchina.",
 			'es-mx': "Pon hasta 3 Pokémon <span class=\"energy-symbol Dragon\" title=\"Dragón\">Dragon</span> de tu pila de descartes en tu Banca.",
 			pt: "Coloque até 3 Pokémon Dragon da sua pilha de descarte no seu Banco."
 		},
@@ -75,13 +75,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Shelgon",
+		de: "Draschel",
+		fr: "Drackhaus",
+		it: "Shelgon",
+		es: "Shelgon",
+		pt: "Shelgon"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907760,
-				tcgplayer: 716233
+				tcgplayer: 716233,
+				cardtrader: 406817
 			}
 		}
 	],

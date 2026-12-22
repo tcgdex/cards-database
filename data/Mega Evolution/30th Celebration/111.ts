@@ -57,13 +57,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Jangmo-o",
+		de: "Miniras",
+		fr: "Bébécaille",
+		it: "Jangmo-o",
+		es: "Jangmo-o",
+		pt: "Jangmo-o"
+	},
 	variants: [
 		{
 			type: "normal",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907718,
-				tcgplayer: 716504
+				tcgplayer: 716504,
+				cardtrader: 406772
 			}
 		}
 	],
