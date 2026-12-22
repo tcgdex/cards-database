@@ -53,7 +53,7 @@ const card: Card = {
 			es: "Llamarada Animada",
 			it: "Fiamma Gioiosa",
 			'es-mx': "Llamarada Animada",
-			pt: "Fogo Feliz 70×"
+			pt: "Fogo Feliz"
 		},
 
 		effect: {
@@ -83,7 +83,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907621,
-				tcgplayer: 716448
+				tcgplayer: 716448,
+				cardtrader: 406676
 			}
 		}
 	],

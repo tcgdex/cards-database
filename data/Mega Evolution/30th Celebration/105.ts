@@ -88,13 +88,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Cosmoem",
+		de: "Cosmovum",
+		fr: "Cosmovum",
+		it: "Cosmoem",
+		es: "Cosmoem",
+		pt: "Cosmoem"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907712,
-				tcgplayer: 716498
+				tcgplayer: 716498,
+				cardtrader: 406766
 			}
 		}
 	],

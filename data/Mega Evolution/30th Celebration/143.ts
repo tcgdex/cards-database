@@ -44,12 +44,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Hakamo-o",
+		de: "Mediras",
+		fr: "Écaïd",
+		it: "Hakamo-o",
+		es: "Hakamo-o",
+		pt: "Hakamo-o"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
-				cardmarket: 908352
+				cardmarket: 908352,
+				tcgplayer: 717621,
+				cardtrader: 406804
 			}
 		}
 	],

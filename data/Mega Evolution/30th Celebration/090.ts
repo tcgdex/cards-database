@@ -78,13 +78,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Haunter",
+		de: "Alpollo",
+		fr: "Spectrum",
+		it: "Haunter",
+		es: "Haunter",
+		pt: "Haunter"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907697,
-				tcgplayer: 716485
+				tcgplayer: 716485,
+				cardtrader: 406751
 			}
 		}
 	],

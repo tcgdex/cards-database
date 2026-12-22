@@ -39,11 +39,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "This attack does 30 more damage for each <span class=\"energy-symbol Water\" title=\"Water\">Water</span> Energy attached to this Pokémon.",
-			fr: "Cette attaque inflige 30 dégâts supplémentaires pour chaque Énergie <span class=\"energy-symbol Water\" title=\"Eau\">Water</span> attachée à ce Pokémon.",
-			de: "Diese Attacke fügt für jede an dieses Pokémon angelegte <span class=\"energy-symbol Water\" title=\"Wasser\">Water</span>-Energie 30 Schadenspunkte mehr zu.",
-			es: "Este ataque hace 30 puntos de daño más por cada Energía <span class=\"energy-symbol Water\" title=\"Agua\">Water</span> unida a este Pokémon.",
-			it: "Questo attacco infligge 30 danni in più per ogni Energia <span class=\"energy-symbol Water\" title=\"Acqua\">Water</span> assegnata a questo Pokémon.",
+			en: "This attack does 30 more damage for each {W} Energy attached to this Pokémon.",
+			fr: "Cette attaque inflige 30 dégâts supplémentaires pour chaque Énergie {W} attachée à ce Pokémon.",
+			de: "Diese Attacke fügt für jede an dieses Pokémon angelegte {W}-Energie 30 Schadenspunkte mehr zu.",
+			es: "Este ataque hace 30 puntos de daño más por cada Energía {W} unida a este Pokémon.",
+			it: "Questo attacco infligge 30 danni in più per ogni Energia {W} assegnata a questo Pokémon.",
 			'es-mx': "Este ataque hace 30 puntos de daño más por cada Energía <span class=\"energy-symbol Water\" title=\"Agua\">Water</span> unida a este Pokémon.",
 			pt: "Este ataque causa 30 pontos de dano a mais para cada Energia Water ligada a este Pokémon."
 		},
@@ -65,7 +65,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907625,
-				tcgplayer: 716452
+				tcgplayer: 716452,
+				cardtrader: 406680
 			}
 		}
 	],

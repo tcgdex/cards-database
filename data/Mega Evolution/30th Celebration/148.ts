@@ -38,11 +38,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "This attack does 30 damage to 1 of your opponent's Pokémon for each damage counter on that Pokémon. <em>(Don't apply Weakness and Resistance for Benched Pokémon.)</em>",
-			fr: "Cette attaque inflige 30 dégâts à l'un des Pokémon de votre adversaire pour chaque marqueur de dégâts sur ce Pokémon-là. <em>(N'appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc.)</em>",
-			de: "Diese Attacke fügt 1 Pokémon deines Gegners für jede Schadensmarke auf jenem Pokémon 30 Schadenspunkte zu. <em>(Wende Schwäche und Resistenz bei Pokémon auf der Bank nicht an.)</em>",
-			es: "Este ataque hace 30 puntos de daño a uno de los Pokémon de tu rival por cada contador de daño en ese Pokémon. <em>(No apliques Debilidad y Resistencia a los Pokémon en Banca)</em>.",
-			it: "Questo attacco infligge 30 danni a uno dei Pokémon del tuo avversario per ogni segnalino danno presente su quel Pokémon. <em>Non applicare debolezza e resistenza ai Pokémon in panchina</em>.",
+			en: "This attack does 30 damage to 1 of your opponent’s Pokémon for each damage counter on that Pokémon. (Don’t apply Weakness and Resistance for Benched Pokémon.)",
+			fr: "Cette attaque inflige 30 dégâts à l’un des Pokémon de votre adversaire pour chaque marqueur de dégâts sur ce Pokémon-là. (N’appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc.)",
+			de: "Diese Attacke fügt 1 Pokémon deines Gegners für jede Schadensmarke auf jenem Pokémon 30 Schadenspunkte zu. (Wende Schwäche und Resistenz bei Pokémon auf der Bank nicht an.)",
+			es: "Este ataque hace 30 puntos de daño a uno de los Pokémon de tu rival por cada contador de daño en ese Pokémon. (No apliques Debilidad y Resistencia a los Pokémon en Banca).",
+			it: "Questo attacco infligge 30 danni a uno dei Pokémon del tuo avversario per ogni segnalino danno presente su quel Pokémon. Non applicare debolezza e resistenza ai Pokémon in panchina.",
 			'es-mx': "Este ataque hace 30 puntos de daño a 1 de los Pokémon de tu rival por cada contador de daño en ese Pokémon. <em>(No apliques Debilidad y Resistencia a los Pokémon en Banca).</em>",
 			pt: "Este ataque causa 30 pontos de dano a 1 dos Pokémon do seu oponente para cada contador de dano naquele Pokémon. (Não aplique Fraqueza e Resistência aos Pokémon no Banco.)"
 		},
@@ -70,13 +70,22 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Frogadier",
+		de: "Amphizel",
+		fr: "Croâporal",
+		it: "Frogadier",
+		es: "Frogadier",
+		pt: "Frogadier"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907755,
-				tcgplayer: 716230
+				tcgplayer: 716230,
+				cardtrader: 406809
 			}
 		}
 	],

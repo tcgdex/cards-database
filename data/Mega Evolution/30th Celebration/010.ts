@@ -49,13 +49,22 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Vulpix",
+		de: "Vulpix",
+		fr: "Goupix",
+		it: "Vulpix",
+		es: "Vulpix",
+		pt: "Vulpix"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907736,
-				tcgplayer: 716444
+				tcgplayer: 716444,
+				cardtrader: 406671
 			}
 		}
 	],

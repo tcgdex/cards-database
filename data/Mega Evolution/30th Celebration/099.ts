@@ -71,13 +71,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Zweilous",
+		de: "Duodino",
+		fr: "Diamat",
+		it: "Zweilous",
+		es: "Zweilous",
+		pt: "Zweilous"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907706,
-				tcgplayer: 716492
+				tcgplayer: 716492,
+				cardtrader: 406760
 			}
 		}
 	],

@@ -39,11 +39,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "The Defending Pokémon's Weakness is now <span class=\"energy-symbol Lightning\" title=\"Lightning\">Lightning</span> until the end of your next turn. <em>(Apply Weakness as ×2.)</em>",
-			fr: "La Faiblesse du Pokémon Défenseur est maintenant de type <span class=\"energy-symbol Lightning\" title=\"Électrique\">Lightning</span> jusqu'à la fin de votre prochain tour. <em>(Appliquez une Faiblesse de ×2.)</em>",
-			de: "Die Schwäche des Verteidigenden Pokémon ist bis zum Ende deines nächsten Zuges jetzt <span class=\"energy-symbol Lightning\" title=\"Elektro\">Lightning</span>. <em>(Verrechne Schwäche als ×2.)</em>",
-			es: "La Debilidad del Pokémon Defensor pasa a ser <span class=\"energy-symbol Lightning\" title=\"Rayo\">Lightning</span> hasta el final de tu próximo turno. <em>(Aplica una Debilidad de × 2)</em>.",
-			it: "La debolezza del Pokémon difensore diventa <span class=\"energy-symbol Lightning\" title=\"Lampo\">Lightning</span> fino alla fine del tuo prossimo turno. <em>La debolezza è</em><em> ×2</em>.",
+			en: "The Defending Pokémon’s Weakness is now {L} until the end of your next turn. (Apply Weakness as ×2.)",
+			fr: "La Faiblesse du Pokémon Défenseur est maintenant de type {L} jusqu’à la fin de votre prochain tour. (Appliquez une Faiblesse de ×2.)",
+			de: "Die Schwäche des Verteidigenden Pokémon ist bis zum Ende deines nächsten Zuges jetzt {L}. (Verrechne Schwäche als ×2.)",
+			es: "La Debilidad del Pokémon Defensor pasa a ser {L} hasta el final de tu próximo turno. (Aplica una Debilidad de × 2).",
+			it: "La debolezza del Pokémon difensore diventa {L} fino alla fine del tuo prossimo turno. La debolezza è ×2.",
 			'es-mx': "La Debilidad del Pokémon Defensor ahora es <span class=\"energy-symbol Lightning\" title=\"Rayo\">Lightning</span> hasta el final de tu próximo turno. <em>(Aplica</em> <em>Debilidad de × 2).</em>",
 			pt: "A Fraqueza do Pokémon Defensor agora é Lightning até o final do seu próximo turno. (Aplique Fraqueza de ×2.)"
 		},
@@ -65,7 +65,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907647,
-				tcgplayer: 712944
+				tcgplayer: 712944,
+				cardtrader: 406701
 			}
 		}
 	],

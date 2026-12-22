@@ -39,11 +39,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "Discard a <span class=\"energy-symbol Fire\" title=\"Fire\">Fire</span> Energy, a <span class=\"energy-symbol Water\" title=\"Water\">Water</span> Energy, and a <span class=\"energy-symbol Lightning\" title=\"Lightning\">Lightning</span> Energy from this Pokémon.",
-			fr: "Défaussez une Énergie <span class=\"energy-symbol Fire\" title=\"Feu\">Fire</span>, une Énergie <span class=\"energy-symbol Water\" title=\"Eau\">Water</span> et une Énergie <span class=\"energy-symbol Lightning\" title=\"Électrique\">Lightning</span> de ce Pokémon.",
-			de: "Lege 1 <span class=\"energy-symbol Fire\" title=\"Feuer\">Fire</span>-Energie, 1 <span class=\"energy-symbol Water\" title=\"Wasser\">Water</span>-Energie und 1 <span class=\"energy-symbol Lightning\" title=\"Elektro\">Lightning</span>-Energie von diesem Pokémon auf deinen Ablagestapel.",
-			es: "Descarta 1 Energía <span class=\"energy-symbol Fire\" title=\"Fuego\">Fire</span>, 1 Energía <span class=\"energy-symbol Water\" title=\"Agua\">Water</span> y 1 Energía <span class=\"energy-symbol Lightning\" title=\"Rayo\">Lightning</span> de este Pokémon.",
-			it: "Scarta un'Energia <span class=\"energy-symbol Fire\" title=\"Fuoco\">Fire</span>, un'Energia <span class=\"energy-symbol Water\" title=\"Acqua\">Water</span> e un'Energia <span class=\"energy-symbol Lightning\" title=\"Lampo\">Lightning</span> da questo Pokémon.",
+			en: "Discard a {R} Energy, a {W} Energy, and a {L} Energy from this Pokémon.",
+			fr: "Défaussez une Énergie {R}, une Énergie {W} et une Énergie {L} de ce Pokémon.",
+			de: "Lege 1 {R}-Energie, 1 {W}-Energie und 1 {L}-Energie von diesem Pokémon auf deinen Ablagestapel.",
+			es: "Descarta 1 Energía {R}, 1 Energía {W} y 1 Energía {L} de este Pokémon.",
+			it: "Scarta un’Energia {R}, un’Energia {W} e un’Energia {L} da questo Pokémon.",
 			'es-mx': "Descarta 1 Energía <span class=\"energy-symbol Fire\" title=\"Fuego\">Fire</span>, 1 Energía <span class=\"energy-symbol Water\" title=\"Agua\">Water</span> y 1 Energía <span class=\"energy-symbol Lightning\" title=\"Rayo\">Lightning</span> de este Pokémon.",
 			pt: "Descarte uma Energia Fire, uma Energia Water e uma Energia Lightning deste Pokémon."
 		},
@@ -70,7 +70,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907728,
-				tcgplayer: 716510
+				tcgplayer: 716510,
+				cardtrader: 406782
 			}
 		}
 	],

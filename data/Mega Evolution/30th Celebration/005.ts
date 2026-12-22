@@ -78,7 +78,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907611,
-				tcgplayer: 716439
+				tcgplayer: 716439,
+				cardtrader: 406666
 			}
 		}
 	],

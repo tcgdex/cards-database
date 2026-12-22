@@ -64,13 +64,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Lampent",
+		de: "Laternecto",
+		fr: "Mélancolux",
+		it: "Lampent",
+		es: "Lampent",
+		pt: "Lampent"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907745,
-				tcgplayer: 716224
+				tcgplayer: 716224,
+				cardtrader: 406798
 			}
 		}
 	],

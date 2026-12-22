@@ -39,11 +39,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "During your opponent's next turn, this Pokémon takes 60 less damage from attacks <em>(after applying Weakness and Resistance)</em>.",
-			fr: "Pendant le prochain tour de votre adversaire, ce Pokémon subit 60 dégâts de moins provenant des attaques <em>(après application de la Faiblesse et de la Résistance)</em>.",
-			de: "Während des nächsten Zuges deines Gegners werden diesem Pokémon durch Attacken 60 Schadenspunkte weniger zugefügt <em>(nachdem Schwäche und Resistenz verrechnet wurden)</em>.",
-			es: "Durante el próximo turno de tu rival, los ataques hacen 60 puntos de daño menos a este Pokémon <em>(después de aplicar Debilidad y Resistencia)</em>.",
-			it: "Durante il prossimo turno del tuo avversario, questo Pokémon subisce 60 danni in meno dagli attacchi, <em>dopo aver applicato debolezza e resistenza</em>.",
+			en: "During your opponent’s next turn, this Pokémon takes 60 less damage from attacks (after applying Weakness and Resistance).",
+			fr: "Pendant le prochain tour de votre adversaire, ce Pokémon subit 60 dégâts de moins provenant des attaques (après application de la Faiblesse et de la Résistance).",
+			de: "Während des nächsten Zuges deines Gegners werden diesem Pokémon durch Attacken 60 Schadenspunkte weniger zugefügt (nachdem Schwäche und Resistenz verrechnet wurden).",
+			es: "Durante el próximo turno de tu rival, los ataques hacen 60 puntos de daño menos a este Pokémon (después de aplicar Debilidad y Resistencia).",
+			it: "Durante il prossimo turno del tuo avversario, questo Pokémon subisce 60 danni in meno dagli attacchi, dopo aver applicato debolezza e resistenza.",
 			'es-mx': "Durante el próximo turno de tu rival, este Pokémon recibe 60 puntos de daño menos de ataques <em>(después de aplicar Debilidad y Resistencia)</em>.",
 			pt: "Durante o próximo turno do seu oponente, este Pokémon receberá 60 pontos de dano a menos de ataques (depois de aplicar Fraqueza e Resistência)."
 		},
@@ -63,13 +63,22 @@ const card: Card = {
 
 	retreat: 3,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Cosmog",
+		de: "Cosmog",
+		fr: "Cosmog",
+		it: "Cosmog",
+		es: "Cosmog",
+		pt: "Cosmog"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907686,
-				tcgplayer: 716475
+				tcgplayer: 716475,
+				cardtrader: 406740
 			}
 		}
 	],

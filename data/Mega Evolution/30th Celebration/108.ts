@@ -57,7 +57,7 @@ const card: Card = {
 			es: "Golpe Triple",
 			it: "Tripla Schiacciata",
 			'es-mx': "Triple Golpazo",
-			pt: "Pancada Tripla 50×"
+			pt: "Pancada Tripla"
 		},
 
 		effect: {
@@ -86,13 +86,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Gimmighoul",
+		de: "Gierspenst",
+		fr: "Mordudor",
+		it: "Gimmighoul",
+		es: "Gimmighoul",
+		pt: "Gimmighoul"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907715,
-				tcgplayer: 716501
+				tcgplayer: 716501,
+				cardtrader: 406769
 			}
 		}
 	],

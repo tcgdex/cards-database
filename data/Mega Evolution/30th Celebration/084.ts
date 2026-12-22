@@ -72,13 +72,22 @@ const card: Card = {
 
 	retreat: 3,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Palpitoad",
+		de: "Mebrana",
+		fr: "Batracné",
+		it: "Palpitoad",
+		es: "Palpitoad",
+		pt: "Palpitoad"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907691,
-				tcgplayer: 716480
+				tcgplayer: 716480,
+				cardtrader: 406745
 			}
 		}
 	],

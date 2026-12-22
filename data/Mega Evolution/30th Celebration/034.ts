@@ -35,15 +35,15 @@ const card: Card = {
 			es: "Pika Cadena",
 			it: "Pika Catena",
 			'es-mx': "Pikalazo",
-			pt: "Corrente Pikachu 40×"
+			pt: "Corrente Pikachu"
 		},
 
 		effect: {
-			en: "This attack does 40 damage for each of your Pikachu and Pikachu <em>ex</em> in play.",
-			fr: "Cette attaque inflige 40 dégâts pour chacun de vos Pikachu et Pikachu-<em>ex</em> en jeu.",
-			de: "Diese Attacke fügt für jedes deiner Pikachu und Pikachu-<em>ex</em> im Spiel 40 Schadenspunkte zu.",
-			es: "Este ataque hace 40 puntos de daño por cada uno de tus Pikachu y Pikachu <em>ex</em> en juego.",
-			it: "Questo attacco infligge 40 danni per ciascuno dei tuoi Pikachu e Pikachu-<em>ex</em> in gioco.",
+			en: "This attack does 40 damage for each of your Pikachu and Pikachu ex in play.",
+			fr: "Cette attaque inflige 40 dégâts pour chacun de vos Pikachu et Pikachu-ex en jeu.",
+			de: "Diese Attacke fügt für jedes deiner Pikachu und Pikachu-ex im Spiel 40 Schadenspunkte zu.",
+			es: "Este ataque hace 40 puntos de daño por cada uno de tus Pikachu y Pikachu ex en juego.",
+			it: "Questo attacco infligge 40 danni per ciascuno dei tuoi Pikachu e Pikachu-ex in gioco.",
 			'es-mx': "Este ataque hace 40 puntos de daño por cada uno de tus Pikachu y Pikachu <em>ex</em> en juego.",
 			pt: "Este ataque causa 40 pontos de dano para cada um dos seus Pikachu e Pikachu ex em jogo."
 		},
@@ -65,7 +65,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907641,
-				tcgplayer: 712941
+				tcgplayer: 712941,
+				cardtrader: 406695
 			}
 		}
 	],

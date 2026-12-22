@@ -71,13 +71,22 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Tandemaus",
+		de: "Zwieps",
+		fr: "Compagnol",
+		it: "Tandemaus",
+		es: "Tandemaus",
+		pt: "Tandemaus"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907753,
-				tcgplayer: 716228
+				tcgplayer: 716228,
+				cardtrader: 406807
 			}
 		}
 	],

@@ -59,13 +59,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Marill",
+		de: "Marill",
+		fr: "Marill",
+		it: "Marill",
+		es: "Marill",
+		pt: "Marill"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907675,
-				tcgplayer: 716467
+				tcgplayer: 716467,
+				cardtrader: 406729
 			}
 		}
 	],

@@ -52,11 +52,11 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "If this Pokémon has any <span class=\"energy-symbol Lightning\" title=\"Lightning\">Lightning</span> Energy attached, this attack does 80 more damage.",
-			fr: "Si au moins une Énergie <span class=\"energy-symbol Lightning\" title=\"Électrique\">Lightning</span> est attachée à ce Pokémon, cette attaque inflige 80 dégâts supplémentaires.",
-			de: "Wenn an dieses Pokémon mindestens 1 <span class=\"energy-symbol Lightning\" title=\"Elektro\">Lightning</span>-Energie angelegt ist, fügt diese Attacke 80 Schadenspunkte mehr zu.",
-			es: "Si este Pokémon tiene alguna Energía <span class=\"energy-symbol Lightning\" title=\"Rayo\">Lightning</span> unida, este ataque hace 80 puntos de daño más.",
-			it: "Se questo Pokémon ha delle Energie <span class=\"energy-symbol Lightning\" title=\"Lampo\">Lightning</span> assegnate, questo attacco infligge 80 danni in più.",
+			en: "If this Pokémon has any {L} Energy attached, this attack does 80 more damage.",
+			fr: "Si au moins une Énergie {L} est attachée à ce Pokémon, cette attaque inflige 80 dégâts supplémentaires.",
+			de: "Wenn an dieses Pokémon mindestens 1 {L}-Energie angelegt ist, fügt diese Attacke 80 Schadenspunkte mehr zu.",
+			es: "Si este Pokémon tiene alguna Energía {L} unida, este ataque hace 80 puntos de daño más.",
+			it: "Se questo Pokémon ha delle Energie {L} assegnate, questo attacco infligge 80 danni in più.",
 			'es-mx': "Si este Pokémon tiene alguna Energía <span class=\"energy-symbol Lightning\" title=\"Rayo\">Lightning</span> unida, este ataque hace 80 puntos de daño más.",
 			pt: "Se este Pokémon tiver alguma Energia Lightning ligada a ele, este ataque causará 80 pontos de dano a mais."
 		},
@@ -78,7 +78,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907620,
-				tcgplayer: 716447
+				tcgplayer: 716447,
+				cardtrader: 406675
 			}
 		}
 	],

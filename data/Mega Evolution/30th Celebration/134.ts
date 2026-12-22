@@ -72,13 +72,22 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Toxel",
+		de: "Toxel",
+		fr: "Toxizap",
+		it: "Toxel",
+		es: "Toxel",
+		pt: "Toxel"
+	},
 	variants: [
 		{
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907742,
-				tcgplayer: 716222
+				tcgplayer: 716222,
+				cardtrader: 406795
 			}
 		}
 	],

@@ -61,7 +61,7 @@ const card: Card = {
 			es: "Embestida Tesoro",
 			it: "Sfrecciatesoro",
 			'es-mx': "Embestida del Tesoro",
-			pt: "Corrida ao Tesouro 10×"
+			pt: "Corrida ao Tesouro"
 		},
 
 		effect: {
@@ -96,7 +96,8 @@ const card: Card = {
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907749,
-				tcgplayer: 716226
+				tcgplayer: 716226,
+				cardtrader: 406802
 			}
 		}
 	],
