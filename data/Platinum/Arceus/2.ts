@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Froslass LV. 45",
-		de: "Frosdedje",
-		it: "Froslass",
-		es: "Froslass"
+		en: "Froslass",
+		de: "Frosdedje"
 	},
 
 	illustrator: "TOKIYA",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Snorunt",
-		de: "Schneppke",
-		it: "Snorunt",
-		es: "Snorunt"
+		de: "Schneppke"
 	},
 
 	stage: "Stage1",
@@ -53,9 +49,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Ground Frost",
-				de: "Bodenfrost",
-				it: "Congelaterra",
-				es: "Suelo escarchado"
+				de: "Bodenfrost"
 			},
 			effect: {
 				en: "If there is any Stadium Card in play, this attack does nothing.",
@@ -69,7 +63,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Metal",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -85,16 +79,14 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 85573,
-				cardmarket: 278874,
-				cardtrader: 125688
+				cardmarket: 278874
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278874,
-				tcgplayer: 85573,
-				cardtrader: 125688
+				tcgplayer: 85573
 			}
 		},
 	],

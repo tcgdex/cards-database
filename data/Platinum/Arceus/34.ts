@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Bronzor LV. 9",
-		de: "Bronzel",
-		it: "Bronzor",
-		es: "Bronzor"
+		en: "Bronzor",
+		de: "Bronzel"
 	},
 
 	illustrator: "kawayoo",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Speed Dive",
-				de: "Tempohechtsprung",
-				it: "Immersione Rapida",
-				es: "Picado rápido"
+				de: "Tempohechtsprung"
 			},
 
 			damage: 10,
@@ -47,9 +43,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Extrasensory",
-				de: "Sondersensor",
-				it: "Extrasenso",
-				es: "Paranormal"
+				de: "Sondersensor"
 			},
 			effect: {
 				en: "If you have the same number of cards in your hand as your opponent, this attack does 30 damage plus 30 more damage.",
@@ -63,7 +57,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -86,16 +80,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84004,
-				cardmarket: 278906,
-				cardtrader: 125752
+				cardmarket: 278906
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278906,
-				tcgplayer: 84004,
-				cardtrader: 125752
+				tcgplayer: 84004
 			}
 		},
 	],

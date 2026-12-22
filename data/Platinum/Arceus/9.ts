@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Swalot LV. 40",
-		de: "Schlukwech",
-		it: "Swalot",
-		es: "Swalot"
+		en: "Swalot",
+		de: "Schlukwech"
 	},
 
 	illustrator: "Aya Kusube",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Gulpin",
-		de: "Schluppuck",
-		it: "Gulpin",
-		es: "Gulpin"
+		de: "Schluppuck"
 	},
 
 	stage: "Stage1",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Damage Roller",
-				de: "Schadenswalze",
-				it: "Rotoladanno",
-				es: "Peligro rodante"
+				de: "Schadenswalze"
 			},
 			effect: {
 				en: "Put damage counters on the Defending Pokémon until the Defending Pokémon has the same remaining HP as Swalot. (If the Defending Pokémon has the same or less remaining HP as Swalot, this attack does nothing.)",
@@ -56,9 +50,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Entangle Tackle",
-				de: "Einschnürtackle",
-				it: "Avvinghiazione",
-				es: "Placaje aprisionante"
+				de: "Einschnürtackle"
 			},
 			effect: {
 				en: "You may do 50 damage plus 30 more damage. If you do, this attack does 30 damage to 1 of your Pokémon, and don't apply Weakness and Resistance to this damage.",
@@ -72,7 +64,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Psychic",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -88,8 +80,7 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 89674,
-				cardmarket: 278881,
-				cardtrader: 125702
+				cardmarket: 278881
 			}
 		},
 		{
@@ -102,8 +93,7 @@ const card: Card = {
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278881,
-				tcgplayer: 89674,
-				cardtrader: 125702
+				tcgplayer: 89674
 			}
 		},
 	],

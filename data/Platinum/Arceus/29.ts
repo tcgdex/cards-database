@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Raticate LV. 31",
-		de: "Rattikarl",
-		it: "Raticate",
-		es: "Raticate"
+		en: "Raticate",
+		de: "Rattikarl"
 	},
 
 	illustrator: "Masakazu Fukuda",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Rattata",
-		de: "Rattfratz",
-		it: "Rattata",
-		es: "Rattata"
+		de: "Rattfratz"
 	},
 
 	stage: "Stage1",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Recruit",
-				de: "Rekrutieren",
-				it: "Recluta",
-				es: "Reclutar"
+				de: "Rekrutieren"
 			},
 			effect: {
 				en: "Look at your opponent's hand, choose a Supporter card you find there, and discard it. Then, use the effect of that card as the effect of this attack.",
@@ -54,9 +48,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Extend Fang",
-				de: "Fänge ausfahren",
-				it: "Allungazanna",
-				es: "Extender colmillo"
+				de: "Fänge ausfahren"
 			},
 			effect: {
 				en: "If Raticate has a Pokémon Tool card attached to it, this attack does 20 damage plus 40 more damage.",
@@ -70,7 +62,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -84,16 +76,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88605,
-				cardmarket: 278901,
-				cardtrader: 125742
+				cardmarket: 278901
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278901,
-				tcgplayer: 88605,
-				cardtrader: 125742
+				tcgplayer: 88605
 			}
 		},
 	],

@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Gengar LV. 46",
-		de: "Gengar",
-		it: "Gengar",
-		es: "Gengar"
+		en: "Gengar",
+		de: "Gengar"
 	},
 
 	illustrator: "Mitsuhiro Arita",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Haunter",
-		de: "Alpollo",
-		it: "Haunter",
-		es: "Haunter"
+		de: "Alpollo"
 	},
 
 	stage: "Stage2",
@@ -39,9 +35,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Sharpshooting",
-				de: "Scharfschuss",
-				it: "Tiratore Scelto",
-				es: "Francotirador"
+				de: "Scharfschuss"
 			},
 			effect: {
 				en: "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -57,9 +51,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Poison Jab",
-				de: "Gifthieb",
-				it: "Velenpuntura",
-				es: "Puya nociva"
+				de: "Gifthieb"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Poisoned.",
@@ -73,7 +65,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Darkness",
-			value: "×2"
+			value: "+30"
 		},
 	],
 
@@ -94,16 +86,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85678,
-				cardmarket: 278889,
-				cardtrader: 125718
+				cardmarket: 278888
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278889,
-				tcgplayer: 85678,
-				cardtrader: 125718
+				cardmarket: 278888,
+				tcgplayer: 85678
 			}
 		},
 	],

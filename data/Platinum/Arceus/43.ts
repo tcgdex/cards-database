@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Luxio LV. 25",
-		de: "Luxio",
-		it: "Luxio",
-		es: "Luxio"
+		en: "Luxio",
+		de: "Luxio"
 	},
 
 	illustrator: "Suwama Chiaki",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Shinx",
-		de: "Sheinux",
-		it: "Shinx",
-		es: "Shinx"
+		de: "Sheinux"
 	},
 
 	stage: "Stage1",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Kick",
-				de: "Tritt",
-				it: "Calcio",
-				es: "Patada"
+				de: "Tritt"
 			},
 
 			damage: 20,
@@ -54,9 +48,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Discharge",
-				de: "Ladungsstoß",
-				it: "Scarica",
-				es: "Chispazo"
+				de: "Ladungsstoß"
 			},
 			effect: {
 				en: "Discard all Lightning Energy attached to Luxio. Flip a coin for each Energy card you discarded. This attack does 40 damage times the number of heads.",
@@ -70,7 +62,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -93,16 +85,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86942,
-				cardmarket: 278915,
-				cardtrader: 125770
+				cardmarket: 278915
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278915,
-				tcgplayer: 86942,
-				cardtrader: 125770
+				tcgplayer: 86942
 			}
 		},
 	],

@@ -5,9 +5,7 @@ const card: Card = {
 	name: {
 		en: "Beginning Door",
 		fr: "Porte de départ",
-		de: "Tor des Ursprungs",
-		it: "Portale d’Inizio",
-		es: "Portalde inicio"
+		de: "Tor des Ursprungs"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -29,16 +27,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 83777,
-				cardmarket: 278954,
-				cardtrader: 125848
+				cardmarket: 278954
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278954,
-				tcgplayer: 83777,
-				cardtrader: 125848
+				tcgplayer: 83777
 			}
 		},
 	],

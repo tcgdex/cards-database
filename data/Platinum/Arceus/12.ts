@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Zapdos G LV. 60",
-		de: "Zapdos G",
-		it: "Zapdos",
-		es: "Zapdos"
+		en: "Zapdos G",
+		de: "Zapdos G"
 	},
 
 	illustrator: "Ryota Saito",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Charge Beam",
-				de: "Ladestrahl",
-				it: "Raggioscossa",
-				es: "Rayo carga"
+				de: "Ladestrahl"
 			},
 			effect: {
 				en: "Flip a coin. If heads, search your discard pile for an Energy card and attach it to Zapdos G.",
@@ -50,9 +46,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Lightning Strike",
-				de: "Blitzschlag",
-				it: "Fulminstocco",
-				es: "Impacto rayo"
+				de: "Blitzschlag"
 			},
 			effect: {
 				en: "You may discard all Lightning attached to Zapdos G. If you do, this attack's base damage is 80 instead of 40.",
@@ -84,16 +78,14 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 90726,
-				cardmarket: 278884,
-				cardtrader: 125708
+				cardmarket: 278884
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278884,
-				tcgplayer: 90726,
-				cardtrader: 125708
+				tcgplayer: 90726
 			}
 		},
 	],

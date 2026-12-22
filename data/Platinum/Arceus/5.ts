@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Luxray LV. 53",
-		de: "Luxtra",
-		it: "Luxray",
-		es: "Luxray"
+		en: "Luxray",
+		de: "Luxtra"
 	},
 
 	illustrator: "kawayoo",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Luxio",
-		de: "Luxio",
-		it: "Luxio",
-		es: "Luxio"
+		de: "Luxio"
 	},
 
 	stage: "Stage2",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Flash",
-				de: "Blitz",
-				it: "Flash",
-				es: "Destello"
+				de: "Blitz"
 			},
 			effect: {
 				en: "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing.",
@@ -57,9 +51,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Gadget Bolt",
-				de: "Zubehörschuss",
-				it: "Lampogadget",
-				es: "Aparatorrayo"
+				de: "Zubehörschuss"
 			},
 			effect: {
 				en: "If Luxray has a Pokémon Tool card attached to it, you may do 100 damage instead of 60 to the Defending Pokémon. If you do, discard that Pokémon Tool card.",
@@ -73,7 +65,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "×2"
+			value: "+30"
 		},
 	],
 
@@ -94,8 +86,7 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 86949,
-				cardmarket: 278877,
-				cardtrader: 125694
+				cardmarket: 278877
 			}
 		},
 		{
@@ -108,8 +99,7 @@ const card: Card = {
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278877,
-				tcgplayer: 86949,
-				cardtrader: 125694
+				tcgplayer: 86949
 			}
 		},
 	],

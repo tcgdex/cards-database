@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Rapidash LV. 45",
-		de: "Gallopa",
-		it: "Rapidash",
-		es: "Rapidash"
+		en: "Rapidash",
+		de: "Gallopa"
 	},
 
 	illustrator: "Midori Harada",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Ponyta",
-		de: "Ponita",
-		it: "Ponyta",
-		es: "Ponyta"
+		de: "Ponita"
 	},
 
 	stage: "Stage1",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Searing Flame",
-				de: "Sengende Flammen",
-				it: "Fiamme Ustionanti",
-				es: "Llama abrasadora"
+				de: "Sengende Flammen"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Burned.",
@@ -56,9 +50,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Flare",
-				de: "Flackern",
-				it: "Fiammata",
-				es: "Llama"
+				de: "Flackern"
 			},
 
 			damage: 40,
@@ -69,7 +61,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Water",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -83,16 +75,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88586,
-				cardmarket: 278919,
-				cardtrader: 125778
+				cardmarket: 278900
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278919,
-				tcgplayer: 88586,
-				cardtrader: 125778
+				cardmarket: 278900,
+				tcgplayer: 88586
 			}
 		},
 	],

@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Omanyte LV. 38",
-		de: "Amonitas",
-		it: "Omanyte",
-		es: "Omanyte"
+		en: "Omanyte",
+		de: "Amonitas"
 	},
 
 	illustrator: "Aya Kusube",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Helix Fossil",
-		de: "Helixfossil",
-		it: "Helixfossile",
-		es: "Fósil Helix"
+		de: "Helixfossil"
 	},
 
 	stage: "Stage1",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Collect",
-				de: "Sammeln",
-				it: "Raccolta",
-				es: "Coleccionar"
+				de: "Sammeln"
 			},
 			effect: {
 				en: "Draw 3 cards.",
@@ -55,9 +49,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Tickle",
-				de: "Spaßkanone",
-				it: "Solletico",
-				es: "Cosquillas"
+				de: "Spaßkanone"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
@@ -71,7 +63,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Grass",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -87,16 +79,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87861,
-				cardmarket: 278942,
-				cardtrader: 125824
+				cardmarket: 278942
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278942,
-				tcgplayer: 87861,
-				cardtrader: 125824
+				tcgplayer: 87861
 			}
 		},
 	],

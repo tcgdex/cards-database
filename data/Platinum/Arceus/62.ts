@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Electrike LV. 22",
-		de: "Elevoltek",
-		it: "Electrike",
-		es: "Electrike"
+		en: "Electrike",
+		de: "Frizelbliz"
 	},
 
 	illustrator: "Yukiko Baba",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Zap Kick",
-				de: "Stromtritt",
-				it: "Zap Calcio",
-				es: "Electropatada"
+				de: "Stromtritt"
 			},
 
 			damage: 10,
@@ -46,9 +42,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Thunder Jolt",
-				de: "Donnerrüttler",
-				it: "Scoppiotuono",
-				es: "Sacudida atronadora"
+				de: "Donnerrüttler"
 			},
 			effect: {
 				en: "Flip a coin. If tails, Electrike does 10 damage to itself.",
@@ -62,7 +56,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -85,16 +79,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85142,
-				cardmarket: 278934,
-				cardtrader: 125808
+				cardmarket: 278934
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278934,
-				tcgplayer: 85142,
-				cardtrader: 125808
+				tcgplayer: 85142
 			}
 		},
 	],

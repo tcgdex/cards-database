@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Treecko LV. 14",
-		de: "Geckarbor",
-		it: "Treecko",
-		es: "Treecko"
+		en: "Treecko",
+		de: "Geckarbor"
 	},
 
 	illustrator: "TOKIYA",
@@ -32,9 +30,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Tail Crush",
-				de: "Zerquetschender Schweif",
-				it: "Coda Spaccaossa",
-				es: "Apretón cola"
+				de: "Zerquetschender Schweif"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 20 damage plus 10 more damage.",
@@ -48,7 +44,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -71,16 +67,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90041,
-				cardmarket: 278950,
-				cardtrader: 125840
+				cardmarket: 278950
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278950,
-				tcgplayer: 90041,
-				cardtrader: 125840
+				tcgplayer: 90041
 			}
 		},
 	],

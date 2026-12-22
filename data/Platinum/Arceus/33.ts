@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Bronzong LV. 45",
-		de: "Bronzong",
-		it: "Bronzong",
-		es: "Bronzong"
+		en: "Bronzong",
+		de: "Bronzong"
 	},
 
 	illustrator: "Masakazu Fukuda",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Bronzor",
-		de: "Bronzel",
-		it: "Bronzor",
-		es: "Bronzor"
+		de: "Bronzel"
 	},
 
 	stage: "Stage1",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Wide Laser",
-				de: "Streulaser",
-				it: "Ampiolaser",
-				es: "Láser ancho"
+				de: "Streulaser"
 			},
 			effect: {
 				en: "This attack does 10 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -56,9 +50,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Hyper Beam",
-				de: "Hyperstrahl",
-				it: "Iper Raggio",
-				es: "Hiperrayo"
+				de: "Hyperstrahl"
 			},
 			effect: {
 				en: "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon.",
@@ -72,7 +64,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -95,16 +87,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 83996,
-				cardmarket: 278905,
-				cardtrader: 125750
+				cardmarket: 278886
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278905,
-				tcgplayer: 83996,
-				cardtrader: 125750
+				cardmarket: 278886,
+				tcgplayer: 83996
 			}
 		},
 	],

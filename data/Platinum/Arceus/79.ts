@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Treecko LV. 13",
-		de: "Geckarbor",
-		it: "Treecko",
-		es: "Treecko"
+		en: "Treecko",
+		de: "Geckarbor"
 	},
 
 	illustrator: "Kouki Saitou",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Pound",
-				de: "Pfund",
-				it: "Botta",
-				es: "Destructor"
+				de: "Pfund"
 			},
 
 			damage: 10,
@@ -46,9 +42,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Slash",
-				de: "Schlitzer",
-				it: "Lacerazione",
-				es: "Cuchillada"
+				de: "Schlitzer"
 			},
 
 			damage: 20,
@@ -59,7 +53,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -82,16 +76,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90042,
-				cardmarket: 278951,
-				cardtrader: 125842
+				cardmarket: 278950
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278951,
-				tcgplayer: 90042,
-				cardtrader: 125842
+				cardmarket: 278950,
+				tcgplayer: 90042
 			}
 		},
 	],

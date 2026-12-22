@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Burmy Trash Cloak LV. 11",
-		de: "Burmy Lumpenumhang",
-		it: "Burmy Manto Scarti",
-		es: "Burmy Tronco Basura"
+		en: "Burmy Trash Cloak",
+		de: "Burmy Lumpenumhang"
 	},
 
 	illustrator: "Yukiko Baba",
@@ -46,9 +44,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Tackle",
-				de: "Tackle",
-				it: "Azione",
-				es: "Placaje"
+				de: "Tackle"
 			},
 
 			damage: 20,
@@ -59,7 +55,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -75,16 +71,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84057,
-				cardmarket: 278930,
-				cardtrader: 125800
+				cardmarket: 278930
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278930,
-				tcgplayer: 84057,
-				cardtrader: 125800
+				tcgplayer: 84057
 			}
 		},
 	],

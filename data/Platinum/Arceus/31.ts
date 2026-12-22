@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Sceptile LV. 59",
-		de: "Gewaldro",
-		it: "Sceptile",
-		es: "Sceptile"
+		en: "Sceptile",
+		de: "Gewaldro"
 	},
 
 	illustrator: "Kouki Saitou",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Grovyle",
-		de: "Reptain",
-		it: "Grovyle",
-		es: "Grovyle"
+		de: "Reptain"
 	},
 
 	stage: "Stage2",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Leaf Supply",
-				de: "Blättervorrat",
-				it: "Fogliascorta",
-				es: "Aprovisionamiento hoja"
+				de: "Blättervorrat"
 			},
 			effect: {
 				en: "You may attach a basic Energy card from your hand to 1 of your Pokémon.",
@@ -57,9 +51,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Dual Cut",
-				de: "Doppel-Zerschneider",
-				it: "Doppiotaglio",
-				es: "Corte dual"
+				de: "Doppel-Zerschneider"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 70 damage times the number of heads.",
@@ -73,7 +65,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+30"
 		},
 	],
 
@@ -96,16 +88,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88952,
-				cardmarket: 278903,
-				cardtrader: 125746
+				cardmarket: 278902
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278903,
-				tcgplayer: 88952,
-				cardtrader: 125746
+				cardmarket: 278902,
+				tcgplayer: 88952
 			}
 		},
 	],

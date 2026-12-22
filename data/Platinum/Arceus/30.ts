@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Sceptile LV. 57",
-		de: "Gewaldro",
-		it: "Sceptile",
-		es: "Sceptile"
+		en: "Sceptile",
+		de: "Gewaldro"
 	},
 
 	illustrator: "Reiko Tanoue",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Grovyle",
-		de: "Reptain",
-		it: "Grovyle",
-		es: "Grovyle"
+		de: "Reptain"
 	},
 
 	stage: "Stage2",
@@ -52,9 +48,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Leaf Blast",
-				de: "Blätterkanonade",
-				it: "Fogliabomba",
-				es: "Explosión hoja"
+				de: "Blätterkanonade"
 			},
 			effect: {
 				en: "Does 20 damage times the amount of Grass Energy attached to Sceptile.",
@@ -72,9 +66,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Poison Claws",
-				de: "Giftkrallen",
-				it: "Velenartigli",
-				es: "Garras venenosas"
+				de: "Giftkrallen"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Poisoned.",
@@ -88,7 +80,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+30"
 		},
 	],
 
@@ -106,16 +98,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88951,
-				cardmarket: 278902,
-				cardtrader: 125744
+				cardmarket: 278902
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278902,
-				tcgplayer: 88951,
-				cardtrader: 125744
+				tcgplayer: 88951
 			}
 		},
 	],

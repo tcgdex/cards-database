@@ -4,9 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Professor Oak's Visit",
-		de: "Professor Eichs Besuch",
-		it: "Visita del Professor Oak",
-		es: "Visita del Prof. Oak"
+		de: "Professor Eichs Besuch"
 	},
 
 	illustrator: "Ken Sugimori",
@@ -26,16 +24,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88406,
-				cardmarket: 278962,
-				cardtrader: 125864
+				cardmarket: 278962
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278962,
-				tcgplayer: 88406,
-				cardtrader: 125864
+				tcgplayer: 88406
 			}
 		},
 	],

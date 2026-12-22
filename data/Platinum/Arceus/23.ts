@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Omastar LV. 55",
-		de: "Amoroso",
-		it: "Omastar",
-		es: "Omastar"
+		en: "Omastar",
+		de: "Amoroso"
 	},
 
 	illustrator: "Hajime Kusajima",
@@ -25,9 +23,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Omanyte",
-		de: "Amonitas",
-		it: "Omanyte",
-		es: "Omanyte"
+		de: "Amonitas"
 	},
 
 	stage: "Stage2",
@@ -40,9 +36,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Time Spiral",
-				de: "Zeitspirale",
-				it: "Spirale Temporale",
-				es: "Espiral temporal"
+				de: "Zeitspirale"
 			},
 			effect: {
 				en: "Choose 1 of your opponent's Evolved Pokémon. Remove the highest Stage Evolution card from that Pokémon and have your opponent shuffle that card into his or her deck.",
@@ -57,9 +51,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Primal Tentacles",
-				de: "Urzeitliche Tentakel",
-				it: "Primotentacoli",
-				es: "Tentáculos primigenios"
+				de: "Urzeitliche Tentakel"
 			},
 			effect: {
 				en: "Does 30 damage plus 10 more damage for each Helix Fossil, Dome Fossil, and Old Amber in your discard pile.",
@@ -73,7 +65,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Grass",
-			value: "×2"
+			value: "+30"
 		},
 	],
 
@@ -89,16 +81,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87871,
-				cardmarket: 278895,
-				cardtrader: 125730
+				cardmarket: 278895
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278895,
-				tcgplayer: 87871,
-				cardtrader: 125730
+				tcgplayer: 87871
 			}
 		},
 	],

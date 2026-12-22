@@ -4,8 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Arceus",
-		de: "Arceus",
-		fr: "Arceus"
+		de: "Arceus"
 	},
 
 	illustrator: "Shin Nagasawa",
@@ -31,13 +30,11 @@ const card: Card = {
 			],
 			name: {
 				en: "Leaf Refresh",
-				de: "Blätterheilung",
-				fr: "Feuille revigorante"
+				de: "Blätterheilung"
 			},
 			effect: {
 				en: "Remove 3 damage counters from each of your Benched Pokémon.",
-				de: "Entferne 3 Schadensmarken von jedem Pokémon auf deiner Bank.",
-				fr: "Retirez 3 marqueurs de dégât à chacun des Pokémon de votre Banc."
+				de: "Entferne 3 Schadensmarken von jedem Pokémon auf deiner Bank."
 			},
 			damage: 30,
 
@@ -69,9 +66,8 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				cardmarket: 278864,
-				tcgplayer: 83593,
-				cardtrader: 125882
+				cardmarket: 278861,
+				tcgplayer: 83593
 			}
 		}
 	]

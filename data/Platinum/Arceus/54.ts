@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Bronzor LV. 15",
-		de: "Bronzel",
-		it: "Bronzor",
-		es: "Bronzor"
+		en: "Bronzor",
+		de: "Bronzel"
 	},
 
 	illustrator: "Masakazu Fukuda",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Hypnosis",
-				de: "Hypnose",
-				it: "Ipnosi",
-				es: "Hipnosis"
+				de: "Hypnose"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Asleep.",
@@ -49,9 +45,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Spinning Attack",
-				de: "Rundumangriff",
-				it: "Attacco Rotante",
-				es: "Ataque giratorio"
+				de: "Rundumangriff"
 			},
 
 			damage: 20,
@@ -62,7 +56,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -85,16 +79,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84005,
-				cardmarket: 278926,
-				cardtrader: 125792
+				cardmarket: 278906
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278926,
-				tcgplayer: 84005,
-				cardtrader: 125792
+				cardmarket: 278906,
+				tcgplayer: 84005
 			}
 		},
 	],

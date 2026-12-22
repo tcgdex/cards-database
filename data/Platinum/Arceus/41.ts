@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Haunter LV. 31",
-		de: "Alpollo",
-		it: "Haunter",
-		es: "Haunter"
+		en: "Haunter",
+		de: "Alpollo"
 	},
 
 	illustrator: "Tomokazu Komiya",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Gastly",
-		de: "Nebulak",
-		it: "Gastly",
-		es: "Gastly"
+		de: "Nebulak"
 	},
 
 	stage: "Stage1",
@@ -53,9 +49,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Tongue Spring",
-				de: "Schnappzunge",
-				it: "Linguelastico",
-				es: "Lengua muelle"
+				de: "Schnappzunge"
 			},
 			effect: {
 				en: "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -68,7 +62,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Darkness",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -91,16 +85,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86029,
-				cardmarket: 278913,
-				cardtrader: 125766
+				cardmarket: 278913
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278913,
-				tcgplayer: 86029,
-				cardtrader: 125766
+				tcgplayer: 86029
 			}
 		},
 	],

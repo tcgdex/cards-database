@@ -4,8 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Arceus",
-		de: "Arceus",
-		fr: "Arceus"
+		de: "Arceus"
 	},
 
 	illustrator: "TOKIYA",
@@ -32,13 +31,11 @@ const card: Card = {
 			],
 			name: {
 				en: "Metal Barrier",
-				de: "Metallbarriere",
-				fr: "Barrière métallique"
+				de: "Metallbarriere"
 			},
 			effect: {
 				en: "Prevent all effects of attacks, including damage, done to Arceus by Pokémon LV.X during your opponent's next turn.",
-				de: "Verhindere während des nächsten Zuges deines Gegners alle Effekte von Angriffen, einschließlich Schaden, die Arceus von gegnerischen Pokémon LV.X zugefügt würden.",
-				fr: "Prévenez tous les effets d'attaques, dégâts inclus, infligés à Arceus par des Pokémon NIV.X lors du prochain tour de votre adversaire."
+				de: "Verhindere während des nächsten Zuges deines Gegners alle Effekte von Angriffen, einschließlich Schaden, die Arceus von gegnerischen Pokémon LV.X zugefügt würden."
 			},
 			damage: 40,
 
@@ -70,9 +67,8 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				cardmarket: 278871,
-				tcgplayer: 83600,
-				cardtrader: 125889
+				cardmarket: 278861,
+				tcgplayer: 83600
 			}
 		}
 	]

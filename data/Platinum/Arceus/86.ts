@@ -4,9 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Energy Restore",
-		de: "Energiewiederherstellung",
-		it: "Ripristina Energia",
-		es: "Recuperar Energía"
+		de: "Energiewiederherstellung"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -26,16 +24,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85229,
-				cardmarket: 278958,
-				cardtrader: 125856
+				cardmarket: 278958
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278958,
-				tcgplayer: 85229,
-				cardtrader: 125856
+				tcgplayer: 85229
 			}
 		},
 	],

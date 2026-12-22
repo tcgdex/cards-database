@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Electrike LV. 20",
-		de: "Elevoltek",
-		it: "Electrike",
-		es: "Electrike"
+		en: "Electrike",
+		de: "Frizelbliz"
 	},
 
 	illustrator: "Shin Nagasawa",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Bite",
-				de: "Biss",
-				it: "Morso",
-				es: "Mordisco"
+				de: "Biss"
 			},
 
 			damage: 10,
@@ -44,7 +40,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -67,16 +63,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85143,
-				cardmarket: 278935,
-				cardtrader: 125810
+				cardmarket: 278934
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278935,
-				tcgplayer: 85143,
-				cardtrader: 125810
+				cardmarket: 278934,
+				tcgplayer: 85143
 			}
 		},
 	],

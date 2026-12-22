@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Probopass LV. 55",
-		de: "Voluminas",
-		it: "Probopass",
-		es: "Probopass"
+		en: "Probopass",
+		de: "Voluminas"
 	},
 
 	illustrator: "Kouki Saitou",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Nosepass",
-		de: "Nasgnet",
-		it: "Nosepass",
-		es: "Nosepass"
+		de: "Nasgnet"
 	},
 
 	stage: "Stage1",
@@ -53,9 +49,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Top Chop",
-				de: "Ziehschlag",
-				it: "Cimacolpo",
-				es: "Corte superior"
+				de: "Ziehschlag"
 			},
 			effect: {
 				en: "Draw a card.",
@@ -72,9 +66,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Tumbling Attack",
-				de: "Sturzflug",
-				it: "Attacco Capriola",
-				es: "Ataque tambaleante"
+				de: "Sturzangriff"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 50 damage plus 30 more damage.",
@@ -88,7 +80,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -106,16 +98,14 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 88378,
-				cardmarket: 278879,
-				cardtrader: 125698
+				cardmarket: 278879
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278879,
-				tcgplayer: 88378,
-				cardtrader: 125698
+				tcgplayer: 88378
 			}
 		},
 	],

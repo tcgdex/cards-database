@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Kabutops LV. 59",
-		de: "Kabutops",
-		it: "Kabutops",
-		es: "Kabutops"
+		en: "Kabutops",
+		de: "Kabutops"
 	},
 
 	illustrator: "Hajime Kusajima",
@@ -25,9 +23,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Kabuto",
-		de: "Kabuto",
-		it: "Kabuto",
-		es: "Kabuto"
+		de: "Kabuto"
 	},
 
 	stage: "Stage2",
@@ -39,9 +35,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Primal Scythe",
-				de: "Urzeitsense",
-				it: "Primafalce",
-				es: "Guadaña primigenia"
+				de: "Urzeitsense"
 			},
 			effect: {
 				en: "You may discard Helix Fossil, Dome Fossil, or Old Amber from your hand. If you do, this attack does 20 damage plus 50 more damage.",
@@ -58,9 +52,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Rock Slide",
-				de: "Steinhagel",
-				it: "Frana",
-				es: "Avalancha"
+				de: "Steinhagel"
 			},
 			effect: {
 				en: "Does 10 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -74,7 +66,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Grass",
-			value: "×2"
+			value: "+30"
 		},
 	],
 
@@ -90,16 +82,14 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 86400,
-				cardmarket: 278876,
-				cardtrader: 125692
+				cardmarket: 278876
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278876,
-				tcgplayer: 86400,
-				cardtrader: 125692
+				tcgplayer: 86400
 			}
 		},
 	],

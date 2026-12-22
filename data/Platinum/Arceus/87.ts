@@ -4,9 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Expert Belt",
-		de: "Expertengurt",
-		it: "Abilcintura",
-		es: "Cinturón de Experto"
+		de: "Expertengurt"
 	},
 
 	illustrator: "Wataru Kawahara",
@@ -29,17 +27,13 @@ const card: Card = {
 	variants: [		{
 			type: "normal",
 			thirdParty: {
-				tcgplayer: 85369,
-				cardmarket: 278959,
-				cardtrader: 125858
+				tcgplayer: 85369
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				tcgplayer: 85369,
-				cardmarket: 278959,
-				cardtrader: 125858
+				tcgplayer: 85369
 			}
 		},
 		{

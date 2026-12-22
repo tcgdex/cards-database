@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Croagunk LV. 15",
-		de: "Glibunkel",
-		it: "Croagunk",
-		es: "Croagunk"
+		en: "Croagunk",
+		de: "Glibunkel"
 	},
 
 	illustrator: "Tomokazu Komiya",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Astonish",
-				de: "Erstauner",
-				it: "Sgomento",
-				es: "Impresionar"
+				de: "Erstauner"
 			},
 			effect: {
 				en: "Choose 1 card from your opponent's hand without looking. Look at that card you chose, then have your opponent shuffle that card into his or her deck.",
@@ -48,9 +44,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Punch",
-				de: "Boxhieb",
-				it: "Pugno",
-				es: "Puño"
+				de: "Boxhieb"
 			},
 
 			damage: 30,
@@ -61,7 +55,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Psychic",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -77,16 +71,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84478,
-				cardmarket: 278933,
-				cardtrader: 125806
+				cardmarket: 278933
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278933,
-				tcgplayer: 84478,
-				cardtrader: 125806
+				tcgplayer: 84478
 			}
 		},
 	],

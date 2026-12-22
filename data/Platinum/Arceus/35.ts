@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Charmeleon LV. 31",
-		de: "Glutexo",
-		it: "Charmeleon",
-		es: "Charmeleon"
+		en: "Charmeleon",
+		de: "Glutexo"
 	},
 
 	illustrator: "Sumiyoshi Kizuki",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Charmander",
-		de: "Glumanda",
-		it: "Charmander",
-		es: "Charmander"
+		de: "Glumanda"
 	},
 
 	stage: "Stage1",
@@ -39,9 +35,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Slam",
-				de: "Slam",
-				it: "Schianto",
-				es: "Portazo"
+				de: "Slam"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 30 damage times the number of heads.",
@@ -58,9 +52,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Fire Punch",
-				de: "Feuerschlag",
-				it: "Fuocopugno",
-				es: "Puño fuego"
+				de: "Feuerschlag"
 			},
 
 			damage: 50,
@@ -71,7 +63,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Water",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -87,16 +79,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84233,
-				cardmarket: 278907,
-				cardtrader: 125754
+				cardmarket: 278907
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278907,
-				tcgplayer: 84233,
-				cardtrader: 125754
+				tcgplayer: 84233
 			}
 		},
 	],

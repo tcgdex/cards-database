@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Spiritomb LV. 39",
-		de: "Kryppuk",
-		it: "Spiritomb",
-		es: "Spiritomb"
+		en: "Spiritomb",
+		de: "Kryppuk"
 	},
 
 	illustrator: "Aya Kusube",
@@ -57,9 +55,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Will-o'-the-wisp",
-				de: "Irrlicht",
-				it: "Fuocofatuo",
-				es: "Fuego fatuo"
+				de: "Irrlicht"
 			},
 
 			damage: 10,
@@ -84,17 +80,13 @@ const card: Card = {
 	variants: [		{
 			type: "normal",
 			thirdParty: {
-				tcgplayer: 89466,
-				cardmarket: 278904,
-				cardtrader: 125748
+				tcgplayer: 89466
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				tcgplayer: 89466,
-				cardmarket: 278904,
-				cardtrader: 125748
+				tcgplayer: 89466
 			}
 		},
 		{
