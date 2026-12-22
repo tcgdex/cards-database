@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Celebi V",
-		fr: "Celebi V",
+		fr: "Celebi-V",
 		es: "Celebi V",
-		it: "Celebi V",
+		it: "Celebi-V",
 		pt: "Celebi V",
-		de: "Celebi V"
+		de: "Celebi-V"
 	},
 
 	illustrator: "PLANETA Igarashi",
@@ -87,19 +87,18 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 427231,
+				tcgplayer: 206047,
+				cardtrader: 129029
+			}
+		}
+	],
 
 	suffix: "V",
-
-	thirdParty: {
-		cardmarket: 427231,
-		tcgplayer: 206047
-	}
 }
 
 export default card

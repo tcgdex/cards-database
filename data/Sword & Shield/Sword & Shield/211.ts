@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Zacian V",
-		fr: "Zacian V",
+		fr: "Zacian-V",
 		es: "Zacian V",
-		it: "Zacian V",
+		it: "Zacian-V",
 		pt: "Zacian V",
-		de: "Zacian V"
+		de: "Zacian-V"
 	},
 
 	illustrator: "5ban Graphics",
@@ -90,20 +90,19 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437144,
+				tcgplayer: 208450,
+				cardtrader: 129404
+			}
+		}
+	],
 
 	suffix: "V",
 	dexId: [888],
-
-	thirdParty: {
-		cardmarket: 437144,
-		tcgplayer: 208450
-	}
 }
 
 export default card

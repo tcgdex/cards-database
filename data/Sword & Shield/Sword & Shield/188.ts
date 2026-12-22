@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Torkoal V",
-		fr: "Chartor V",
+		fr: "Chartor-V",
 		es: "Torkoal V",
-		it: "Torkoal V",
+		it: "Torkoal-V",
 		pt: "Torkoal V",
-		de: "Qurtel V"
+		de: "Qurtel-V"
 	},
 
 	illustrator: "Ayaka Yoshida",
@@ -85,21 +85,20 @@ const card: Card = {
 	retreat: 4,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437034,
+				tcgplayer: 208410,
+				cardtrader: 129381
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [324],
-
-	thirdParty: {
-		cardmarket: 437034,
-		tcgplayer: 208410
-	}
 }
 
 export default card

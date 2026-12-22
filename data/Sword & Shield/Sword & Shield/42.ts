@@ -80,22 +80,29 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436364,
+				tcgplayer: 208341,
+				cardtrader: 129107
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436364,
+				tcgplayer: 208341,
+				cardtrader: 129107
+			}
+		}
+	],
 
 	description: {
 		en: "It can be found near the sea. The large pincers grow back if they are torn out of their sockets.",
 		de: "Es kommt vor allem nahe dem Meer vor. Die großen Scheren wachsen nach, wenn sie vom Körper abgetrennt wurden."
 	},
-
-	thirdParty: {
-		cardmarket: 436364,
-		tcgplayer: 208341
-	}
 }
 
 export default card

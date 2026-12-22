@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Lapras VMAX",
-		fr: "Lokhlass VMAX",
+		fr: "Lokhlass-VMAX",
 		es: "Lapras VMAX",
-		it: "Lapras VMAX",
+		it: "Lapras-VMAX",
 		pt: "Lapras VMAX",
-		de: "Lapras VMAX"
+		de: "Lapras-VMAX"
 	},
 
 	illustrator: "5ban Graphics",
@@ -30,9 +30,9 @@ const card: Card = {
 		en: "Lapras V",
 		fr: "Lokhlass-V",
 		es: "Lapras V",
-		it: "Lapras V",
+		it: "Lapras-V",
 		pt: "Lapras V",
-		de: "Lapras V"
+		de: "Lapras-V"
 	},
 
 	stage: "VMAX",
@@ -75,17 +75,16 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
-
-	thirdParty: {
-		cardmarket: 427241,
-		tcgplayer: 206049
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 427241,
+				tcgplayer: 206049,
+				cardtrader: 129122
+			}
+		}
+	],
 }
 
 export default card

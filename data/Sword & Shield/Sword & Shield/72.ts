@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Tapu Koko V",
-		fr: "Tokorico V",
+		fr: "Tokorico-V",
 		es: "Tapu Koko V",
-		it: "Tapu Koko V",
+		it: "Tapu Koko-V",
 		pt: "Tapu Koko V",
-		de: "Kapu-Riki V"
+		de: "Kapu-Riki-V"
 	},
 
 	illustrator: "PLANETA Tsuji",
@@ -83,20 +83,19 @@ const card: Card = {
 	regulationMark: "D",
 	retreat: 0,
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 427186,
+				tcgplayer: 206050,
+				cardtrader: 129164
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
-
-	thirdParty: {
-		cardmarket: 427186,
-		tcgplayer: 206050
-	}
 }
 
 export default card

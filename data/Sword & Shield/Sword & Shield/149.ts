@@ -60,12 +60,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436839,
+				tcgplayer: 208469,
+				cardtrader: 129305
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436839,
+				tcgplayer: 208469,
+				cardtrader: 129305
+			}
+		}
+	],
 
 	description: {
 		en: "The mountains it calls home are nearly two miles in height. On rare occasions, it descends to play with the children living in the towns below.",
@@ -73,11 +85,6 @@ const card: Card = {
 	},
 
 	dexId: [780],
-
-	thirdParty: {
-		cardmarket: 436839,
-		tcgplayer: 208469
-	}
 }
 
 export default card

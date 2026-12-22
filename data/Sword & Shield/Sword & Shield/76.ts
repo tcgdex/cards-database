@@ -87,12 +87,24 @@ const card: Card = {
 	regulationMark: "D",
 	retreat: 0,
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436509,
+				tcgplayer: 208374,
+				cardtrader: 129171
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436509,
+				tcgplayer: 208374,
+				cardtrader: 129171
+			}
+		}
+	],
 
 	description: {
 		en: "This Pokémon generates electricity and channels it into its legs to keep them going strong. Boltund can run nonstop for three full days.",
@@ -100,11 +112,6 @@ const card: Card = {
 	},
 
 	dexId: [836],
-
-	thirdParty: {
-		cardmarket: 436504,
-		tcgplayer: 208374
-	}
 }
 
 export default card

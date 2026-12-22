@@ -96,12 +96,24 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436719,
+				tcgplayer: 208433,
+				cardtrader: 129255
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436719,
+				tcgplayer: 208433,
+				cardtrader: 129255
+			}
+		}
+	],
 
 	description: {
 		en: "It's so vicious that it's called the Sand Demon. Yet when confronted by Hippowdon, Drapion keeps a low profile and will never pick a fight.",
@@ -109,11 +121,6 @@ const card: Card = {
 	},
 
 	dexId: [452],
-
-	thirdParty: {
-		cardmarket: 436719,
-		tcgplayer: 208433
-	}
 }
 
 export default card

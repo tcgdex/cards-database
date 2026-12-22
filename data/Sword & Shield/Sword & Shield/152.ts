@@ -60,12 +60,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436854,
+				tcgplayer: 208473,
+				cardtrader: 129311
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436854,
+				tcgplayer: 208473,
+				cardtrader: 129311
+			}
+		}
+	],
 
 	description: {
 		en: "If its fleece grows too long, Wooloo won't be able to move. Cloth made with the wool of this Pokémon is surprisingly strong.",
@@ -73,11 +85,6 @@ const card: Card = {
 	},
 
 	dexId: [831],
-
-	thirdParty: {
-		cardmarket: 436854,
-		tcgplayer: 208473
-	}
 }
 
 export default card

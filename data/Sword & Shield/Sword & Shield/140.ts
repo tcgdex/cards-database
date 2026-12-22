@@ -73,12 +73,24 @@ const card: Card = {
 	retreat: 4,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436799,
+				tcgplayer: 208456,
+				cardtrader: 129289
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436799,
+				tcgplayer: 208456,
+				cardtrader: 129289
+			}
+		}
+	],
 
 	description: {
 		en: "It is not satisfied unless it eats over 880 pounds of food every day. When it is done eating, it goes promptly to sleep.",
@@ -86,11 +98,6 @@ const card: Card = {
 	},
 
 	dexId: [143],
-
-	thirdParty: {
-		cardmarket: 427236,
-		tcgplayer: 208456
-	}
 }
 
 export default card

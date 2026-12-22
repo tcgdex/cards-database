@@ -84,12 +84,31 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			thirdParty: {
+				tcgplayer: 476005
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436454,
+				tcgplayer: 208361,
+				cardtrader: 129148
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436454,
+				tcgplayer: 208361,
+				cardtrader: 129148
+			}
+		}
+	],
 
 	description: {
 		en: "It shows no mercy to any who desecrate fields and mountains. It will fly around on its icy wings, causing a blizzard to chase offenders away.",
@@ -97,11 +116,6 @@ const card: Card = {
 	},
 
 	dexId: [873],
-
-	thirdParty: {
-		cardmarket: 436454,
-		tcgplayer: 208361
-	}
 }
 
 export default card

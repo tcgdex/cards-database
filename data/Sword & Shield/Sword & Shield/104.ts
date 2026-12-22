@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Regirock V",
-		fr: "Regirock V",
+		fr: "Regirock-V",
 		es: "Regirock V",
-		it: "Regirock V",
+		it: "Regirock-V",
 		pt: "Regirock V",
-		de: "Regirock V"
+		de: "Regirock-V"
 	},
 
 	illustrator: "PLANETA Tsuji",
@@ -83,21 +83,20 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 427201,
+				tcgplayer: 206053,
+				cardtrader: 129223
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [377],
-
-	thirdParty: {
-		cardmarket: 427201,
-		tcgplayer: 206053
-	}
 }
 
 export default card

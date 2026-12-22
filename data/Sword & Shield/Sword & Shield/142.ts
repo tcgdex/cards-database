@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Snorlax VMAX",
-		fr: "Ronflex VMAX",
+		fr: "Ronflex-VMAX",
 		es: "Snorlax VMAX",
-		it: "Snorlax VMAX",
+		it: "Snorlax-VMAX",
 		pt: "Snorlax VMAX",
-		de: "Relaxo VMAX"
+		de: "Relaxo-VMAX"
 	},
 
 	illustrator: "aky CG Works",
@@ -25,9 +25,9 @@ const card: Card = {
 		en: "Snorlax V",
 		fr: "Ronflex-V",
 		es: "Snorlax V",
-		it: "Snorlax V",
+		it: "Snorlax-V",
 		pt: "Snorlax V",
-		de: "Relaxo V"
+		de: "Relaxo-V"
 	},
 
 	stage: "VMAX",
@@ -70,19 +70,18 @@ const card: Card = {
 	retreat: 4,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 427236,
+				tcgplayer: 206057,
+				cardtrader: 129292
+			}
+		}
+	],
 
 	dexId: [143],
-
-	thirdParty: {
-		cardmarket: 687429,
-		tcgplayer: 206057
-	}
 }
 
 export default card

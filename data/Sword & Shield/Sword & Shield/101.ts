@@ -69,12 +69,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436624,
+				tcgplayer: 208411,
+				cardtrader: 129217
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436624,
+				tcgplayer: 208411,
+				cardtrader: 129217
+			}
+		}
+	],
 
 	description: {
 		en: "It moves while spinning around on its single foot. Some Baltoy have been seen spinning on their heads.",
@@ -82,11 +94,6 @@ const card: Card = {
 	},
 
 	dexId: [343],
-
-	thirdParty: {
-		cardmarket: 436624,
-		tcgplayer: 208411
-	}
 }
 
 export default card

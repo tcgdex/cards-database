@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Morpeko V",
-		fr: "Morpeko V",
+		fr: "Morpeko-V",
 		es: "Morpeko V",
-		it: "Morpeko V",
+		it: "Morpeko-V",
 		pt: "Morpeko V",
-		de: "Morpeko V"
+		de: "Morpeko-V"
 	},
 
 	illustrator: "5ban Graphics",
@@ -55,7 +55,7 @@ const card: Card = {
 				en: "Electro Wheel",
 				fr: "Électro Roue",
 				es: "Electrorrueda",
-				it: "Ruota Elettrica",
+				it: "Elettroruota",
 				pt: "Roda Elétrica",
 				de: "Elektrorad"
 			},
@@ -82,21 +82,20 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437044,
+				tcgplayer: 208378,
+				cardtrader: 129383
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [877],
-
-	thirdParty: {
-		cardmarket: 437044,
-		tcgplayer: 208378
-	}
 }
 
 export default card

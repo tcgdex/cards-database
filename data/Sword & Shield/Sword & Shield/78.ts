@@ -59,12 +59,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436519,
+				tcgplayer: 208376,
+				cardtrader: 129175
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436519,
+				tcgplayer: 208376,
+				cardtrader: 129175
+			}
+		}
+	],
 
 	description: {
 		en: "As it eats the seeds stored up in its pocket-like pouches, this Pokémon is not just satisfying its constant hunger. It's also generating electricity.",
@@ -72,11 +84,6 @@ const card: Card = {
 	},
 
 	dexId: [877],
-
-	thirdParty: {
-		cardmarket: 436519,
-		tcgplayer: 208376
-	}
 }
 
 export default card

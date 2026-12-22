@@ -66,12 +66,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 427206,
+				tcgplayer: 206051,
+				cardtrader: 129179
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 427206,
+				tcgplayer: 206051,
+				cardtrader: 129179
+			}
+		}
+	],
 
 	description: {
 		en: "This Pokémon will look into your eyes and read the contents of your heart. If it finds evil there, it promptly hides away.",
@@ -79,11 +91,6 @@ const card: Card = {
 	},
 
 	dexId: [77],
-
-	thirdParty: {
-		cardmarket: 427206,
-		tcgplayer: 206051
-	}
 }
 
 export default card

@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Wobbuffet V",
-		fr: "Qulbutoké V",
+		fr: "Qulbutoké-V",
 		es: "Wobbuffet V",
-		it: "Wobbuffet V",
+		it: "Wobbuffet-V",
 		pt: "Wobbuffet V",
-		de: "Woingenau V"
+		de: "Woingenau-V"
 	},
 
 	illustrator: "Ayaka Yoshida",
@@ -88,21 +88,20 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436554,
+				tcgplayer: 208394,
+				cardtrader: 129189
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [202],
-
-	thirdParty: {
-		cardmarket: 436554,
-		tcgplayer: 208394
-	}
 }
 
 export default card

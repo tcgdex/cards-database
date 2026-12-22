@@ -42,9 +42,9 @@ const card: Card = {
 			effect: {
 				en: "If this Pokémon is in the Active Spot and is damaged by an opponent's attack (even if it is Knocked Out), the Attacking Pokémon is now Poisoned.",
 				fr: "Si ce Pokémon est sur le Poste Actif et qu'il subit les dégâts d'une attaque de votre adversaire (même s'il est mis K.O.), le Pokémon Attaquant est maintenant Empoisonné.",
-				es: "Si este Pokémon es tu Pokémon Activo y resulta dañado por el ataque de un rival (incluso si este Pokémon queda Fuera de Combate), el Pokémon Atacante pasa a estar Envenenado.",
-				it: "Se questo Pokémon è il tuo Pokémon attivo e viene danneggiato da un attacco del tuo avversario, anche se viene messo K.O., il Pokémon attaccante viene avvelenato.",
-				pt: "Se este Pokémon for seu Pokémon Ativo e ele for danificado pelo ataque de um oponente (mesmo se esse Pokémon for Nocauteado), o Pokémon Atacante será Envenenado.",
+				es: "Si este Pokémon está en el Puesto Activo y resulta dañado por un ataque de tu rival (incluso si queda Fuera de Combate), el Pokémon Atacante pasa a estar Envenenado.",
+				it: "Se questo Pokémon è in posizione attiva e viene danneggiato da un attacco dell’avversario, anche se viene messo KO, il Pokémon attaccante viene avvelenato.",
+				pt: "Se este Pokémon estiver no Campo Ativo e for danificado por um ataque do seu oponente (mesmo que ele seja Nocauteado), o Pokémon Atacante ficará Envenenado.",
 				de: "Wenn dieses Pokémon in der Aktiven Position ist und durch eine Attacke deines Gegners Schaden erhält (auch wenn es dadurch kampfunfähig wird), ist das Angreifende Pokémon jetzt vergiftet."
 			},
 		},
@@ -86,22 +86,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436404,
+				tcgplayer: 208349,
+				cardtrader: 129123
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436404,
+				tcgplayer: 208349,
+				cardtrader: 129123
+			}
+		}
+	],
 
 	description: {
 		en: "The small spikes covering its body developed from scales. They inject a toxin that causes fainting.",
 		de: "Die kleinen Stacheln an seinem Körper sind aus Schuppen entstanden. Damit injiziert es Gift, das zu Ohnmacht führt."
 	},
-
-	thirdParty: {
-		cardmarket: 436404,
-		tcgplayer: 208349
-	}
 }
 
 export default card

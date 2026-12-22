@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Lapras V",
-		fr: "Lokhlass V",
+		fr: "Lokhlass-V",
 		es: "Lapras V",
-		it: "Lapras V",
+		it: "Lapras-V",
 		pt: "Lapras V",
-		de: "Lapras V"
+		de: "Lapras-V"
 	},
 
 	illustrator: "5ban Graphics",
@@ -82,21 +82,20 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437039,
+				tcgplayer: 208364,
+				cardtrader: 129382
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [131],
-
-	thirdParty: {
-		cardmarket: 437039,
-		tcgplayer: 208364
-	}
 }
 
 export default card

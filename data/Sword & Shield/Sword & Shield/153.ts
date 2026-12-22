@@ -70,12 +70,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436859,
+				tcgplayer: 208475,
+				cardtrader: 129313
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436859,
+				tcgplayer: 208475,
+				cardtrader: 129313
+			}
+		}
+	],
 
 	description: {
 		en: "Its curly fleece is such an effective cushion that this Pokémon could fall off a cliff and stand right back up at the bottom, unharmed.",
@@ -83,11 +95,6 @@ const card: Card = {
 	},
 
 	dexId: [831],
-
-	thirdParty: {
-		cardmarket: 436854,
-		tcgplayer: 208475
-	}
 }
 
 export default card

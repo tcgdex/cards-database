@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Sableye V",
-		fr: "Ténéfix V",
+		fr: "Ténéfix-V",
 		es: "Sableye V",
-		it: "Sableye V",
+		it: "Sableye-V",
 		pt: "Sableye V",
-		de: "Zobiris V"
+		de: "Zobiris-V"
 	},
 
 	illustrator: "Eske Yoshinob",
@@ -80,21 +80,20 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437064,
+				tcgplayer: 208431,
+				cardtrader: 129387
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [302],
-
-	thirdParty: {
-		cardmarket: 437064,
-		tcgplayer: 208431
-	}
 }
 
 export default card

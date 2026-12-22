@@ -87,12 +87,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436239,
+				tcgplayer: 208292,
+				cardtrader: 129051
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436239,
+				tcgplayer: 208292,
+				cardtrader: 129051
+			}
+		}
+	],
 
 	description: {
 		en: "The faster a Thwackey can beat out a rhythm with its two sticks, the more respect it wins from its peers.",
@@ -100,11 +112,6 @@ const card: Card = {
 	},
 
 	dexId: [811],
-
-	thirdParty: {
-		cardmarket: 436234,
-		tcgplayer: 208292
-	}
 }
 
 export default card

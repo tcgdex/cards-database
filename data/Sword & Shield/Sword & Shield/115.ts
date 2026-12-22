@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Stonjourner V",
-		fr: "Dolman V",
+		fr: "Dolman-V",
 		es: "Stonjourner V",
-		it: "Stonjourner V",
+		it: "Stonjourner-V",
 		pt: "Stonjourner V",
-		de: "Humanolith V"
+		de: "Humanolith-V"
 	},
 
 	illustrator: "5ban Graphics",
@@ -75,21 +75,20 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 427191,
+				tcgplayer: 206054,
+				cardtrader: 129244
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [874],
-
-	thirdParty: {
-		cardmarket: 427191,
-		tcgplayer: 206054
-	}
 }
 
 export default card

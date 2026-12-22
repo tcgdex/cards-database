@@ -28,17 +28,16 @@ const card: Card = {
 	trainerType: "Supporter",
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
-
-	thirdParty: {
-		cardmarket: 437099,
-		tcgplayer: 208518
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437099,
+				tcgplayer: 208518,
+				cardtrader: 129395
+			}
+		}
+	],
 }
 
 export default card

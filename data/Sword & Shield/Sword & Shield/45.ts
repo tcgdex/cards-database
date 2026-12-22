@@ -57,22 +57,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436379,
+				tcgplayer: 208344,
+				cardtrader: 129113
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436379,
+				tcgplayer: 208344,
+				cardtrader: 129113
+			}
+		}
+	],
 
 	description: {
 		en: "Its dorsal and pectoral fins are strongly developed like muscles. It can swim at a speed of five knots.",
 		de: "Seine Rücken- und Brustflossen sind muskelähnlich entwickelt. Es erreicht beim Schwimmen eine Geschwindigkeit von bis zu fünf Knoten."
 	},
-
-	thirdParty: {
-		cardmarket: 436379,
-		tcgplayer: 208344
-	}
 }
 
 export default card

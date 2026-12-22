@@ -70,12 +70,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436339,
+				tcgplayer: 208315,
+				cardtrader: 129097
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436339,
+				tcgplayer: 208315,
+				cardtrader: 129097
+			}
+		}
+	],
 
 	description: {
 		en: "It stores flammable gas in its body and uses it to generate heat. The yellow sections on its belly get particularly hot.",
@@ -83,11 +95,6 @@ const card: Card = {
 	},
 
 	dexId: [850],
-
-	thirdParty: {
-		cardmarket: 436339,
-		tcgplayer: 208315
-	}
 }
 
 export default card

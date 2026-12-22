@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Keldeo V",
-		fr: "Keldeo V",
+		fr: "Keldeo-V",
 		es: "Keldeo V",
-		it: "Keldeo V",
+		it: "Keldeo-V",
 		pt: "Keldeo V",
-		de: "Keldeo V"
+		de: "Keldeo-V"
 	},
 
 	illustrator: "PLANETA Igarashi",
@@ -82,19 +82,18 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 427211,
+				tcgplayer: 206046,
+				cardtrader: 129127
+			}
+		}
+	],
 
 	suffix: "V",
-
-	thirdParty: {
-		cardmarket: 427211,
-		tcgplayer: 206046
-	}
 }
 
 export default card

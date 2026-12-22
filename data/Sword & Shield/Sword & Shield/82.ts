@@ -98,12 +98,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436534,
+				tcgplayer: 208387,
+				cardtrader: 129181
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436534,
+				tcgplayer: 208387,
+				cardtrader: 129181
+			}
+		}
+	],
 
 	description: {
 		en: "Brave and prideful, this Pokémon dashes airily through the forest, its steps aided by the psychic power stored in the fur on its fetlocks.",
@@ -111,11 +123,6 @@ const card: Card = {
 	},
 
 	dexId: [78],
-
-	thirdParty: {
-		cardmarket: 436534,
-		tcgplayer: 208387
-	}
 }
 
 export default card

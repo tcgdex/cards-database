@@ -65,12 +65,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436569,
+				tcgplayer: 208398,
+				cardtrader: 129194
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436569,
+				tcgplayer: 208398,
+				cardtrader: 129194
+			}
+		}
+	],
 
 	description: {
 		en: "This Pokémon is said to have been born when a lonely spirit possessed a cold, leftover cup of tea.",
@@ -78,11 +90,6 @@ const card: Card = {
 	},
 
 	dexId: [854],
-
-	thirdParty: {
-		cardmarket: 436569,
-		tcgplayer: 208398
-	}
 }
 
 export default card

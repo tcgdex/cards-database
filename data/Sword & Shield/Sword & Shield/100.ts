@@ -81,12 +81,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436619,
+				tcgplayer: 208409,
+				cardtrader: 129215
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436619,
+				tcgplayer: 208409,
+				cardtrader: 129215
+			}
+		}
+	],
 
 	description: {
 		en: "If a tree branch shakes when there is no wind, it's a Sudowoodo, not a tree. It hides from the rain.",
@@ -94,11 +106,6 @@ const card: Card = {
 	},
 
 	dexId: [185],
-
-	thirdParty: {
-		cardmarket: 436619,
-		tcgplayer: 208409
-	}
 }
 
 export default card

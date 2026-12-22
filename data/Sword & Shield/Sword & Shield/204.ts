@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Morpeko VMAX",
-		fr: "Morpeko VMAX",
+		fr: "Morpeko-VMAX",
 		es: "Morpeko VMAX",
-		it: "Morpeko VMAX",
+		it: "Morpeko-VMAX",
 		pt: "Morpeko VMAX",
-		de: "Morpeko VMAX"
+		de: "Morpeko-VMAX"
 	},
 
 	illustrator: "5ban Graphics",
@@ -70,19 +70,18 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437109,
+				tcgplayer: 208381,
+				cardtrader: 129397
+			}
+		}
+	],
 
 	dexId: [877],
-
-	thirdParty: {
-		cardmarket: 437109,
-		tcgplayer: 208381
-	}
 }
 
 export default card

@@ -77,12 +77,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436594,
+				tcgplayer: 208404,
+				cardtrader: 129205
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436594,
+				tcgplayer: 208404,
+				cardtrader: 129205
+			}
+		}
+	],
 
 	description: {
 		en: "Its punches slice the air. However, it seems to need a short break after fighting for three minutes.",
@@ -90,11 +102,6 @@ const card: Card = {
 	},
 
 	dexId: [107],
-
-	thirdParty: {
-		cardmarket: 436594,
-		tcgplayer: 208404
-	}
 }
 
 export default card

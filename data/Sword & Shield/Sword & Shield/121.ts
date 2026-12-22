@@ -77,12 +77,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436714,
+				tcgplayer: 208432,
+				cardtrader: 129253
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436714,
+				tcgplayer: 208432,
+				cardtrader: 129253
+			}
+		}
+	],
 
 	description: {
 		en: "It attacks using the claws on its tail. Once locked in its grip, its prey is unable to move as this Pokémon's poison seeps in.",
@@ -90,11 +102,6 @@ const card: Card = {
 	},
 
 	dexId: [451],
-
-	thirdParty: {
-		cardmarket: 436714,
-		tcgplayer: 208432
-	}
 }
 
 export default card

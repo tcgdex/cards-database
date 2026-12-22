@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Zamazenta V",
-		fr: "Zamazenta V",
+		fr: "Zamazenta-V",
 		es: "Zamazenta V",
-		it: "Zamazenta V",
+		it: "Zamazenta-V",
 		pt: "Zamazenta V",
-		de: "Zamazenta V"
+		de: "Zamazenta-V"
 	},
 
 	illustrator: "aky CG Works",
@@ -88,21 +88,20 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437074,
+				tcgplayer: 208451,
+				cardtrader: 129389
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [889],
-
-	thirdParty: {
-		cardmarket: 437074,
-		tcgplayer: 208451
-	}
 }
 
 export default card

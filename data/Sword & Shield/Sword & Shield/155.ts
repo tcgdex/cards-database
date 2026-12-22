@@ -4,11 +4,11 @@ import Set from '../Sword & Shield'
 const card: Card = {
 	name: {
 		en: "Cramorant V",
-		fr: "Nigosier V",
+		fr: "Nigosier-V",
 		es: "Cramorant V",
-		it: "Cramorant V",
+		it: "Cramorant-V",
 		pt: "Cramorant V",
-		de: "Urgl V"
+		de: "Urgl-V"
 	},
 
 	illustrator: "aky CG Works",
@@ -87,21 +87,20 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436869,
+				tcgplayer: 208477,
+				cardtrader: 129317
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [845],
-
-	thirdParty: {
-		cardmarket: 436869,
-		tcgplayer: 208477
-	}
 }
 
 export default card

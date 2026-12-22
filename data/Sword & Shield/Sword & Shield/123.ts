@@ -69,12 +69,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436724,
+				tcgplayer: 208434,
+				cardtrader: 129257
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436724,
+				tcgplayer: 208434,
+				cardtrader: 129257
+			}
+		}
+	],
 
 	description: {
 		en: "It makes frightening noises with its poison-filled cheek sacs. When opponents flinch, Croagunk hits them with a poison jab.",
@@ -82,11 +94,6 @@ const card: Card = {
 	},
 
 	dexId: [453],
-
-	thirdParty: {
-		cardmarket: 436724,
-		tcgplayer: 208434
-	}
 }
 
 export default card

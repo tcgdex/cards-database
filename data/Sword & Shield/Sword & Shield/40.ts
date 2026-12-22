@@ -65,22 +65,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436354,
+				tcgplayer: 208339,
+				cardtrader: 129103
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436354,
+				tcgplayer: 208339,
+				cardtrader: 129103
+			}
+		}
+	],
 
 	description: {
 		en: "It swims facing backward by opening and closing its two-piece shell. It is surprisingly fast.",
 		de: "Es schwimmt rückwärts, indem es seine Schale öffnet und schließt, und ist damit überraschend schnell."
 	},
-
-	thirdParty: {
-		cardmarket: 436354,
-		tcgplayer: 208339
-	}
 }
 
 export default card

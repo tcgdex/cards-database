@@ -98,22 +98,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436199,
+				tcgplayer: 208270,
+				cardtrader: 129034
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436199,
+				tcgplayer: 208270,
+				cardtrader: 129034
+			}
+		}
+	],
 
 	description: {
 		en: "After captivating opponents with its sweet scent, it lashes them with its thorny whips.",
 		de: "Mit dem süßlichen Duft seiner Blüten betört es seine Gegner, bevor es sie mit dornigen Ranken heftig auspeitscht."
 	},
-
-	thirdParty: {
-		cardmarket: 436199,
-		tcgplayer: 208270
-	}
 }
 
 export default card
