@@ -82,11 +82,24 @@ const card: Card = {
 	description: {
 		en: "A Pokémon that consists entirely of programming code. It is capable of moving freely in cyberspace.",
 	},
-
-	thirdParty: {
-		cardmarket: 284245,
-		tcgplayer: 101486
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284245,
+				tcgplayer: 101486,
+				cardtrader: 109964
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284245,
+				tcgplayer: 101486,
+				cardtrader: 109964
+			}
+		}
+	],
 }
 
 export default card

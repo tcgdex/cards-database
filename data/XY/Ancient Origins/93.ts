@@ -3,12 +3,12 @@ import Set from '../Ancient Origins'
 
 const card: Card = {
 	name: {
-		en: "Giratina EX",
-		fr: "Giratina EX",
-		es: "Giratina EX",
-		it: "Giratina EX",
+		en: "Giratina-EX",
+		fr: "Giratina-EX",
+		es: "Giratina-EX",
+		it: "Giratina-EX",
 		pt: "Giratina EX",
-		de: "Giratina EX"
+		de: "Giratina-EX"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -88,11 +88,16 @@ const card: Card = {
 
 	retreat: 3,
 	stage: "Basic",
-
-	thirdParty: {
-		cardmarket: 284238,
-		tcgplayer: 101515
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284274,
+				tcgplayer: 101515,
+				cardtrader: 110012
+			}
+		}
+	],
 }
 
 export default card

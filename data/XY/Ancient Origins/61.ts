@@ -66,11 +66,24 @@ const card: Card = {
 	description: {
 		en: "Adores round objects. It wanders the streets on a nightly basis to look for dropped loose change.",
 	},
-
-	thirdParty: {
-		cardmarket: 284242,
-		tcgplayer: 101483
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284242,
+				tcgplayer: 101483,
+				cardtrader: 109958
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284242,
+				tcgplayer: 101483,
+				cardtrader: 109958
+			}
+		}
+	],
 }
 
 export default card

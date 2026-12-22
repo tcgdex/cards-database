@@ -3,12 +3,12 @@ import Set from '../Ancient Origins'
 
 const card: Card = {
 	name: {
-		en: "Ampharos EX",
-		fr: "Pharamp EX",
-		es: "Ampharos EX",
-		it: "Ampharos EX",
+		en: "Ampharos-EX",
+		fr: "Pharamp-EX",
+		es: "Ampharos-EX",
+		it: "Ampharos-EX",
 		pt: "Ampharos EX",
-		de: "Ampharos EX"
+		de: "Ampharos-EX"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -95,11 +95,16 @@ const card: Card = {
 
 	retreat: 2,
 	stage: "Basic",
-
-	thirdParty: {
-		cardmarket: 284208,
-		tcgplayer: 101509
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284268,
+				tcgplayer: 101509,
+				cardtrader: 110006
+			}
+		}
+	],
 }
 
 export default card

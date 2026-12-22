@@ -3,12 +3,12 @@ import Set from '../Ancient Origins'
 
 const card: Card = {
 	name: {
-		en: "Kyurem EX",
-		fr: "Kyurem EX",
-		es: "Kyurem EX",
-		it: "Kyurem EX",
+		en: "Kyurem-EX",
+		fr: "Kyurem-EX",
+		es: "Kyurem-EX",
+		it: "Kyurem-EX",
 		pt: "Kyurem EX",
-		de: "Kyurem EX"
+		de: "Kyurem-EX"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -90,11 +90,16 @@ const card: Card = {
 
 	retreat: 3,
 	stage: "Basic",
-
-	thirdParty: {
-		cardmarket: 284206,
-		tcgplayer: 101508
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284267,
+				tcgplayer: 101508,
+				cardtrader: 110005
+			}
+		}
+	],
 }
 
 export default card

@@ -120,11 +120,27 @@ const card: Card = {
 	description: {
 		en: "Its programming was modified to enable it to travel through alien dimensions. Seems there might have been an error…",
 	},
-
-	thirdParty: {
-		cardmarket: 284245,
-		tcgplayer: 101489
-	}
+	variants: [
+		{
+			type: "normal"
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284248,
+				tcgplayer: 101489,
+				cardtrader: 109970
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284248,
+				tcgplayer: 101489,
+				cardtrader: 109970
+			}
+		}
+	],
 }
 
 export default card

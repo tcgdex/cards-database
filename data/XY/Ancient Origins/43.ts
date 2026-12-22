@@ -3,12 +3,12 @@ import Set from '../Ancient Origins'
 
 const card: Card = {
 	name: {
-		en: "M Tyranitar EX",
-		fr: "M-Tyranocif EX",
-		es: "M-Tyranitar EX",
-		it: "M Tyranitar EX",
+		en: "M Tyranitar-EX",
+		fr: "M Tyranocif-EX",
+		es: "M Tyranitar-EX",
+		it: "M Tyranitar-EX",
 		pt: "M-Tyranitar EX",
-		de: "M-Despotar EX"
+		de: "M-Despotar-EX"
 	},
 
 	illustrator: "5ban Graphics",
@@ -39,12 +39,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			cost: [
-				"Darkness",
-				"Darkness",
-				"Colorless",
-				"Colorless",
-			],
+			cost: ["Darkness", "Darkness", "Darkness", "Darkness", "Colorless", "Colorless", "Colorless", "Colorless"],
 			name: {
 				en: "Destroyer King",
 				fr: "Roi Destructeur",
@@ -104,11 +99,23 @@ const card: Card = {
 			de: "{title}: An dieses Pokémon können bis zu 2 Pokémon-Ausrüstungen angelegt sein."
 		}
 	}],
-
-	thirdParty: {
-		cardmarket: 284224,
-		tcgplayer: 100625
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284224,
+				tcgplayer: 100625,
+				cardtrader: 109924
+			}
+		},
+		{
+			type: "holo",
+			size: "jumbo",
+			thirdParty: {
+				tcgplayer: 152946
+			}
+		}
+	],
 }
 
 export default card

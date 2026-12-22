@@ -3,12 +3,12 @@ import Set from '../Ancient Origins'
 
 const card: Card = {
 	name: {
-		en: "Lugia EX",
-		fr: "Lugia EX",
-		es: "Lugia EX",
-		it: "Lugia EX",
+		en: "Lugia-EX",
+		fr: "Lugia-EX",
+		es: "Lugia-EX",
+		it: "Lugia-EX",
 		pt: "Lugia EX",
-		de: "Lugia EX"
+		de: "Lugia-EX"
 	},
 
 	illustrator: "Eske Yoshinob",
@@ -97,11 +97,16 @@ const card: Card = {
 
 	retreat: 2,
 	stage: "Basic",
-
-	thirdParty: {
-		cardmarket: 284249,
-		tcgplayer: 101490
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284249,
+				tcgplayer: 101490,
+				cardtrader: 109972
+			}
+		}
+	],
 }
 
 export default card

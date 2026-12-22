@@ -82,11 +82,24 @@ const card: Card = {
 	description: {
 		en: "When the temperature cools in the evening, they emerge from water to seek food along the shore.",
 	},
-
-	thirdParty: {
-		cardmarket: 284219,
-		tcgplayer: 101460
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284219,
+				tcgplayer: 101460,
+				cardtrader: 109915
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284219,
+				tcgplayer: 101460,
+				cardtrader: 109915
+			}
+		}
+	],
 }
 
 export default card

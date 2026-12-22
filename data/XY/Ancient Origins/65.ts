@@ -93,11 +93,24 @@ const card: Card = {
 	description: {
 		en: "With planetary development software installed, it became capable of working in space.",
 	},
-
-	thirdParty: {
-		cardmarket: 284246,
-		tcgplayer: 101487
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284246,
+				tcgplayer: 101487,
+				cardtrader: 109966
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284246,
+				tcgplayer: 101487,
+				cardtrader: 109966
+			}
+		}
+	],
 }
 
 export default card

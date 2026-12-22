@@ -3,12 +3,12 @@ import Set from '../Ancient Origins'
 
 const card: Card = {
 	name: {
-		en: "Primal Groudon EX",
-		fr: "Primo-Groudon EX",
-		es: "Groudon Primigenio EX",
-		it: "Archeo Groudon EX",
+		en: "Primal Groudon-EX",
+		fr: "Primo-Groudon-EX",
+		es: "Groudon Primigenio-EX",
+		it: "Archeo Groudon-EX",
 		pt: "Groudon Primitivo EX",
-		de: "Proto-Groudon EX"
+		de: "Proto-Groudon-EX"
 	},
 
 	illustrator: "5ban Graphics",
@@ -97,11 +97,23 @@ const card: Card = {
 			de: "{title}: Wenn 1 deiner Pokémon zu diesem Pokémon wird, heile allen Schaden bei diesem Pokémon."
 		}
 	}],
-
-	thirdParty: {
-		cardmarket: 284278,
-		tcgplayer: 101519
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284278,
+				tcgplayer: 101519,
+				cardtrader: 110016
+			}
+		},
+		{
+			type: "holo",
+			size: "jumbo",
+			thirdParty: {
+				tcgplayer: 211510
+			}
+		}
+	],
 }
 
 export default card

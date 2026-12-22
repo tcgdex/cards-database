@@ -84,11 +84,24 @@ const card: Card = {
 	description: {
 		en: "It converses with others by magnetic pulses. In a swarm, they move in perfect unison.",
 	},
-
-	thirdParty: {
-		cardmarket: 284228,
-		tcgplayer: 101467
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284228,
+				tcgplayer: 101467,
+				cardtrader: 109931
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284228,
+				tcgplayer: 101467,
+				cardtrader: 109931
+			}
+		}
+	],
 }
 
 export default card

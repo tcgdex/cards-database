@@ -3,12 +3,12 @@ import Set from '../Ancient Origins'
 
 const card: Card = {
 	name: {
-		en: "Machamp EX",
-		fr: "Mackogneur EX",
-		es: "Machamp EX",
-		it: "Machamp EX",
+		en: "Machamp-EX",
+		fr: "Mackogneur-EX",
+		es: "Machamp-EX",
+		it: "Machamp-EX",
 		pt: "Machamp EX",
-		de: "Machomei EX"
+		de: "Machomei-EX"
 	},
 
 	illustrator: "Eske Yoshinob",
@@ -89,11 +89,16 @@ const card: Card = {
 
 	retreat: 3,
 	stage: "Basic",
-
-	thirdParty: {
-		cardmarket: 284218,
-		tcgplayer: 101459
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284218,
+				tcgplayer: 101459,
+				cardtrader: 109914
+			}
+		}
+	],
 }
 
 export default card

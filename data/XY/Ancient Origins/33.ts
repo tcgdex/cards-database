@@ -98,11 +98,24 @@ const card: Card = {
 	description: {
 		en: "It is said that it originates from clay dolls made by an ancient civilization.",
 	},
-
-	thirdParty: {
-		cardmarket: 284214,
-		tcgplayer: 101456
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284214,
+				tcgplayer: 101456,
+				cardtrader: 109907
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284214,
+				tcgplayer: 101456,
+				cardtrader: 109907
+			}
+		}
+	],
 }
 
 export default card

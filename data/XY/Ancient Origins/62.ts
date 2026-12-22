@@ -99,11 +99,24 @@ const card: Card = {
 	description: {
 		en: "Its lithe muscles allow it to walk without making a sound. It attacks in an instant.",
 	},
-
-	thirdParty: {
-		cardmarket: 284243,
-		tcgplayer: 101484
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284243,
+				tcgplayer: 101484,
+				cardtrader: 109960
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284243,
+				tcgplayer: 101484,
+				cardtrader: 109960
+			}
+		}
+	],
 }
 
 export default card

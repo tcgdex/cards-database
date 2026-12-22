@@ -98,11 +98,24 @@ const card: Card = {
 	description: {
 		en: "It attaches silk to its prey and sets it free. Later, it tracks the silk to the prey and its friends.",
 	},
-
-	thirdParty: {
-		cardmarket: 284187,
-		tcgplayer: 101455
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284187,
+				tcgplayer: 101455,
+				cardtrader: 109859
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284187,
+				tcgplayer: 101455,
+				cardtrader: 109859
+			}
+		}
+	],
 }
 
 export default card

@@ -89,11 +89,24 @@ const card: Card = {
 	description: {
 		en: "Its body is composed of plasma. It is known to infiltrate electronic devices and wreak havoc.",
 	},
-
-	thirdParty: {
-		cardmarket: 284210,
-		tcgplayer: 101450
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284210,
+				tcgplayer: 101450,
+				cardtrader: 109899
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284210,
+				tcgplayer: 101450,
+				cardtrader: 109899
+			}
+		}
+	],
 }
 
 export default card

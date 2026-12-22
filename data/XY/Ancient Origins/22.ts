@@ -93,11 +93,24 @@ const card: Card = {
 	description: {
 		en: "It has evolved to be suitable for an aquatic life. It can invisibly melt away into water.",
 	},
-
-	thirdParty: {
-		cardmarket: 284203,
-		tcgplayer: 101443
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284203,
+				tcgplayer: 101443,
+				cardtrader: 109888
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284203,
+				tcgplayer: 101443,
+				cardtrader: 109888
+			}
+		}
+	],
 }
 
 export default card

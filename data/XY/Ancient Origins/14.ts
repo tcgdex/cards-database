@@ -89,11 +89,24 @@ const card: Card = {
 	description: {
 		en: "It is said that when it roars, a volcano erupts somewhere around the globe.",
 	},
-
-	thirdParty: {
-		cardmarket: 284195,
-		tcgplayer: 100620
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284195,
+				tcgplayer: 100620,
+				cardtrader: 109873
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284195,
+				tcgplayer: 100620,
+				cardtrader: 109873
+			}
+		}
+	],
 }
 
 export default card

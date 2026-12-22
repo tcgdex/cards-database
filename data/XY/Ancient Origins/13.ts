@@ -99,11 +99,24 @@ const card: Card = {
 	description: {
 		en: "It has a flame bag inside its body. After inhaling deeply, it blows out flames of nearly 3,000 degrees Fahrenheit.",
 	},
-
-	thirdParty: {
-		cardmarket: 284194,
-		tcgplayer: 101437
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284194,
+				tcgplayer: 101437,
+				cardtrader: 109871
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284194,
+				tcgplayer: 101437,
+				cardtrader: 109871
+			}
+		}
+	],
 }
 
 export default card

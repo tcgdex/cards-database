@@ -91,11 +91,24 @@ const card: Card = {
 	description: {
 		en: "Its four horns are a high-performance radar system. It uses them to sense sounds and smells, rather than using ears or a nose.",
 	},
-
-	thirdParty: {
-		cardmarket: 284240,
-		tcgplayer: 101481
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284240,
+				tcgplayer: 101481,
+				cardtrader: 109954
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284240,
+				tcgplayer: 101481,
+				cardtrader: 109954
+			}
+		}
+	],
 }
 
 export default card

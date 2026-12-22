@@ -8,7 +8,7 @@ const card: Card = {
 		es: "Brazo Ecológico",
 		it: "Braccio Ecologico",
 		pt: "Braço de Eco",
-		de: "ÖkoArm"
+		de: "Öko-Arm"
 	},
 
 	illustrator: "Toyste Beach",
@@ -26,11 +26,24 @@ const card: Card = {
 	},
 
 	trainerType: "Item",
-
-	thirdParty: {
-		cardmarket: 284252,
-		tcgplayer: 101492
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284252,
+				tcgplayer: 101492,
+				cardtrader: 109977
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284252,
+				tcgplayer: 101492,
+				cardtrader: 109977
+			}
+		}
+	],
 }
 
 export default card

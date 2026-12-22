@@ -3,12 +3,12 @@ import Set from '../Ancient Origins'
 
 const card: Card = {
 	name: {
-		en: "Sceptile EX",
-		fr: "Jungko EX",
-		es: "Sceptile EX",
-		it: "Sceptile EX",
+		en: "Sceptile-EX",
+		fr: "Jungko-EX",
+		es: "Sceptile-EX",
+		it: "Sceptile-EX",
 		pt: "Sceptile EX",
-		de: "Gewaldro EX"
+		de: "Gewaldro-EX"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -87,11 +87,16 @@ const card: Card = {
 
 	retreat: 1,
 	stage: "Basic",
-
-	thirdParty: {
-		cardmarket: 284188,
-		tcgplayer: 101507
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284265,
+				tcgplayer: 101507,
+				cardtrader: 110003
+			}
+		}
+	],
 }
 
 export default card
