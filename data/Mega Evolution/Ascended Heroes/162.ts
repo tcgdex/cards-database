@@ -62,7 +62,7 @@ const card: Card = {
 
 		effect: {
 			en: "If you played a Supporter card that has \"Team Rocket\" in its name from your hand during this turn, this attack does 100 more damage.",
-			fr: "Si vous avez joué de votre main une carte Supporter ayant \" Team Rocket \" dans son nom pendant ce tour, cette attaque inflige 100 dégâts supplémentaires.",
+			fr: "Si vous avez joué de votre main une carte Supporter ayant « Team Rocket » dans son nom pendant ce tour, cette attaque inflige 100 dégâts supplémentaires.",
 			es: "Si has jugado una carta de Partidario de tu mano que tenga \"Team Rocket\" en su nombre durante este turno, este ataque hace 100 puntos de daño más.",
 			'es-mx': "Si jugaste alguna carta de Partidario de tu mano que tenga \"Equipo Rocket\" en su nombre durante este turno, este ataque hace 100 puntos de daño más.",
 			de: "Wenn du eine Unterstützerkarte, bei der „Team Rocket“ zum Namen gehört, während dieses Zuges aus deiner Hand gespielt hast, fügt diese Attacke 100 Schadenspunkte mehr zu.",
@@ -87,7 +87,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869773,
-				tcgplayer: 675974
+				tcgplayer: 675974,
+				cardtrader: 370800
 			}
 		}
 	],

@@ -53,7 +53,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869888,
-				tcgplayer: 676088
+				tcgplayer: 676088,
+				cardtrader: 370915
 			}
 		}
 	],

@@ -30,7 +30,7 @@ const card: Card = {
 	dexId: [154],
 	hp: 360,
 	types: ["Grass"],
-	stage: "Stage2",
+	stage: "MEGA",
 
 	attacks: [{
 		cost: ["Colorless", "Colorless", "Colorless"],
@@ -47,7 +47,7 @@ const card: Card = {
 
 		effect: {
 			en: "This attack does 50 more damage for each {G} Energy attached to this Pokémon.",
-			fr: "Cette attaque inflige 50 dégâts supplémentaires pour chaque Énergie {G} attachée à ce Pokémon.",
+			fr: "Cette attaque inflige 50 dégâts supplémentaires pour chaque Énergie {G} attachée à ce Pokémon.",
 			es: "Este ataque hace 50 puntos de daño más por cada Energía {G} unida a este Pokémon.",
 			'es-mx': "Este ataque hace 50 puntos de daño más por cada Energía {G} unida a este Pokémon.",
 			de: "Diese Attacke fügt für jede an dieses Pokémon angelegte {G}-Energie 50 Schadenspunkte mehr zu.",
@@ -72,7 +72,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869883,
-				tcgplayer: 676084
+				tcgplayer: 676084,
+				cardtrader: 370910
 			}
 		}
 	],

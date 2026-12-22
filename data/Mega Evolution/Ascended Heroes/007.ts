@@ -92,23 +92,26 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				cardmarket: 869618,
-				tcgplayer: 675819
+				tcgplayer: 675819,
+				cardtrader: 370646
 			}
 		},
 		{
 			type: "reverse",
 			foil: "pokeball",
 			thirdParty: {
-				cardmarket: 870145,
-				tcgplayer: 676857
+				cardmarket: 870146,
+				tcgplayer: 676857,
+				cardtrader: 370947
 			}
 		},
 		{
 			type: "reverse",
 			foil: "energy",
 			thirdParty: {
-				cardmarket: 870146,
-				tcgplayer: 676997
+				cardmarket: 870145,
+				tcgplayer: 676997,
+				cardtrader: 371088
 			}
 		},
 		{

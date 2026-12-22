@@ -68,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869632,
-			tcgplayer: 675833
+			tcgplayer: 675833,
+			cardtrader: 370660
 		}
 	},
 	{
@@ -76,7 +77,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870172,
-			tcgplayer: 676870
+			tcgplayer: 676870,
+			cardtrader: 370960
 		}
 	},
 	{
@@ -84,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870171,
-			tcgplayer: 677010
+			tcgplayer: 677010,
+			cardtrader: 371101
 		}
 	},
 ],

@@ -30,7 +30,7 @@ const card: Card = {
 	dexId: [94],
 	hp: 350,
 	types: ["Darkness"],
-	stage: "Stage2",
+	stage: "MEGA",
 
 	abilities: [{
 		type: "Ability",
@@ -46,12 +46,12 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "If 1 of your {D} Pokémon is Knocked Out by damage from an attack from your opponent's Pokémon ex, that player takes 1 fewer Prize card. The effect of Shadowy Concealment doesn't stack.",
-			fr: "Si l'un de vos Pokémon {D} est mis K.O. par les dégâts d'une attaque de l'un des Pokémon-ex de votre adversaire, cette personne récupère une carte Récompense de moins. L'effet de Dissimulation Obscure n'est pas cumulable.",
+			en: "If 1 of your {D} Pokémon is Knocked Out by damage from an attack from your opponent’s Pokémon ex, that player takes 1 fewer Prize card. The effect of Shadowy Concealment doesn’t stack.",
+			fr: "Si l’un de vos Pokémon {D} est mis K.O. par les dégâts d’une attaque de l’un des Pokémon-ex de votre adversaire, cette personne récupère une carte Récompense de moins. L’effet de Dissimulation Obscure n’est pas cumulable.",
 			es: "Si uno de tus Pokémon {D} queda Fuera de Combate por el daño de un ataque de los Pokémon ex de tu rival, ese jugador coge 1 carta de Premio menos. El efecto de Ocultación Sombría no se acumula.",
 			'es-mx': "Si 1 de tus Pokémon {D} queda Fuera de Combate por el daño de un ataque de los Pokémon ex de tu rival, ese jugador toma 1 carta de Premio menos. El efecto de Ocultamiento Sombrío no se acumula.",
 			de: "Wenn 1 deiner {D}-Pokémon durch Schaden einer Attacke von Pokémon-ex deines Gegners kampfunfähig wird, nimmt jener Spieler 1 Preiskarte weniger. Der Effekt von Schattenlist stapelt sich nicht.",
-			it: "Se uno dei tuoi Pokémon {D} viene messo KO dai danni inflitti da un attacco di un Pokémon-ex del tuo avversario, quel giocatore prende una carta Premio in meno. L'effetto di Occultamento Oscuro non è cumulabile.",
+			it: "Se uno dei tuoi Pokémon {D} viene messo KO dai danni inflitti da un attacco di un Pokémon-ex del tuo avversario, quel giocatore prende una carta Premio in meno. L’effetto di Occultamento Oscuro non è cumulabile.",
 			pt: "Se 1 dos seus Pokémon {D} for Nocauteado pelo dano de um ataque dos Pokémon ex do seu oponente, aquele jogador pegará 1 carta de Prêmio a menos. O efeito de Ocultação Sombria não acumula."
 		}
 	}],
@@ -96,7 +96,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869880,
-				tcgplayer: 676081
+				tcgplayer: 676081,
+				cardtrader: 370907
 			}
 		}
 	],

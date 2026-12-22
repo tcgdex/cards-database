@@ -29,7 +29,7 @@ const card: Card = {
 	dexId: [478],
 	hp: 310,
 	types: ["Water"],
-	stage: "Stage1",
+	stage: "MEGA",
 
 	attacks: [{
 		cost: ["Water"],
@@ -95,7 +95,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869658,
-				tcgplayer: 675859
+				tcgplayer: 675859,
+				cardtrader: 370685
 			}
 		}
 	],
