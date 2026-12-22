@@ -25,7 +25,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Ability",
+			type: "Poke-BODY",
 			name: {
 				en: "Pure Body",
 				fr: "Corps pur",

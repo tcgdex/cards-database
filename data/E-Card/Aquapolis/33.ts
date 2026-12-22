@@ -32,7 +32,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Ability",
+			type: "Poke-BODY",
 			name: {
 				en: "Dense Body",
 				fr: "Corps dense",

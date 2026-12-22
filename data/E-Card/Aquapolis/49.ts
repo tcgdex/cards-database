@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Ability",
+			type: "Poke-BODY",
 			name: {
 				en: "Enervating Pollen",
 				fr: "Pollen irritant",

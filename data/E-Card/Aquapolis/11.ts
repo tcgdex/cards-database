@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Ability",
+			type: "Poke-POWER",
 			name: {
 				en: "Energy Return",
 				fr: "Retour d'énergie",

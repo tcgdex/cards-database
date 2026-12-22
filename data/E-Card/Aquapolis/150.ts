@@ -29,7 +29,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Ability",
+			type: "Poke-BODY",
 			name: {
 				en: "Crystal Type",
 				fr: "Type de cristal",
