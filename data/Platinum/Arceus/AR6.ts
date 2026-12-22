@@ -4,7 +4,8 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Arceus",
-		de: "Arceus"
+		de: "Arceus",
+		fr: "Arceus"
 	},
 
 	illustrator: "Wataru Kawahara",
@@ -30,11 +31,13 @@ const card: Card = {
 			],
 			name: {
 				en: "Lightning Turn",
-				de: "Blitzartige Drehung"
+				de: "Blitzartige Drehung",
+				fr: "Tour éclair"
 			},
 			effect: {
 				en: "Switch Arceus with 1 of your Benched Pokémon.",
-				de: "Tausche Arceus gegen 1 Pokémon auf deiner Bank aus."
+				de: "Tausche Arceus gegen 1 Pokémon auf deiner Bank aus.",
+				fr: "Échangez Arceus avec 1 des Pokémon de votre Banc."
 			},
 			damage: 30,
 
@@ -66,8 +69,9 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				cardmarket: 278861,
-				tcgplayer: 83597
+				cardmarket: 278862,
+				tcgplayer: 83597,
+				cardtrader: 125886
 			}
 		}
 	]

@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Tangela",
-		de: "Tangela"
+		en: "Tangela LV. 9",
+		de: "Tangela",
+		it: "Tangela",
+		es: "Tangela"
 	},
 
 	illustrator: "Kagemaru Himeno",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Collect",
-				de: "Sammeln"
+				de: "Sammeln",
+				it: "Raccolta",
+				es: "Coleccionar"
 			},
 			effect: {
 				en: "Draw a card.",
@@ -45,7 +49,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Stun Spore",
-				de: "Stachelspore"
+				de: "Stachelspore",
+				it: "Paralizzante",
+				es: "Paralizador"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
@@ -59,7 +65,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -82,14 +88,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 89747,
-				cardmarket: 278948
+				cardmarket: 278949,
+				cardtrader: 125838
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278948,
-				tcgplayer: 89747
+				cardmarket: 278949,
+				tcgplayer: 89747,
+				cardtrader: 125838
 			}
 		},
 	],

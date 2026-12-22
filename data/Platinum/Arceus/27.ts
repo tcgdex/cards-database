@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Raichu",
-		de: "Raichu"
+		en: "Raichu LV. 46",
+		de: "Raichu",
+		it: "Raichu",
+		es: "Raichu"
 	},
 
 	illustrator: "Suwama Chiaki",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Pikachu",
-		de: "Pikachu"
+		de: "Pikachu",
+		it: "Pikachu",
+		es: "Pikachu"
 	},
 
 	stage: "Stage1",
@@ -34,7 +38,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Boosted Voltage",
-				de: "Erhöhte Spannung"
+				de: "Erhöhte Spannung",
+				it: "Potenziavoltaggio",
+				es: "Voltaje aumentado"
 			},
 			effect: {
 				en: "If Raichu has a Pokémon Tool card attached to it, this attack does 20 damage to each of your opponent's Benched Pokémon that isn't an Evolved Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -51,7 +57,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Thunder Blast",
-				de: "Donnerkeil"
+				de: "Donnerkeil",
+				it: "Tuonobomba",
+				es: "Estallido trueno"
 			},
 			effect: {
 				en: "Discard a Lightning Energy card attached to Raichu.",
@@ -65,7 +73,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -91,13 +99,17 @@ const card: Card = {
 	variants: [		{
 			type: "normal",
 			thirdParty: {
-				tcgplayer: 88516
+				tcgplayer: 88516,
+				cardmarket: 278899,
+				cardtrader: 125738
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				tcgplayer: 88516
+				tcgplayer: 88516,
+				cardmarket: 278899,
+				cardtrader: 125738
 			}
 		},
 		{

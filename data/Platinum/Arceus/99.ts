@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Tangrowth LV.X",
-		de: "Tangoloss"
+		en: "Tangrowth LV. X",
+		de: "Tangoloss",
+		it: "Tangrowth",
+		es: "Tangrowth"
 	},
 	illustrator: "Ryo Ueda",
 	rarity: "Rare Holo LV.X",
@@ -41,7 +43,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Big Growth",
-				de: "Großes Wachstum"
+				de: "[Poké-Power] \nHeilbewuchs",
+				it: "Grancrescita",
+				es: "Gran Crecimiento"
 			},
 			effect: {
 				en: "Search your discard pile for as many Grass Energy cards as you like and attach them to your Pokémon in any way you like.",
@@ -68,7 +72,9 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				tcgplayer: 89757
+				tcgplayer: 89757,
+				cardmarket: 278971,
+				cardtrader: 125877
 			}
 		},
 	]

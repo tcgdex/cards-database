@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Salamence LV.X",
-		de: "Brutalanda"
+		en: "Salamence LV. X",
+		de: "Brutalanda",
+		it: "Salamence",
+		es: "Salamence"
 	},
 	illustrator: "Ryo Ueda",
 	rarity: "Rare Holo LV.X",
@@ -44,7 +46,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Steam Blast",
-				de: "Dampfstrahl"
+				de: "Dampfstrahl",
+				it: "Sbuffo di Vapore",
+				es: "Explosión vapor"
 			},
 			effect: {
 				en: "Discard an Energy card attached to Salamence.",
@@ -72,7 +76,9 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				tcgplayer: 88906
+				tcgplayer: 88906,
+				cardmarket: 278970,
+				cardtrader: 125876
 			}
 		},
 	]

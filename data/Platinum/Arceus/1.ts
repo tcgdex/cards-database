@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Charizard",
-		de: "Glurak"
+		en: "Charizard LV. 60",
+		de: "Glurak",
+		it: "Charizard",
+		es: "Charizard"
 	},
 
 	illustrator: "Kagemaru Himeno",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Charmeleon",
-		de: "Glutexo"
+		de: "Glutexo",
+		it: "Charmeleon",
+		es: "Charmeleon"
 	},
 
 	stage: "Stage2",
@@ -48,7 +52,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Fire Wing",
-				de: "Feuerflügel"
+				de: "Feuerflügel",
+				it: "Alafiamma",
+				es: "Ala ígnea"
 			},
 
 			damage: 30,
@@ -62,7 +68,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Burning Tail",
-				de: "Brennender Schweif"
+				de: "Brennender Schweif",
+				it: "Bruciacoda",
+				es: "Cola llameante"
 			},
 			effect: {
 				en: "Discard a Fire Energy attached to Charizard.",
@@ -76,7 +84,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Water",
-			value: "+30"
+			value: "×2"
 		},
 	],
 
@@ -93,14 +101,16 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 84191,
-				cardmarket: 278873
+				cardmarket: 278873,
+				cardtrader: 125686
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278873,
-				tcgplayer: 84191
+				tcgplayer: 84191,
+				cardtrader: 125686
 			}
 		},
 		{

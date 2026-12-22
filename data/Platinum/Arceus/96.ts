@@ -3,9 +3,11 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Arceus LV.X",
+		en: "Arceus LV. X",
 		fr: "Arceus",
-		de: "Arceus"
+		de: "Arceus",
+		it: "Arceus",
+		es: "Arceus"
 	},
 	illustrator: "Ryo Ueda",
 	rarity: "Rare Holo LV.X",
@@ -47,7 +49,9 @@ const card: Card = {
 			name: {
 				en: "Psychic Bolt",
 				fr: "Éclair psy",
-				de: "Psychoschlag"
+				de: "Psychoschlag",
+				it: "Psicolampo",
+				es: "Relámpago psíquico"
 			},
 			effect: {
 				en: "Discard a Lightning Energy and a Psychic Energy attached to Arceus.",
@@ -66,7 +70,9 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				tcgplayer: 83604
+				tcgplayer: 83604,
+				cardmarket: 278968,
+				cardtrader: 125874
 			}
 		},
 	]

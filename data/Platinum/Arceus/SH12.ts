@@ -24,7 +24,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Star Barrier",
 				de: "Sternenbarriere"
@@ -80,7 +80,8 @@ const card: Card = {
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278872,
-				tcgplayer: 89178
+				tcgplayer: 89178,
+				cardtrader: 125880
 			}
 		}
 	]

@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Pelipper",
-		de: "Pelipper"
+		en: "Pelipper LV. 50",
+		de: "Pelipper",
+		it: "Pelipper",
+		es: "Pelipper"
 	},
 
 	illustrator: "Miki Tanaka",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Wingull",
-		de: "Wingull"
+		de: "Wingull",
+		it: "Wingull",
+		es: "Wingull"
 	},
 
 	stage: "Stage1",
@@ -35,7 +39,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Water Pulse",
-				de: "Aquawelle"
+				de: "Aquawelle",
+				it: "Idropulsar",
+				es: "Hidropulso"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Asleep.",
@@ -53,7 +59,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Continuous Crush",
-				de: "Dauerzermalmer"
+				de: "Dauerzermalmer",
+				it: "Continuoschianto",
+				es: "Opresión continua"
 			},
 			effect: {
 				en: "Flip a coin until you get tails. For each heads, discard an Energy card attached to the Defending Pokémon.",
@@ -67,7 +75,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Lightning",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -90,14 +98,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87978,
-				cardmarket: 278896
+				cardmarket: 278896,
+				cardtrader: 125732
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278896,
-				tcgplayer: 87978
+				tcgplayer: 87978,
+				cardtrader: 125732
 			}
 		},
 	],

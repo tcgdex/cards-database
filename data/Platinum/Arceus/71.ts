@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Pikachu",
-		de: "Pikachu"
+		en: "Pikachu LV. 17",
+		de: "Pikachu",
+		it: "Pikachu",
+		es: "Pikachu"
 	},
 
 	illustrator: "sui",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Pika Ball",
-				de: "Pikaball"
+				de: "Pikaball",
+				it: "Pikasfera",
+				es: "Pika Ball"
 			},
 
 			damage: 10,
@@ -43,7 +47,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Mega Shot",
-				de: "Megaschuss"
+				de: "Megaschuss",
+				it: "Mega Sparo",
+				es: "Megadisparo"
 			},
 			effect: {
 				en: "Discard all Lightning Energy attached to Pikachu and then choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -56,7 +62,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -79,14 +85,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88094,
-				cardmarket: 278943
+				cardmarket: 278943,
+				cardtrader: 125826
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278943,
-				tcgplayer: 88094
+				tcgplayer: 88094,
+				cardtrader: 125826
 			}
 		},
 	],

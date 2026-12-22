@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Gulpin",
-		de: "Schluppuck"
+		en: "Gulpin LV. 21",
+		de: "Schluppuck",
+		it: "Gulpin",
+		es: "Gulpin"
 	},
 
 	illustrator: "Sachiko Adachi",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Endure",
-				de: "Ausdauer"
+				de: "Ausdauer",
+				it: "Resistenza",
+				es: "Aguante"
 			},
 			effect: {
 				en: "Flip a coin. If heads, during your opponent's next turn, if Gulpin would be Knocked Out by damage from an attack, Gulpin is not Knocked Out and its remaining HP becomes 10 instead.",
@@ -43,7 +47,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Pound",
-				de: "Pfund"
+				de: "Pfund",
+				it: "Botta",
+				es: "Destructor"
 			},
 
 			damage: 10,
@@ -54,7 +60,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Psychic",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -70,14 +76,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85978,
-				cardmarket: 278912
+				cardmarket: 278912,
+				cardtrader: 125764
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278912,
-				tcgplayer: 85978
+				tcgplayer: 85978,
+				cardtrader: 125764
 			}
 		},
 	],

@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Ponyta",
-		de: "Ponita"
+		en: "Ponyta LV. 8",
+		de: "Ponita",
+		it: "Ponyta",
+		es: "Ponyta"
 	},
 
 	illustrator: "Kanako Eo",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Ascension",
-				de: "Aufstieg"
+				de: "Aufstieg",
+				it: "Ascensione",
+				es: "Ascensión"
 			},
 			effect: {
 				en: "Search your deck for a card that evolves from Ponyta and put it onto Ponyta. (This counts as evolving Ponyta.) Shuffle your deck afterward.",
@@ -44,7 +48,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Combustion",
-				de: "Glühen"
+				de: "Glühen",
+				it: "Fuoco Continuo",
+				es: "Combustión"
 			},
 
 			damage: 20,
@@ -55,7 +61,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Water",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -71,14 +77,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88289,
-				cardmarket: 278869
+				cardmarket: 278918,
+				cardtrader: 125776
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278869,
-				tcgplayer: 88289
+				cardmarket: 278918,
+				tcgplayer: 88289,
+				cardtrader: 125776
 			}
 		},
 	],

@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Gengar",
-		de: "Gengar"
+		en: "Gengar LV. 44",
+		de: "Gengar",
+		it: "Gengar",
+		es: "Gengar"
 	},
 
 	illustrator: "Midori Harada",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Haunter",
-		de: "Alpollo"
+		de: "Alpollo",
+		it: "Haunter",
+		es: "Haunter"
 	},
 
 	stage: "Stage2",
@@ -50,7 +54,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Shadow Skip",
-				de: "Schattensprung"
+				de: "Schattensprung",
+				it: "Evadiombra",
+				es: "Saltasombras"
 			},
 			effect: {
 				en: "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) You may switch Gengar with 1 of your Benched Pokémon.",
@@ -64,7 +70,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Darkness",
-			value: "+30"
+			value: "×2"
 		},
 	],
 
@@ -85,14 +91,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85677,
-				cardmarket: 278888
+				cardmarket: 278888,
+				cardtrader: 125716
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278888,
-				tcgplayer: 85677
+				tcgplayer: 85677,
+				cardtrader: 125716
 			}
 		},
 	],

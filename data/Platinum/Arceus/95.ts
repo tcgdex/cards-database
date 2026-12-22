@@ -3,9 +3,11 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Arceus LV.X",
+		en: "Arceus LV. X",
 		fr: "Arceus",
-		de: "Arceus"
+		de: "Arceus",
+		it: "Arceus",
+		es: "Arceus"
 	},
 	illustrator: "Ryo Ueda",
 	rarity: "Rare Holo LV.X",
@@ -47,7 +49,9 @@ const card: Card = {
 			name: {
 				en: "Meteor Blast",
 				fr: "Explosion de météores",
-				de: "Meteorexplosion"
+				de: "Meteorexplosion",
+				it: "Meteorscoppio",
+				es: "Impacto de Meteoros"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack's base damage is 50 instead of 100.",
@@ -66,7 +70,9 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				tcgplayer: 83603
+				tcgplayer: 83603,
+				cardmarket: 278967,
+				cardtrader: 125873
 			}
 		},
 	]

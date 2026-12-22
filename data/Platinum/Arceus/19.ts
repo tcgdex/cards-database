@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Golem",
-		de: "Geowaz"
+		en: "Golem LV. 56",
+		de: "Geowaz",
+		it: "Golem",
+		es: "Golem"
 	},
 
 	illustrator: "Masakazu Fukuda",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Graveler",
-		de: "Georok"
+		de: "Georok",
+		it: "Graveler",
+		es: "Graveler"
 	},
 
 	stage: "Stage2",
@@ -35,7 +39,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Lunge Out",
-				de: "Sprungangriff"
+				de: "Sprungangriff",
+				it: "Affondo Lungo",
+				es: "Embestida"
 			},
 
 			damage: 50,
@@ -49,7 +55,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Tumble Down",
-				de: "Hinabstürzen"
+				de: "Hinabstürzen",
+				it: "Ruzzolagiù",
+				es: "Zancadilla y derribo"
 			},
 			effect: {
 				en: "Discard as many Fighting Energy cards as you like from your hand. The attack does 30 damage times the number of Fighting Energy cards you discarded.",
@@ -67,7 +75,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Rock Tumble",
-				de: "Rollende Felsen"
+				de: "Rollende Felsen",
+				it: "Tiramassi",
+				es: "Avalancha de rocas"
 			},
 			effect: {
 				en: "This attack's damage isn't affected by Resistance.",
@@ -81,7 +91,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Grass",
-			value: "+30"
+			value: "×2"
 		},
 	],
 
@@ -99,14 +109,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85829,
-				cardmarket: 278891
+				cardmarket: 278891,
+				cardtrader: 125722
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278891,
-				tcgplayer: 85829
+				tcgplayer: 85829,
+				cardtrader: 125722
 			}
 		},
 	],

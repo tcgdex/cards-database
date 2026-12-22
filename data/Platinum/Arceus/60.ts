@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Cherubi",
-		de: "Kikugi"
+		en: "Cherubi LV. 12",
+		de: "Kikugi",
+		it: "Cherubi",
+		es: "Cherubi"
 	},
 
 	illustrator: "Yuka Morii",
@@ -29,7 +31,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Ram",
-				de: "Ramme"
+				de: "Ramme",
+				it: "Carica",
+				es: "Apisonar"
 			},
 
 			damage: 10,
@@ -42,7 +46,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Solarbeam",
-				de: "Solarstrahl"
+				de: "Solarstrahl",
+				it: "Solarraggio",
+				es: "Rayo solar"
 			},
 
 			damage: 20,
@@ -53,7 +59,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "+10"
+			value: "×2"
 		},
 	],
 
@@ -76,14 +82,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84263,
-				cardmarket: 278932
+				cardmarket: 278932,
+				cardtrader: 125804
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278932,
-				tcgplayer: 84263
+				tcgplayer: 84263,
+				cardtrader: 125804
 			}
 		},
 	],

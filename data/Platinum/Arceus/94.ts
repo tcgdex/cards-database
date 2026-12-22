@@ -3,9 +3,11 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Arceus LV.X",
+		en: "Arceus LV. X",
 		fr: "Arceus",
-		de: "Arceus"
+		de: "Arceus",
+		it: "Arceus",
+		es: "Arceus"
 	},
 	illustrator: "Shizurow",
 	rarity: "Rare Holo LV.X",
@@ -46,7 +48,9 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				tcgplayer: 83602
+				tcgplayer: 83602,
+				cardmarket: 278966,
+				cardtrader: 125872
 			}
 		},
 	]

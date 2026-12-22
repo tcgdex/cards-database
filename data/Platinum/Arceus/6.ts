@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Mothim",
-		de: "Moterpel"
+		en: "Mothim LV. 43",
+		de: "Moterpel",
+		it: "Mothim",
+		es: "Mothim"
 	},
 
 	illustrator: "Kagemaru Himeno",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Burmy",
-		de: "Burmy"
+		de: "Burmy",
+		it: "Burmy",
+		es: "Burmy"
 	},
 
 	stage: "Stage1",
@@ -46,7 +50,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Energy Assist",
-				de: "Energieförderung"
+				de: "Energieförderung",
+				it: "Assistienergia",
+				es: "Asistencia de Energía"
 			},
 			effect: {
 				en: "Seach your discard pile for a basic Energy card and attach it to 1 of your Benched Pokémon.",
@@ -60,7 +66,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -81,14 +87,16 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 87583,
-				cardmarket: 278878
+				cardmarket: 278878,
+				cardtrader: 125696
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278878,
-				tcgplayer: 87583
+				tcgplayer: 87583,
+				cardtrader: 125696
 			}
 		},
 	],

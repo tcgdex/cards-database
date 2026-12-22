@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Aerodactyl",
-		de: "Aerodactyl"
+		en: "Aerodactyl LV. 47",
+		de: "Aerodactyl",
+		it: "Aerodactyl",
+		es: "Aerodactyl"
 	},
 
 	illustrator: "Masakazu Fukuda",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Old Amber",
-		de: "Altbernstein"
+		de: "Altbernstein",
+		it: "Ambra Antica",
+		es: "Ámbar Viejo"
 	},
 
 	stage: "Stage1",
@@ -49,7 +53,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Hyper Beam",
-				de: "Hyperstrahl"
+				de: "Hyperstrahl",
+				it: "Iper Raggio",
+				es: "Hiperrayo"
 			},
 			effect: {
 				en: "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon.",
@@ -63,7 +69,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Lightning",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -86,14 +92,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 83470,
-				cardmarket: 278885
+				cardmarket: 278885,
+				cardtrader: 125710
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278885,
-				tcgplayer: 83470
+				tcgplayer: 83470,
+				cardtrader: 125710
 			}
 		},
 	],

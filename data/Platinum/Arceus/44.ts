@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Manectric",
-		de: "Voltenso"
+		en: "Manectric LV. 44",
+		de: "Voltenso",
+		it: "Manectric",
+		es: "Manectric"
 	},
 
 	illustrator: "Shin Nagasawa",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Electrike",
-		de: "Frizelbliz"
+		de: "Frizelbliz",
+		it: "Electrike",
+		es: "Electrike"
 	},
 
 	stage: "Stage1",
@@ -34,7 +38,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Tackle",
-				de: "Tackle"
+				de: "Tackle",
+				it: "Azione",
+				es: "Placaje"
 			},
 
 			damage: 20,
@@ -48,7 +54,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Head Bolt",
-				de: "Kopf-Blitz"
+				de: "Kopf-Blitz",
+				it: "Zuccalampo",
+				es: "Rayo de cabeza"
 			},
 
 			damage: 60,
@@ -59,7 +67,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -80,14 +88,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87164,
-				cardmarket: 278894
+				cardmarket: 278916,
+				cardtrader: 125772
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278894,
-				tcgplayer: 87164
+				cardmarket: 278916,
+				tcgplayer: 87164,
+				cardtrader: 125772
 			}
 		},
 	],

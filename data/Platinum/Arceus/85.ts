@@ -4,7 +4,9 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Department Store Girl",
-		de: "Kaufhausmädchen"
+		de: "Kaufhausmädchen",
+		it: "Ragazza del Centro Commerciale",
+		es: "Dependienta de almacenes"
 	},
 
 	illustrator: "Kanako Eo",
@@ -26,14 +28,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84780,
-				cardmarket: 278957
+				cardmarket: 278957,
+				cardtrader: 125854
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278957,
-				tcgplayer: 84780
+				tcgplayer: 84780,
+				cardtrader: 125854
 			}
 		},
 	],

@@ -3,8 +3,10 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Grovyle",
-		de: "Reptain"
+		en: "Grovyle LV. 28",
+		de: "Reptain",
+		it: "Grovyle",
+		es: "Grovyle"
 	},
 
 	illustrator: "Tomoaki Imakuni",
@@ -22,7 +24,9 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Treecko",
-		de: "Geckarbor"
+		de: "Geckarbor",
+		it: "Treecko",
+		es: "Treecko"
 	},
 
 	stage: "Stage1",
@@ -34,7 +38,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Detect",
-				de: "Scanner"
+				de: "Scanner",
+				it: "Individua",
+				es: "Detección"
 			},
 			effect: {
 				en: "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Grovyle during your opponent's next turn.",
@@ -49,7 +55,9 @@ const card: Card = {
 			],
 			name: {
 				en: "Blade Arms",
-				de: "Klingenarme"
+				de: "Klingenarme",
+				it: "Braccia-Lame",
+				es: "Brazos cuchilla"
 			},
 
 			damage: 30,
@@ -60,7 +68,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "+20"
+			value: "×2"
 		},
 	],
 
@@ -83,14 +91,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85943,
-				cardmarket: 278910
+				cardmarket: 278910,
+				cardtrader: 125760
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278910,
-				tcgplayer: 85943
+				tcgplayer: 85943,
+				cardtrader: 125760
 			}
 		},
 	],
