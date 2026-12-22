@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Ducklett",
 		fr: "Couaneton",
-		de: "Piccolente"
+		de: "Piccolente",
+		it: "Ducklett",
+		es: "Ducklett"
 	},
 
 	stage: "Stage1",
@@ -43,7 +45,9 @@ const card: Card = {
 			name: {
 				en: "Wing Dance",
 				fr: "Danse Aérienne",
-				de: "Schwingentanz"
+				de: "Schwingentanz",
+				it: "Ballalato",
+				es: "Danza Ala"
 			},
 			effect: {
 				en: "Flip a coin. If heads, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn.",
@@ -62,7 +66,9 @@ const card: Card = {
 			name: {
 				en: "Air Slash",
 				fr: "Lame d'Air",
-				de: "Luftschnitt"
+				de: "Luftschnitt",
+				it: "Eterelama",
+				es: "Tajo Aéreo"
 			},
 			effect: {
 				en: "Discard an Energy attached to this Pokémon.",
@@ -100,14 +106,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279992,
-				tcgplayer: 89685
+				tcgplayer: 89685,
+				cardtrader: 118151
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279992,
-				tcgplayer: 89685
+				tcgplayer: 89685,
+				cardtrader: 118151
 			}
 		},
 	],

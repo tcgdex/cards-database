@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Gothita",
 		fr: "Scrutella",
-		de: "Mollimorba"
+		de: "Mollimorba",
+		it: "Gothita",
+		es: "Gothita"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Deleting Glare",
 				fr: "Regard Dépouillant",
-				de: "Destruktorblick"
+				de: "Destruktorblick",
+				it: "Sgombravista",
+				es: "Mirada Arrasadora"
 			},
 			effect: {
 				en: "Flip a coin. If heads, discard an Energy attached to 1 of your opponent's Pokémon.",
@@ -60,7 +64,9 @@ const card: Card = {
 			name: {
 				en: "Super Psy Bolt",
 				fr: "Super Psy",
-				de: "Super-Psischlag"
+				de: "Super-Psischlag",
+				it: "Superpsico",
+				es: "Superrayo Psi"
 			},
 
 			damage: 50,
@@ -87,14 +93,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280011,
-				tcgplayer: 85856
+				tcgplayer: 85856,
+				cardtrader: 118189
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280011,
-				tcgplayer: 85856
+				tcgplayer: 85856,
+				cardtrader: 118189
 			}
 		},
 	],

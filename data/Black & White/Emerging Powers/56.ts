@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Drilbur",
 		fr: "Rototaupe",
-		de: "Rotomurf"
+		de: "Rotomurf",
+		it: "Drilbur",
+		es: "Drilbur"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Metal Claw",
 				fr: "Griffe Acier",
-				de: "Metallklaue"
+				de: "Metallklaue",
+				it: "Ferrartigli",
+				es: "Garra Metal"
 			},
 
 			damage: 30,
@@ -57,7 +61,9 @@ const card: Card = {
 			name: {
 				en: "Drill Run",
 				fr: "Tunnelier",
-				de: "Schlagbohrer"
+				de: "Schlagbohrer",
+				it: "Giravvita",
+				es: "Taladradora"
 			},
 			effect: {
 				en: "Discard an Energy attached to the Defending Pokémon.",
@@ -95,14 +101,16 @@ const card: Card = {
 			type: 'holo',
 			thirdParty: {
 				cardmarket: 280021,
-				tcgplayer: 85336
+				tcgplayer: 85336,
+				cardtrader: 118210
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280021,
-				tcgplayer: 85336
+				tcgplayer: 85336,
+				cardtrader: 118210
 			}
 		},
 	],

@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Gnaw",
 				fr: "Ronge",
-				de: "Nagen"
+				de: "Nagen",
+				it: "Rosicchiamento",
+				es: "Roer"
 			},
 
 			damage: 10,
@@ -50,7 +52,9 @@ const card: Card = {
 			name: {
 				en: "Razor Leaf",
 				fr: "Tranch'Herbe",
-				de: "Rasierblatt"
+				de: "Rasierblatt",
+				it: "Foglielama",
+				es: "Hoja Afilada"
 			},
 
 			damage: 20,
@@ -77,14 +81,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279969,
-				tcgplayer: 89090
+				tcgplayer: 89090,
+				cardtrader: 118104
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279969,
-				tcgplayer: 89090
+				tcgplayer: 89090,
+				cardtrader: 118104
 			}
 		},
 	],

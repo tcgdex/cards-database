@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Krokorok",
 		fr: "Escroco",
-		de: "Rokkaiman"
+		de: "Rokkaiman",
+		it: "Krokorok",
+		es: "Krokorok"
 	},
 
 	stage: "Stage2",
@@ -66,14 +68,16 @@ const card: Card = {
 			name: {
 				en: "Thrash",
 				fr: "Mania",
-				de: "Fuchtler"
+				de: "Fuchtler",
+				it: "Colpo",
+				es: "Golpe"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 20 more damage. If tails, this Pokémon does 20 damage to itself.",
 				fr: "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts supplémentaires. Si c'est pile, ce Pokémon s'inflige 20 dégâts.",
 				de: "Wirf 1 Münze. Bei „Kopf“ fügt dieser Angriff 20 weitere Schadenspunkte zu. Bei „Zahl“ fügt sich dieses Pokémon selbst 20 Schadenspunkte zu."
 			},
-			damage: 70,
+			damage: "70+",
 
 		},
 	],
@@ -104,14 +108,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280027,
-				tcgplayer: 86542
+				tcgplayer: 86542,
+				cardtrader: 118222
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280027,
-				tcgplayer: 86542
+				tcgplayer: 86542,
+				cardtrader: 118222
 			}
 		},
 	],

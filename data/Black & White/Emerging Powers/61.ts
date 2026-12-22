@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Sandile",
 		fr: "Mascaïman",
-		de: "Ganovil"
+		de: "Ganovil",
+		it: "Sandile",
+		es: "Sandile"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Bite",
 				fr: "Morsure",
-				de: "Biss"
+				de: "Biss",
+				it: "Morso",
+				es: "Mordisco"
 			},
 
 			damage: 20,
@@ -57,7 +61,9 @@ const card: Card = {
 			name: {
 				en: "Crunch",
 				fr: "Mâchouille",
-				de: "Knirscher"
+				de: "Knirscher",
+				it: "Sgranocchio",
+				es: "Triturar"
 			},
 			effect: {
 				en: "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon.",
@@ -88,14 +94,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280026,
-				tcgplayer: 86537
+				tcgplayer: 86537,
+				cardtrader: 118220
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280026,
-				tcgplayer: 86537
+				tcgplayer: 86537,
+				cardtrader: 118220
 			}
 		},
 	],

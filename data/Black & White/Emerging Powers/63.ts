@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Boulder Crush",
 				fr: "Rocher Écrasant",
-				de: "Felsenquetscher"
+				de: "Felsenquetscher",
+				it: "Macignata",
+				es: "Alud de Rocas"
 			},
 
 			damage: 40,
@@ -52,7 +54,9 @@ const card: Card = {
 			name: {
 				en: "Sacred Sword",
 				fr: "Lame Sainte",
-				de: "Sanctoklinge"
+				de: "Sanctoklinge",
+				it: "Spadasolenne",
+				es: "Espadasanta"
 			},
 			effect: {
 				en: "This Pokémon can't use Sacred Sword during your next turn.",
@@ -83,14 +87,16 @@ const card: Card = {
 			type: 'holo',
 			thirdParty: {
 				cardmarket: 280028,
-				tcgplayer: 89886
+				tcgplayer: 89886,
+				cardtrader: 118224
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280028,
-				tcgplayer: 89886
+				tcgplayer: 89886,
+				cardtrader: 118224
 			}
 		},
 	],

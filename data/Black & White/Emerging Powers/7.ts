@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Swadloon",
 		fr: "Couverdure",
-		de: "Folikon"
+		de: "Folikon",
+		it: "Swadloon",
+		es: "Swadloon"
 	},
 
 	stage: "Stage2",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Nurturing",
 				fr: "Affection",
-				de: "Großziehen"
+				de: "Großziehen",
+				it: "Balia",
+				es: "Cuidador"
 			},
 			effect: {
 				en: "Choose 1 of your Pokémon. Search your deck for a card that evolves from that Pokémon and put it onto that Pokémon. (This counts as evolving that Pokémon.) Shuffle your deck afterward.",
@@ -59,14 +63,16 @@ const card: Card = {
 			name: {
 				en: "X-Scissor",
 				fr: "Plaie-Croix",
-				de: "Kreuzschere"
+				de: "Kreuzschere",
+				it: "Forbice X",
+				es: "Tijera X"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 50 more damage.",
 				fr: "Lancez une pièce. Si c'est face, cette attaque inflige 50 dégâts supplémentaires.",
 				de: "Wirf 1 Münze. Bei „Kopf“ fügt dieser Angriff 50 weitere Schadenspunkte zu."
 			},
-			damage: 30,
+			damage: "30+",
 
 		},
 	],
@@ -90,14 +96,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279972,
-				tcgplayer: 86685
+				tcgplayer: 86685,
+				cardtrader: 118110
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279972,
-				tcgplayer: 86685
+				tcgplayer: 86685,
+				cardtrader: 118110
 			}
 		},
 	],

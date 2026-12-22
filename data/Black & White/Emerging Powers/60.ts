@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Bite",
 				fr: "Morsure",
-				de: "Biss"
+				de: "Biss",
+				it: "Morso",
+				es: "Mordisco"
 			},
 
 			damage: 20,
@@ -64,14 +66,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280025,
-				tcgplayer: 88914
+				tcgplayer: 88914,
+				cardtrader: 118218
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280025,
-				tcgplayer: 88914
+				tcgplayer: 88914,
+				cardtrader: 118218
 			}
 		},
 	],

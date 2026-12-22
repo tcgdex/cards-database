@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Pierce",
 				fr: "Transpercement",
-				de: "Durchbohren"
+				de: "Durchbohren",
+				it: "Perforare",
+				es: "Perforar"
 			},
 
 			damage: 20,
@@ -71,14 +73,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280036,
-				tcgplayer: 85426
+				tcgplayer: 85426,
+				cardtrader: 118241
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280036,
-				tcgplayer: 85426
+				tcgplayer: 85426,
+				cardtrader: 118241
 			}
 		},
 	],

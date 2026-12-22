@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Psy Bolt",
 				fr: "Choc Mental",
-				de: "Konfusion"
+				de: "Konfusion",
+				it: "Psico",
+				es: "Rayo Psi"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
@@ -68,14 +70,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280001,
-				tcgplayer: 90625
+				tcgplayer: 90625,
+				cardtrader: 118169
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280001,
-				tcgplayer: 90625
+				tcgplayer: 90625,
+				cardtrader: 118169
 			}
 		},
 	],

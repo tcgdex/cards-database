@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Cubchoo",
 		fr: "Polarhume",
-		de: "Petznief"
+		de: "Petznief",
+		it: "Cubchoo",
+		es: "Cubchoo"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Icy Wind",
 				fr: "Vent Glace",
-				de: "Eissturm"
+				de: "Eissturm",
+				it: "Ventogelato",
+				es: "Viento Hielo"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Asleep.",
@@ -61,14 +65,16 @@ const card: Card = {
 			name: {
 				en: "Superpower",
 				fr: "Surpuissance",
-				de: "Kraftkoloss"
+				de: "Kraftkoloss",
+				it: "Troppoforte",
+				es: "Fuerza Bruta"
 			},
 			effect: {
 				en: "You may do 20 more damage. If you do, this Pokémon does 20 damage to itself.",
 				fr: "Vous pouvez infliger 20 dégâts supplémentaires. Dans ce cas, ce Pokémon s'inflige 20 dégâts.",
 				de: "Du kannst mit diesem Angriff 20 weitere Schadenspunkte zufügen. Wenn du das machst, fügt dieses Pokémon sich selbst 20 Schadenspunkte zu."
 			},
-			damage: 60,
+			damage: "60+",
 
 		},
 	],
@@ -92,14 +98,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279996,
-				tcgplayer: 83752
+				tcgplayer: 83752,
+				cardtrader: 118159
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279996,
-				tcgplayer: 83752
+				tcgplayer: 83752,
+				cardtrader: 118159
 			}
 		},
 	],

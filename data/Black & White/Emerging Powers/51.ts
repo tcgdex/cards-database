@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Roggenrola",
 		fr: "Nodulithe",
-		de: "Kiesling"
+		de: "Kiesling",
+		it: "Roggenrola",
+		es: "Roggenrola"
 	},
 
 	stage: "Stage1",
@@ -43,14 +45,16 @@ const card: Card = {
 			name: {
 				en: "Smack Down",
 				fr: "Anti-Air",
-				de: "Katapult"
+				de: "Katapult",
+				it: "Abbattimento",
+				es: "Antiaéreo"
 			},
 			effect: {
 				en: "If the Defending Pokémon has Fighting Resistance, this attack does 60 more damage.",
 				fr: "Si le Pokémon Défenseur a une Résistance à Fighting, cette attaque inflige 60 dégâts supplémentaires.",
 				de: "Wenn das Verteidigende Pokémon eine Resistenz gegenüber {F} hat, fügt dieser Angriff 60 weitere Schadenspunkte zu."
 			},
-			damage: 20,
+			damage: "20+",
 
 		},
 		{
@@ -63,7 +67,9 @@ const card: Card = {
 			name: {
 				en: "Power Gem",
 				fr: "Rayon Gemme",
-				de: "Juwelenkraft"
+				de: "Juwelenkraft",
+				it: "Gemmoforza",
+				es: "Joya de Luz"
 			},
 
 			damage: 80,
@@ -90,14 +96,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280016,
-				tcgplayer: 83933
+				tcgplayer: 83933,
+				cardtrader: 118200
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280016,
-				tcgplayer: 83933
+				tcgplayer: 83933,
+				cardtrader: 118200
 			}
 		},
 	],

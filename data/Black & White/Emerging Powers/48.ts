@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Gothorita",
 		fr: "Mesmérella",
-		de: "Hypnomorba"
+		de: "Hypnomorba",
+		it: "Gothorita",
+		es: "Gothorita"
 	},
 
 	stage: "Stage2",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Smack",
 				fr: "Claque",
-				de: "Klatscher"
+				de: "Klatscher",
+				it: "Schiaffo",
+				es: "Palmetazo"
 			},
 
 			damage: 30,
@@ -57,7 +61,9 @@ const card: Card = {
 			name: {
 				en: "Mental Shock",
 				fr: "Choc Émotionnel",
-				de: "Schockstarre"
+				de: "Schockstarre",
+				it: "Cerebroscossa",
+				es: "Choque Mental"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Confused. If tails, discard an Energy attached to the Defending Pokémon.",
@@ -88,14 +94,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280013,
-				tcgplayer: 85852
+				tcgplayer: 85852,
+				cardtrader: 118194
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280013,
-				tcgplayer: 85852
+				tcgplayer: 85852,
+				cardtrader: 118194
 			}
 		},
 	],

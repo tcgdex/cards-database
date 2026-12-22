@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Petilil",
 		fr: "Chlorobule",
-		de: "Lilminip"
+		de: "Lilminip",
+		it: "Petilil",
+		es: "Petilil"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Bemusing Aroma",
 				fr: "Parfum Troublant",
-				de: "Betörendes Aroma"
+				de: "Betörendes Aroma",
+				it: "Alteraroma",
+				es: "Aroma Desconcertante"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed and Poisoned. If tails, the Defending Pokémon is now Confused.",
@@ -61,7 +65,9 @@ const card: Card = {
 			name: {
 				en: "Cut",
 				fr: "Coupe",
-				de: "Zerschneider"
+				de: "Zerschneider",
+				it: "Taglio",
+				es: "Corte"
 			},
 
 			damage: 60,
@@ -95,14 +101,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279979,
-				tcgplayer: 86793
+				tcgplayer: 86793,
+				cardtrader: 118125
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279979,
-				tcgplayer: 86793
+				tcgplayer: 86793,
+				cardtrader: 118125
 			}
 		},
 	],

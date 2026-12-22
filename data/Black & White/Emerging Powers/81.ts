@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Pidove",
 		fr: "Poichigeon",
-		de: "Dusselgurr"
+		de: "Dusselgurr",
+		it: "Pidove",
+		es: "Pidove"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Claw",
 				fr: "Ergots",
-				de: "Klaue"
+				de: "Klaue",
+				it: "Artiglio",
+				es: "Garra"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
@@ -61,7 +65,9 @@ const card: Card = {
 			name: {
 				en: "Wing Attack",
 				fr: "Cru-Aile",
-				de: "Flügelschlag"
+				de: "Flügelschlag",
+				it: "Attacco d’Ala",
+				es: "Ataque Ala"
 			},
 
 			damage: 50,
@@ -95,14 +101,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280046,
-				tcgplayer: 90015
+				tcgplayer: 90015,
+				cardtrader: 118262
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280046,
-				tcgplayer: 90015
+				tcgplayer: 90015,
+				cardtrader: 118262
 			}
 		},
 	],
