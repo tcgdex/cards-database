@@ -4,9 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Bench Shield",
-		de: "Bank-Schutzschild",
-		it: "Scudo Panchina",
-		es: "Escudo de Banca"
+		de: "Bank-Schutzschild"
 	},
 
 	illustrator: "Wataru Kawahara",
@@ -28,16 +26,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 83811,
-				cardmarket: 278955,
-				cardtrader: 125850
+				cardmarket: 278955
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278955,
-				tcgplayer: 83811,
-				cardtrader: 125850
+				tcgplayer: 83811
 			}
 		},
 	],

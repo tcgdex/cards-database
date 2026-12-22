@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Pichu LV. 9",
-		de: "Pichu",
-		it: "Pichu",
-		es: "Pichu"
+		en: "Pichu",
+		de: "Pichu"
 	},
 
 	illustrator: "Kanako Eo",
@@ -56,7 +54,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -79,16 +77,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88021,
-				cardmarket: 278897,
-				cardtrader: 125734
+				cardmarket: 278897
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278897,
-				tcgplayer: 88021,
-				cardtrader: 125734
+				tcgplayer: 88021
 			}
 		},
 	],

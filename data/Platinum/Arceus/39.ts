@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Grovyle LV. 24",
-		de: "Reptain",
-		it: "Grovyle",
-		es: "Grovyle"
+		en: "Grovyle",
+		de: "Reptain"
 	},
 
 	illustrator: "Kouki Saitou",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Treecko",
-		de: "Geckarbor",
-		it: "Treecko",
-		es: "Treecko"
+		de: "Geckarbor"
 	},
 
 	stage: "Stage1",
@@ -39,9 +35,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Quick Attack",
-				de: "Ruckzuckhieb",
-				it: "Attacco Rapido",
-				es: "Ataque rápido"
+				de: "Ruckzuckhieb"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 20 damage plus 10 more damage.",
@@ -58,9 +52,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Cut",
-				de: "Zerschneider",
-				it: "Taglio",
-				es: "Corte"
+				de: "Zerschneider"
 			},
 
 			damage: 50,
@@ -71,7 +63,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -94,16 +86,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85944,
-				cardmarket: 278911,
-				cardtrader: 125762
+				cardmarket: 278910
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278911,
-				tcgplayer: 85944,
-				cardtrader: 125762
+				cardmarket: 278910,
+				tcgplayer: 85944
 			}
 		},
 	],

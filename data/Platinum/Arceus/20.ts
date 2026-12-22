@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Hariyama LV. 42",
-		de: "Hariyama",
-		it: "Hariyama",
-		es: "Hariyama"
+		en: "Hariyama",
+		de: "Hariyama"
 	},
 
 	illustrator: "Midori Harada",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Makuhita",
-		de: "Makuhita",
-		it: "Makuhita",
-		es: "Makuhita"
+		de: "Makuhita"
 	},
 
 	stage: "Stage1",
@@ -40,9 +36,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Push Out",
-				de: "Verdrängen",
-				it: "Spingi Fuori",
-				es: "Expulsar"
+				de: "Verdrängen"
 			},
 			effect: {
 				en: "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon.",
@@ -60,9 +54,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Vortex Chop",
-				de: "Wirbelsturm-Schlag",
-				it: "Taglio a Vortice",
-				es: "Golpe vórtice"
+				de: "Wirbelsturm-Schlag"
 			},
 			effect: {
 				en: "If the Defending Pokémon has any Resistance, this attack's base damage is 120 instead of 60.",
@@ -76,7 +68,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Psychic",
-			value: "×2"
+			value: "+30"
 		},
 	],
 
@@ -92,16 +84,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86015,
-				cardmarket: 278892,
-				cardtrader: 125724
+				cardmarket: 278892
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278892,
-				tcgplayer: 86015,
-				cardtrader: 125724
+				tcgplayer: 86015
 			}
 		},
 	],

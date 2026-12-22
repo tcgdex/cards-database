@@ -4,8 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Arceus",
-		de: "Arceus",
-		fr: "Arceus"
+		de: "Arceus"
 	},
 
 	illustrator: "Kagemaru Himeno",
@@ -32,13 +31,11 @@ const card: Card = {
 			],
 			name: {
 				en: "Mind Bend",
-				de: "Gedankenverbiegung",
-				fr: "Contrôleur d'esprit"
+				de: "Gedankenverbiegung"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Confused.",
-				de: "Das Verteidigende Pokémon ist jetzt verwirrt.",
-				fr: "Le Pokémon Défenseur est maintenant Confus."
+				de: "Das Verteidigende Pokémon ist jetzt verwirrt."
 			},
 			damage: 40,
 
@@ -63,9 +60,8 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				cardmarket: 278866,
-				tcgplayer: 83598,
-				cardtrader: 125887
+				cardmarket: 278861,
+				tcgplayer: 83598
 			}
 		}
 	]

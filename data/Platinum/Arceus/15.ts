@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Cherrim LV. 33",
-		de: "Kinoso",
-		it: "Cherrim",
-		es: "Cherrim"
+		en: "Cherrim",
+		de: "Kinoso"
 	},
 
 	illustrator: "Midori Harada",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Cherubi",
-		de: "Kikugi",
-		it: "Cherubi",
-		es: "Cherubi"
+		de: "Kikugi"
 	},
 
 	stage: "Stage1",
@@ -53,9 +49,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Worry Seed",
-				de: "Sorgensamen",
-				it: "Affannoseme",
-				es: "Abatidoras"
+				de: "Sorgensamen"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Confused.",
@@ -69,7 +63,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -92,16 +86,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84255,
-				cardmarket: 278887,
-				cardtrader: 125714
+				cardmarket: 278887
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278887,
-				tcgplayer: 84255,
-				cardtrader: 125714
+				tcgplayer: 84255
 			}
 		},
 	],

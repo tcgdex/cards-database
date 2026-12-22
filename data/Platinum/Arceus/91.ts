@@ -5,9 +5,7 @@ const card: Card = {
 	name: {
 		en: "Ultimate Zone",
 		fr: "Zone ultime",
-		de: "Ultimativ-Zone",
-		it: "Area Finale",
-		es: "Zona definitiva"
+		de: "Ultimativ-Zone"
 	},
 
 	illustrator: "Yusuke Ishikawa",
@@ -29,16 +27,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90133,
-				cardmarket: 278963,
-				cardtrader: 125866
+				cardmarket: 278963
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278963,
-				tcgplayer: 90133,
-				cardtrader: 125866
+				tcgplayer: 90133
 			}
 		},
 	],

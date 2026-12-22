@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Beedrill G LV. 56",
-		de: "Bibor G",
-		it: "Beedrill",
-		es: "Beedrill"
+		en: "Beedrill G",
+		de: "Bibor G"
 	},
 
 	illustrator: "Wataru Kawahara",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Raid",
-				de: "Überfall",
-				it: "Raid Oscuro",
-				es: "Raid oscuro"
+				de: "Überfall"
 			},
 			effect: {
 				en: "If you played Beedrill G from your hand during this turn, this attack's base damage is 40 instead of 10.",
@@ -50,9 +46,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Fury Attack",
-				de: "Furienschlag",
-				it: "Furia",
-				es: "Ataque furia"
+				de: "Furienschlag"
 			},
 			effect: {
 				en: "Flip 3 coins. This attack does 30 damage times the number of heads.",
@@ -77,16 +71,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 83776,
-				cardmarket: 278925,
-				cardtrader: 125790
+				cardmarket: 278925
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278925,
-				tcgplayer: 83776,
-				cardtrader: 125790
+				tcgplayer: 83776
 			}
 		},
 	],

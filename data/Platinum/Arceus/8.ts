@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Salamence LV. 68",
-		de: "Brutalanda",
-		it: "Salamence",
-		es: "Salamence"
+		en: "Salamence",
+		de: "Brutalanda"
 	},
 
 	illustrator: "Shin Nagasawa",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Shelgon",
-		de: "Draschel",
-		it: "Shelgon",
-		es: "Shelgon"
+		de: "Draschel"
 	},
 
 	stage: "Stage2",
@@ -54,9 +50,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Shoot Through",
-				de: "Durchschießen",
-				it: "Sparainmezzo",
-				es: "Cruzar rápido"
+				de: "Durchschießen"
 			},
 			effect: {
 				en: "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -74,9 +68,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Dragon Claw",
-				de: "Drachenklaue",
-				it: "Dragartigli",
-				es: "Garra dragón"
+				de: "Drachenklaue"
 			},
 
 			damage: 70,
@@ -87,7 +79,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Colorless",
-			value: "×2"
+			value: "+30"
 		},
 	],
 
@@ -105,16 +97,14 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 88899,
-				cardmarket: 278880,
-				cardtrader: 125700
+				cardmarket: 278880
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278880,
-				tcgplayer: 88899,
-				cardtrader: 125700
+				tcgplayer: 88899
 			}
 		},
 	],

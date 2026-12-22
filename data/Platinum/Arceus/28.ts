@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Rapidash LV. 41",
-		de: "Gallopa",
-		it: "Rapidash",
-		es: "Rapidash"
+		en: "Rapidash",
+		de: "Gallopa"
 	},
 
 	illustrator: "Lee HyunJung",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Ponyta",
-		de: "Ponita",
-		it: "Ponyta",
-		es: "Ponyta"
+		de: "Ponita"
 	},
 
 	stage: "Stage1",
@@ -52,9 +48,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Fire Mane",
-				de: "Flammenmähne",
-				it: "Criniera di Fuoco",
-				es: "Crin de fuego"
+				de: "Flammenmähne"
 			},
 
 			damage: 20,
@@ -68,9 +62,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Rising Lunge",
-				de: "Aufwärtsstoß",
-				it: "Elevazione",
-				es: "Embestida ascendente"
+				de: "Aufwärtsstoß"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 50 damage plus 20 more damage.",
@@ -84,7 +76,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Water",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -93,16 +85,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88585,
-				cardmarket: 278900,
-				cardtrader: 125740
+				cardmarket: 278900
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278900,
-				tcgplayer: 88585,
-				cardtrader: 125740
+				tcgplayer: 88585
 			}
 		},
 	],

@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Burmy Sandy Cloak LV. 11",
-		de: "Burmy Sandumhang",
-		it: "Burmy Manto Sabbia",
-		es: "Burmy Tronco Arena"
+		en: "Burmy Sandy Cloak",
+		de: "Burmy Sandumhang"
 	},
 
 	illustrator: "Tomokazu Komiya",
@@ -46,9 +44,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Tackle",
-				de: "Tackle",
-				it: "Azione",
-				es: "Placaje"
+				de: "Tackle"
 			},
 
 			damage: 20,
@@ -59,7 +55,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -75,16 +71,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84055,
-				cardmarket: 278929,
-				cardtrader: 125798
+				cardmarket: 278929
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278929,
-				tcgplayer: 84055,
-				cardtrader: 125798
+				tcgplayer: 84055
 			}
 		},
 	],

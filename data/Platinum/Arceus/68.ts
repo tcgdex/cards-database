@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Makuhita LV. 21",
-		de: "Makuhita",
-		it: "Makuhita",
-		es: "Makuhita"
+		en: "Makuhita",
+		de: "Makuhita"
 	},
 
 	illustrator: "sui",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Sand Attack",
-				de: "Sandwirbel",
-				it: "Turbosabbia",
-				es: "Ataque arena"
+				de: "Sandwirbel"
 			},
 			effect: {
 				en: "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing.",
@@ -48,9 +44,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Magnum Punch",
-				de: "Magnum-Schlag",
-				it: "Superpugno",
-				es: "Puño magnum"
+				de: "Magnum-Schlag"
 			},
 
 			damage: 30,
@@ -61,7 +55,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Psychic",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -77,16 +71,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87132,
-				cardmarket: 278940,
-				cardtrader: 125820
+				cardmarket: 278940
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278940,
-				tcgplayer: 87132,
-				cardtrader: 125820
+				tcgplayer: 87132
 			}
 		},
 	],

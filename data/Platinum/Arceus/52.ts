@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Bagon LV. 18",
-		de: "Kindwurm",
-		it: "Bagon",
-		es: "Bagon"
+		en: "Bagon",
+		de: "Kindwurm"
 	},
 
 	illustrator: "Naoyo Kimura",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Smash Kick",
-				de: "Schmetterkick",
-				it: "Calcio Esplosivo",
-				es: "Patada Destrucción"
+				de: "Schmetterkick"
 			},
 
 			damage: 10,
@@ -46,9 +42,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Super Singe",
-				de: "Super-Versengung",
-				it: "Super Scottata",
-				es: "Superquemadura"
+				de: "Super-Versengung"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Burned.",
@@ -62,7 +56,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Colorless",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -78,16 +72,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 83699,
-				cardmarket: 278924,
-				cardtrader: 125788
+				cardmarket: 278870
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278924,
-				tcgplayer: 83699,
-				cardtrader: 125788
+				cardmarket: 278870,
+				tcgplayer: 83699
 			}
 		},
 	],

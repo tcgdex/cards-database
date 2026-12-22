@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Nosepass LV. 13",
-		de: "Nasgnet",
-		it: "Nosepass",
-		es: "Nosepass"
+		en: "Nosepass",
+		de: "Nasgnet"
 	},
 
 	illustrator: "Midori Harada",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Harden",
-				de: "Härtner",
-				it: "Rafforzatore",
-				es: "Fortaleza"
+				de: "Härtner"
 			},
 			effect: {
 				en: "During your opponent's next turn, if Nosepass would be damaged by an attack, prevent that attack's damage done to Nosepass if that damage is 30 or less.",
@@ -48,9 +44,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Knock Away",
-				de: "Zurückschlagen",
-				it: "Scaraventa",
-				es: "Noquear de lejos"
+				de: "Zurückschlagen"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 20 damage plus 10 more damage.",
@@ -64,7 +58,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Water",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -80,16 +74,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87803,
-				cardmarket: 278941,
-				cardtrader: 125822
+				cardmarket: 278941
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278941,
-				tcgplayer: 87803,
-				cardtrader: 125822
+				tcgplayer: 87803
 			}
 		},
 	],

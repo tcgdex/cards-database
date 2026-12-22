@@ -4,9 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Buffer Piece",
-		de: "Dämpfender Talisman",
-		it: "Paracolpi",
-		es: "Parachoques"
+		de: "Dämpfender Talisman"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -26,16 +24,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84014,
-				cardmarket: 278956,
-				cardtrader: 125852
+				cardmarket: 278956
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278956,
-				tcgplayer: 84014,
-				cardtrader: 125852
+				tcgplayer: 84014
 			}
 		},
 	],

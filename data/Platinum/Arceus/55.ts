@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Buneary LV. 17",
-		de: "Haspiror",
-		it: "Buneary",
-		es: "Buneary"
+		en: "Buneary",
+		de: "Haspiror"
 	},
 
 	illustrator: "sui",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Bunny Hop",
-				de: "Häschenhüpfer",
-				it: "Saltolepre",
-				es: "Saltito de conejo"
+				de: "Häschenhüpfer"
 			},
 			effect: {
 				en: "Choose 1 of your opponent's Pokémon that doesn't have any damage counters on it. This attack does 20 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -46,7 +42,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -62,16 +58,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84044,
-				cardmarket: 278927,
-				cardtrader: 125794
+				cardmarket: 278927
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278927,
-				tcgplayer: 84044,
-				cardtrader: 125794
+				tcgplayer: 84044
 			}
 		},
 	],

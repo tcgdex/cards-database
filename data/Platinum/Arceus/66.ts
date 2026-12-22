@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Gulpin LV. 19",
-		de: "Schluppuck",
-		it: "Gulpin",
-		es: "Gulpin"
+		en: "Gulpin",
+		de: "Schluppuck"
 	},
 
 	illustrator: "Sumiyoshi Kizuki",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Collect",
-				de: "Sammeln",
-				it: "Raccolta",
-				es: "Coleccionar"
+				de: "Sammeln"
 			},
 			effect: {
 				en: "Draw a card.",
@@ -48,9 +44,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Drool",
-				de: "Sabbern",
-				it: "Sbavare",
-				es: "Babeo"
+				de: "Sabbern"
 			},
 
 			damage: 20,
@@ -61,7 +55,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Psychic",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -77,16 +71,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85979,
-				cardmarket: 278938,
-				cardtrader: 125816
+				cardmarket: 278912
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278938,
-				tcgplayer: 85979,
-				cardtrader: 125816
+				cardmarket: 278912,
+				tcgplayer: 85979
 			}
 		},
 	],

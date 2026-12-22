@@ -4,9 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Helix Fossil",
-		de: "Helixfossil",
-		it: "Helixfossile",
-		es: "Fósil Helix"
+		de: "Helixfossil"
 	},
 
 	illustrator: "Ryo Ueda",
@@ -43,16 +41,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86058,
-				cardmarket: 278965,
-				cardtrader: 125870
+				cardmarket: 278965
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278965,
-				tcgplayer: 86058,
-				cardtrader: 125870
+				tcgplayer: 86058
 			}
 		},
 	],

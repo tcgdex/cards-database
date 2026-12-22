@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Burmy Plant Cloak LV. 11",
-		de: "Burmy Pflanzenumhang",
-		it: "Burmy Manto Pianta",
-		es: "Burmy Tronco Planta"
+		en: "Burmy Plant Cloak",
+		de: "Burmy Pflanzenumhang"
 	},
 
 	illustrator: "Kyoko Umemoto",
@@ -46,9 +44,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Tackle",
-				de: "Tackle",
-				it: "Azione",
-				es: "Placaje"
+				de: "Tackle"
 			},
 
 			damage: 20,
@@ -59,7 +55,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -75,16 +71,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84051,
-				cardmarket: 278928,
-				cardtrader: 125796
+				cardmarket: 278928
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278928,
-				tcgplayer: 84051,
-				cardtrader: 125796
+				tcgplayer: 84051
 			}
 		},
 	],

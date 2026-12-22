@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Haunter LV. 37",
-		de: "Alpollo",
-		it: "Haunter",
-		es: "Haunter"
+		en: "Haunter",
+		de: "Alpollo"
 	},
 
 	illustrator: "Mitsuhiro Arita",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Gastly",
-		de: "Nebulak",
-		it: "Gastly",
-		es: "Gastly"
+		de: "Nebulak"
 	},
 
 	stage: "Stage1",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Psyshot",
-				de: "Psychoschock",
-				it: "Psicosparo",
-				es: "Disparo psi"
+				de: "Psychoschuss"
 			},
 
 			damage: 20,
@@ -53,9 +47,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Shadow Bind",
-				de: "Schattenbindung",
-				it: "Legami d’Ombra",
-				es: "Atadura sombría"
+				de: "Schattenbindung"
 			},
 			effect: {
 				en: "The Defending Pokémon can't retreat during your opponent's next turn.",
@@ -69,7 +61,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Darkness",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -92,16 +84,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86030,
-				cardmarket: 278914,
-				cardtrader: 125768
+				cardmarket: 278913
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278914,
-				tcgplayer: 86030,
-				cardtrader: 125768
+				cardmarket: 278913,
+				tcgplayer: 86030
 			}
 		},
 	],

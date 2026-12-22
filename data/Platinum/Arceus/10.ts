@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Tangrowth LV. 48",
-		de: "Tangoloss",
-		it: "Tangrowth",
-		es: "Tangrowth"
+		en: "Tangrowth",
+		de: "Tangoloss"
 	},
 
 	illustrator: "Masakazu Fukuda",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Tangela",
-		de: "Tangela",
-		it: "Tangela",
-		es: "Tangela"
+		de: "Tangela"
 	},
 
 	stage: "Stage1",
@@ -39,9 +35,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Leaf Guard",
-				de: "Floraschild",
-				it: "Fogliamanto",
-				es: "Defensa Hoja"
+				de: "Floraschild"
 			},
 			effect: {
 				en: "During your opponent's next turn, any damage done to Tangrowth by attacks is reduced by 20 (after applying Weakness and Resistance).",
@@ -59,9 +53,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Swallow Up",
-				de: "Runterschlucken",
-				it: "Inghiottire",
-				es: "Engullir"
+				de: "Runterschlucken"
 			},
 			effect: {
 				en: "Before doing damage, count the remaining HP of the Defending Pokémon and Tangrowth. If the Defending Pokémon has fewer remaining HP than Tangrowth's, this attack does 120 damage instead.",
@@ -75,7 +67,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fire",
-			value: "×2"
+			value: "+30"
 		},
 	],
 
@@ -97,8 +89,7 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 89753,
-				cardmarket: 278882,
-				cardtrader: 125704
+				cardmarket: 278882
 			}
 		},
 		{
@@ -111,8 +102,7 @@ const card: Card = {
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278882,
-				tcgplayer: 89753,
-				cardtrader: 125704
+				tcgplayer: 89753
 			}
 		},
 	],

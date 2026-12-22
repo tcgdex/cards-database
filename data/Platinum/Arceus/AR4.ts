@@ -4,8 +4,7 @@ import Set from '../Arceus'
 const card: Card = {
 	name: {
 		en: "Arceus",
-		de: "Arceus",
-		fr: "Arceus"
+		de: "Arceus"
 	},
 
 	illustrator: "Kouki Saitou",
@@ -32,13 +31,11 @@ const card: Card = {
 			],
 			name: {
 				en: "Fastwave",
-				de: "Rasende Schallwelle",
-				fr: "Lame de fond"
+				de: "Rasende Schallwelle"
 			},
 			effect: {
 				en: "This attack's damage isn't affected by Resistance, Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon.",
-				de: "Resistenz, Poké-Power, Poké-Body und alle anderen Effekte auf dem Verteidigenden Pokémon haben keine Auswirkungen auf die Schadenspunkte dieses Angriffs.",
-				fr: "Les dégâts de cette attaque ne sont pas affectés par la Résistance, les Poké-Powers, les Poké-Bodies ou tout autre effet sur le Pokémon Défenseur."
+				de: "Resistenz, Poké-Power, Poké-Body und alle anderen Effekte auf dem Verteidigenden Pokémon haben keine Auswirkungen auf die Schadenspunkte dieses Angriffs."
 			},
 			damage: 50,
 
@@ -64,8 +61,7 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 278861,
-				tcgplayer: 83595,
-				cardtrader: 125884
+				tcgplayer: 83595
 			}
 		}
 	]

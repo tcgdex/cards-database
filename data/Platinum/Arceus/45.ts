@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Pelipper LV. 49",
-		de: "Pelipper",
-		it: "Pelipper",
-		es: "Pelipper"
+		en: "Pelipper",
+		de: "Pelipper"
 	},
 
 	illustrator: "Naoyo Kimura",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Wingull",
-		de: "Wingull",
-		it: "Wingull",
-		es: "Wingull"
+		de: "Wingull"
 	},
 
 	stage: "Stage1",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Water Ball",
-				de: "Wasserball",
-				it: "Idrosfera",
-				es: "Bola de Agua"
+				de: "Wasserball"
 			},
 			effect: {
 				en: "Does 20 damage plus 10 more damage for each Water Energy attached to Pelipper.",
@@ -57,9 +51,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Wing Attack",
-				de: "Flügelschlag",
-				it: "Attacco d’Ala",
-				es: "Ataque ala"
+				de: "Flügelschlag"
 			},
 
 			damage: 60,
@@ -70,7 +62,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Lightning",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -93,16 +85,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87979,
-				cardmarket: 278917,
-				cardtrader: 125774
+				cardmarket: 278896
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278917,
-				tcgplayer: 87979,
-				cardtrader: 125774
+				cardmarket: 278896,
+				tcgplayer: 87979
 			}
 		},
 	],

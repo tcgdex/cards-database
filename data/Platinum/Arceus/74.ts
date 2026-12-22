@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Shinx LV. 13",
-		de: "Sheinux",
-		it: "Shinx",
-		es: "Shinx"
+		en: "Shinx",
+		de: "Sheinux"
 	},
 
 	illustrator: "sui",
@@ -31,9 +29,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Gnaw",
-				de: "Nagen",
-				it: "Rosicchiamento",
-				es: "Roer"
+				de: "Nagen"
 			},
 
 			damage: 10,
@@ -46,9 +42,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Swagger",
-				de: "Angeberei",
-				it: "Bullo",
-				es: "Contoneo"
+				de: "Angeberei"
 			},
 			effect: {
 				en: "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon.",
@@ -62,7 +56,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Fighting",
-			value: "×2"
+			value: "+10"
 		},
 	],
 
@@ -85,16 +79,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 89177,
-				cardmarket: 278946,
-				cardtrader: 125832
+				cardmarket: 278872
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278946,
-				tcgplayer: 89177,
-				cardtrader: 125832
+				cardmarket: 278872,
+				tcgplayer: 89177
 			}
 		},
 	],

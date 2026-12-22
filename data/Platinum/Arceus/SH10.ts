@@ -73,8 +73,7 @@ const card: Card = {
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 278870,
-				tcgplayer: 83700,
-				cardtrader: 125878
+				tcgplayer: 83700
 			}
 		}
 	]

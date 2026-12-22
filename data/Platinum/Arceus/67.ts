@@ -3,10 +3,8 @@ import Set from '../Arceus'
 
 const card: Card = {
 	name: {
-		en: "Kabuto LV. 33",
-		de: "Kabuto",
-		it: "Kabuto",
-		es: "Kabuto"
+		en: "Kabuto",
+		de: "Kabuto"
 	},
 
 	illustrator: "Hironobu Yoshida",
@@ -24,9 +22,7 @@ const card: Card = {
 
 	evolveFrom: {
 		en: "Dome Fossil",
-		de: "Domfossil",
-		it: "Domofossile",
-		es: "Fósil Domo"
+		de: "Domfossil"
 	},
 
 	stage: "Stage1",
@@ -38,9 +34,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Fast Evolution",
-				de: "Schnelle Evolution",
-				it: "Evoluzione Veloce",
-				es: "Evolución veloz"
+				de: "Schnelle Evolution"
 			},
 			effect: {
 				en: "Search your deck for up to 2 Evolution cards, show them to your opponent, and put them into your hand. Shuffle your deck afterward.",
@@ -55,9 +49,7 @@ const card: Card = {
 			],
 			name: {
 				en: "Speed Attack",
-				de: "Tempoangriff",
-				it: "Attacco in Velocità",
-				es: "Ataque fugaz"
+				de: "Tempoangriff"
 			},
 
 			damage: 30,
@@ -68,7 +60,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Grass",
-			value: "×2"
+			value: "+20"
 		},
 	],
 
@@ -84,16 +76,14 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86387,
-				cardmarket: 278939,
-				cardtrader: 125818
+				cardmarket: 278876
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
-				cardmarket: 278939,
-				tcgplayer: 86387,
-				cardtrader: 125818
+				cardmarket: 278876,
+				tcgplayer: 86387
 			}
 		},
 	],
