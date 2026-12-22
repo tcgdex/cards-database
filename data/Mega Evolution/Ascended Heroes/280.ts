@@ -37,8 +37,8 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "The Weakness of each of your opponent's {N} Pokémon in play is now {P}. (Apply Weakness as ×2.)",
-			fr: "La Faiblesse de chacun des Pokémon {N} en jeu de votre adversaire est maintenant de type {P}. (Appliquez une Faiblesse de ×2.)",
+			en: "The Weakness of each of your opponent’s {N} Pokémon in play is now {P}. (Apply Weakness as ×2.)",
+			fr: "La Faiblesse de chacun des Pokémon {N} en jeu de votre adversaire est maintenant de type {P}. (Appliquez une Faiblesse de ×2.)",
 			es: "La Debilidad de cada uno de los Pokémon {N} en juego de tu rival pasa a ser {P}. (Aplica una Debilidad de × 2).",
 			'es-mx': "La Debilidad de cada uno de los Pokémon {N} en juego de tu rival ahora es {P}. (Aplica Debilidad de × 2).",
 			de: "Die Schwäche jedes {N}-Pokémon deines Gegners im Spiel ist jetzt {P}. (Verrechne Schwäche als ×2.)",
@@ -87,7 +87,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869891,
-				tcgplayer: 676092
+				tcgplayer: 676092,
+				cardtrader: 370918
 			}
 		}
 	],

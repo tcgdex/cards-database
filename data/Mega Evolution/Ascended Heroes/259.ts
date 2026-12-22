@@ -20,7 +20,7 @@ const card: Card = {
 
 	effect: {
 		en: "If you have more Prize cards remaining than your opponent, attacks used by the Pokémon this card is attached to cost {C} less.",
-		fr: "S'il vous reste plus de cartes Récompense qu'à votre adversaire, les attaques utilisées par le Pokémon auquel cette carte est attachée coûtent {C} de moins.",
+		fr: "S’il vous reste plus de cartes Récompense qu’à votre adversaire, les attaques utilisées par le Pokémon auquel cette carte est attachée coûtent {C} de moins.",
 		es: "Si te quedan más cartas de Premio que a tu rival, los ataques usados por el Pokémon al que esté unida esta carta cuestan {C} menos.",
 		'es-mx': "Si te quedan más cartas de Premio que a tu rival, los ataques usados por el Pokémon al que esté unida esta carta cuestan {C} menos.",
 		de: "Wenn du mehr verbleibende Preiskarten hast als dein Gegner, verringern sich die Kosten der eingesetzten Attacken von dem Pokémon, an das diese Karte angelegt ist, um {C}.",
@@ -36,7 +36,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869870,
-				tcgplayer: 676071
+				tcgplayer: 676071,
+				cardtrader: 370897
 			}
 		}
 	],

@@ -31,7 +31,7 @@ const card: Card = {
 	dexId: [282],
 	hp: 360,
 	types: ["Psychic"],
-	stage: "Stage2",
+	stage: "MEGA",
 
 	attacks: [{
 		cost: ["Psychic"],
@@ -48,7 +48,7 @@ const card: Card = {
 
 		effect: {
 			en: "For each of your Benched Pokémon, search your deck for a Basic {P} Energy card and attach it to that Pokémon. Then, shuffle your deck.",
-			fr: "Pour chacun de vos Pokémon de Banc, cherchez dans votre deck une carte Énergie {P} de base, puis attachez-la à ce Pokémon-là. Mélangez ensuite votre deck.",
+			fr: "Pour chacun de vos Pokémon de Banc, cherchez dans votre deck une carte Énergie {P} de base, puis attachez-la à ce Pokémon-là. Mélangez ensuite votre deck.",
 			es: "Para cada uno de tus Pokémon en Banca, busca en tu baraja 1 carta de Energía {P} Básica y únela a ese Pokémon. Después, baraja las cartas de tu baraja.",
 			'es-mx': "Por cada uno de tus Pokémon en Banca, busca en tu mazo 1 carta de Energía {P} Básica y únela a ese Pokémon. Después, baraja tu mazo.",
 			de: "Durchsuche für jedes Pokémon auf deiner Bank dein Deck nach 1 Basis-{P}-Energiekarte und lege sie an jenes Pokémon an. Mische anschließend dein Deck.",
@@ -70,7 +70,7 @@ const card: Card = {
 
 		effect: {
 			en: "This attack does 50 damage for each {P} Energy attached to all of your Pokémon.",
-			fr: "Cette attaque inflige 50 dégâts pour chaque Énergie {P} attachée à tous vos Pokémon.",
+			fr: "Cette attaque inflige 50 dégâts pour chaque Énergie {P} attachée à tous vos Pokémon.",
 			es: "Este ataque hace 50 puntos de daño por cada Energía {P} unida a cada uno de tus Pokémon.",
 			'es-mx': "Este ataque hace 50 puntos de daño por cada Energía {P} unida a cada uno de tus Pokémon.",
 			de: "Diese Attacke fügt für jede an alle deine Pokémon angelegte {P}-Energie 50 Schadenspunkte zu.",
@@ -101,7 +101,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869700,
-				tcgplayer: 675901
+				tcgplayer: 675901,
+				cardtrader: 370727
 			}
 		}
 	],

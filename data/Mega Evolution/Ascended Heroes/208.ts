@@ -19,13 +19,13 @@ const card: Card = {
 	category: "Trainer",
 
 	effect: {
-		en: "If you go first, you may use this card during your first turn.\n\nSearch your deck for up to 3 Basic Team Rocket's Pokémon, reveal them, and put them into your hand. Then, shuffle your deck.",
-		fr: "Si vous jouez en premier, vous pouvez utiliser cette carte pendant votre premier tour.\n\nCherchez dans votre deck jusqu'à 3 Pokémon de la Team Rocket de base, montrez-les, puis ajoutez-les à votre main. Mélangez ensuite votre deck.",
-		es: "Si sales en primer lugar, puedes usar esta carta durante tu primer turno.\n\nBusca en tu baraja hasta 3 Pokémon del Team Rocket Básicos, enséñalos y ponlos en tu mano. Después, baraja las cartas de tu baraja.",
+		en: "If you go first, you may use this card during your first turn.Search your deck for up to 3 Basic Team Rocket’s Pokémon, reveal them, and put them into your hand. Then, shuffle your deck.",
+		fr: "Si vous jouez en premier, vous pouvez utiliser cette carte pendant votre premier tour.Cherchez dans votre deck jusqu’à 3 Pokémon de la Team Rocket de base, montrez-les, puis ajoutez-les à votre main. Mélangez ensuite votre deck.",
+		es: "Si sales en primer lugar, puedes usar esta carta durante tu primer turno.Busca en tu baraja hasta 3 Pokémon del Team Rocket Básicos, enséñalos y ponlos en tu mano. Después, baraja las cartas de tu baraja.",
 		'es-mx': "Si sales en primer lugar, puedes usar esta carta durante tu primer turno.\n\nBusca en tu mazo hasta 3 Pokémon del Equipo Rocket Básicos, muéstralos y ponlos en tu mano. Después, baraja las cartas de tu mazo.",
-		de: "Wenn du als Erster am Zug bist, kannst du diese Karte während deines ersten Zuges einsetzen. Durchsuche dein Deck nach bis zu 3 Basis-Team-Rockets-Pokémon, zeige sie deinem Gegner und nimm sie auf deine Hand. Mische anschließend dein Deck. Du kannst während deines Zuges nur 1 Unterstützerkarte spielen.",
-		it: "Se inizi per primo, puoi usare questa carta durante il tuo primo turno.\n\nCerca nel tuo mazzo fino a tre Pokémon del Team Rocket Base, mostrali e aggiungili alle carte che hai in mano. Poi rimischia\nle carte del tuo mazzo.",
-		pt: "Se você for o primeiro a jogar, poderá usar esta carta durante o seu primeiro turno.\n\nProcure por até 3 Pokémon da Equipe Rocket Básicos no seu baralho, revele-os e coloque-os na sua mão. Em seguida, embaralhe o seu baralho."
+		de: "Wenn du als Erster am Zug bist, kannst du diese Karte während deines ersten Zuges einsetzen.Durchsuche dein Deck nach bis zu 3 Basis-Team-Rockets-Pokémon, zeige sie deinem Gegner und nimm sie auf deine Hand. Mische anschließend dein Deck.",
+		it: "Se inizi per primo, puoi usare questa carta durante il tuo primo turno.Cerca nel tuo mazzo fino a tre Pokémon del Team Rocket Base, mostrali e aggiungili alle carte che hai in mano. Poi rimischiale carte del tuo mazzo.",
+		pt: "Se você for o primeiro a jogar, poderá usar esta carta durante o seu primeiro turno.Procure por até 3 Pokémon da Equipe Rocket Básicos no seu baralho, revele-os e coloque-os na sua mão. Em seguida, embaralhe o seu baralho."
 	},
 
 	trainerType: "Supporter",
@@ -36,14 +36,16 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869819,
-			tcgplayer: 676020
+			tcgplayer: 676020,
+			cardtrader: 370846
 		}
 	},
 	{
 		type: "reverse",
 		thirdParty: {
 			cardmarket: 869819,
-			tcgplayer: 676020
+			tcgplayer: 676020,
+			cardtrader: 370846
 		}
 	}
 ],

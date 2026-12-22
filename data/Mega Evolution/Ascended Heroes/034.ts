@@ -68,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869645,
-			tcgplayer: 675846
+			tcgplayer: 675846,
+			cardtrader: 370672
 		}
 	},
 	{
@@ -76,7 +77,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870192,
-			tcgplayer: 676880
+			tcgplayer: 676880,
+			cardtrader: 370970
 		}
 	},
 	{
@@ -84,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870191,
-			tcgplayer: 677020
+			tcgplayer: 677020,
+			cardtrader: 371111
 		}
 	},
 ],

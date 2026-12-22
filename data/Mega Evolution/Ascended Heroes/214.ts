@@ -23,7 +23,7 @@ const card: Card = {
 		fr: "Piochez 3 cartes.",
 		es: "Roba 3 cartas.",
 		'es-mx': "Roba 3 cartas.",
-		de: "Ziehe 3 Karten. Du kannst während deines Zuges nur 1 Unterstützerkarte spielen.",
+		de: "Ziehe 3 Karten.",
 		it: "Pesca tre carte.",
 		pt: "Compre 3 cartas."
 	},
@@ -36,14 +36,16 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869825,
-			tcgplayer: 676026
+			tcgplayer: 676026,
+			cardtrader: 370852
 		}
 	},
 	{
 		type: "reverse",
 		thirdParty: {
 			cardmarket: 869825,
-			tcgplayer: 676026
+			tcgplayer: 676026,
+			cardtrader: 370852
 		}
 	},
 ],

@@ -108,7 +108,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869759,
-			tcgplayer: 675960
+			tcgplayer: 675960,
+			cardtrader: 370786
 		}
 	},
 	{
@@ -116,7 +117,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870368,
-			tcgplayer: 676968
+			tcgplayer: 676968,
+			cardtrader: 371059
 		}
 	},
 	{
@@ -124,7 +126,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870367,
-			tcgplayer: 677108
+			tcgplayer: 677108,
+			cardtrader: 371200
 		}
 	},
 ],

@@ -46,13 +46,13 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "This attack does 140 damage to 1 of your opponent's Pokémon. If you don't have 10 or more Basic {F} Energy cards in your discard pile, this attack does nothing. (Don't apply Weakness and Resistance for Benched Pokémon.)",
-			fr: "Cette attaque inflige 140 dégâts à l'un des Pokémon de votre adversaire. Si vous n'avez pas au moins 10 cartes Énergie {F} de base dans votre pile de défausse, cette attaque ne fait rien. (N'appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc.)",
+			en: "This attack does 140 damage to 1 of your opponent’s Pokémon. If you don’t have 10 or more Basic {F} Energy cards in your discard pile, this attack does nothing. (Don’t apply Weakness and Resistance for Benched Pokémon.)",
+			fr: "Cette attaque inflige 140 dégâts à l’un des Pokémon de votre adversaire. Si vous n’avez pas au moins 10 cartes Énergie {F} de base dans votre pile de défausse, cette attaque ne fait rien. (N’appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc.)",
 			es: "Este ataque hace 140 puntos de daño a uno de los Pokémon de tu rival. Si no tienes 10 cartas de Energía {F} Básica o más en tu pila de descartes, este ataque no hace nada. (No apliques Debilidad y Resistencia a los Pokémon en Banca).",
 			'es-mx': "Este ataque hace 140 puntos de daño a 1 de los Pokémon de tu rival. Si no tienes 10 cartas de Energía {F} Básica o más en tu pila de descartes, este ataque no hace nada. (No apliques Debilidad y Resistencia a los Pokémon en Banca).",
 			de: "Diese Attacke fügt 1 Pokémon deines Gegners 140 Schadenspunkte zu. Wenn du nicht 10 oder mehr Basis-{F}-Energiekarten in deinem Ablagestapel hast, hat diese Attacke keine Auswirkungen. (Wende Schwäche und Resistenz bei Pokémon auf der Bank nicht an.)",
-			it: "Questo attacco infligge 140 danni a uno dei Pokémon del tuo avversario. Se non hai 10 o più carte Energia base {F} nella tua pila degli scarti, questo attacco non ha effetto. Non applicare debolezza e resistenza ai Pokémon in panchina.",
-			pt: "Este ataque causa 140 pontos de dano a 1 dos Pokémon do seu oponente. Se você não tiver 10 ou mais cartas de Energia {F} Básica na sua pilha de descarte, este ataque não fará nada. (Não aplique Fraqueza e Resistência aos Pokémon no Banco.)"
+			it: "Questo attacco infligge 140 danni a uno dei Pokémon del tuo avversario. Se non hai 10 o più carte Energia base {F} nella tua pila degli scarti, questo attacco non ha effetto. Non applicare debolezza e resistenza ai Pokémon in panchina.",
+			pt: "Este ataque causa 140 pontos de dano a 1 dos Pokémon do seu oponente. Se você não tiver 10 ou mais cartas de Energia {F} Básica na sua pilha de descarte, este ataque não fará nada. (Não aplique Fraqueza e Resistência aos Pokémon no Banco.)"
 		}
 	}, {
 		cost: ["Fighting", "Colorless", "Colorless", "Colorless"],
@@ -100,7 +100,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869731,
-			tcgplayer: 675932
+			tcgplayer: 675932,
+			cardtrader: 370758
 		}
 	},
 	{
@@ -108,7 +109,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870326,
-			tcgplayer: 676947
+			tcgplayer: 676947,
+			cardtrader: 371038
 		}
 	},
 	{
@@ -116,7 +118,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870325,
-			tcgplayer: 677087
+			tcgplayer: 677087,
+			cardtrader: 371179
 		}
 	},
 ],

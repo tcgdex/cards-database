@@ -21,7 +21,7 @@ const card: Card = {
 	dexId: [531],
 	hp: 270,
 	types: ["Colorless"],
-	stage: "Basic",
+	stage: "MEGA",
 
 	attacks: [{
 		cost: ["Colorless"],
@@ -85,7 +85,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869783,
-				tcgplayer: 675984
+				tcgplayer: 675984,
+				cardtrader: 370810
 			}
 		}
 	],
