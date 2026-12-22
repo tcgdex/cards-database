@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Magnetic Flow",
 				fr: "Torrent magnétique",
@@ -87,7 +87,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 87094,
-				cardmarket: 275094
+				cardmarket: 275049,
+				cardtrader: 110054
 			}
 		},
 	]

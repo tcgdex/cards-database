@@ -25,7 +25,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Pure Body",
 				fr: "Corps pur",
@@ -76,7 +76,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 85267,
-				cardmarket: 275082
+				cardmarket: 275065,
+				cardtrader: 110046
 			}
 		},
 	]

@@ -25,7 +25,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Anti-Lightning",
 				fr: "Anti-éclair",
@@ -99,7 +99,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 90715,
-				cardmarket: 275116
+				cardmarket: 275067,
+				cardtrader: 110070
 			}
 		},
 	]

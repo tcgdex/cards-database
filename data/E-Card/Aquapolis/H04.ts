@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Bubble Turn",
 				fr: "Tourne-bulle",
@@ -81,7 +81,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 83681,
-				cardmarket: 275076
+				cardmarket: 275060,
+				cardtrader: 110042
 			}
 		},
 	]

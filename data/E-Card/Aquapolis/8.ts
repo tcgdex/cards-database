@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Super Dynamo",
 				fr: "Super dynamo",
@@ -80,14 +80,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 85148,
-				cardmarket: 275063
+				cardmarket: 275080,
+				cardtrader: 110085
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 85148,
-				cardmarket: 275063
+				cardmarket: 275080,
+				cardtrader: 110085
 			}
 		},
 	]

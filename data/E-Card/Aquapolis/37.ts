@@ -25,7 +25,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Pure Body",
 				fr: "Corps pur",
@@ -75,14 +75,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 89600,
-				cardmarket: 275057
+				cardmarket: 275109,
+				cardtrader: 110143
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 89600,
-				cardmarket: 275057
+				cardmarket: 275109,
+				cardtrader: 110143
 			}
 		},
 		{

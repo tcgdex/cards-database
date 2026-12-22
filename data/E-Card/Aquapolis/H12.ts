@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Sleep Pendulum",
 				fr: "Pendule dodo",
@@ -81,7 +81,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 86248,
-				cardmarket: 275088
+				cardmarket: 275053,
+				cardtrader: 110050
 			}
 		},
 	]

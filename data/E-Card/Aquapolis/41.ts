@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Dark Moon",
 				fr: "Sombre lune",
@@ -87,14 +87,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 90143,
-				cardmarket: 275070
+				cardmarket: 275113,
+				cardtrader: 110151
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 90143,
-				cardmarket: 275070
+				cardmarket: 275113,
+				cardtrader: 110151
 			}
 		},
 	]

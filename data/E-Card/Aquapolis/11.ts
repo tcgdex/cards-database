@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Energy Return",
 				fr: "Retour d'énergie",
@@ -78,14 +78,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 85318,
-				cardmarket: 275064
+				cardmarket: 275083,
+				cardtrader: 110091
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 85318,
-				cardmarket: 275064
+				cardmarket: 275083,
+				cardtrader: 110091
 			}
 		},
 		{

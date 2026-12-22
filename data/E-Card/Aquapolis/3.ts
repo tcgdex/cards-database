@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Gluey Slime",
 				fr: "Bave gluante",
@@ -77,14 +77,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 83613,
-				cardmarket: 275072
+				cardmarket: 275075,
+				cardtrader: 110075
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 83613,
-				cardmarket: 275072
+				cardmarket: 275075,
+				cardtrader: 110075
 			}
 		},
 	],

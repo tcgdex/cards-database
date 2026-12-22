@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Miracle Shift",
 				fr: "Changement miracle",
@@ -84,7 +84,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 89940,
-				cardmarket: 275111
+				cardmarket: 275069,
+				cardtrader: 110065
 			}
 		},
 	]

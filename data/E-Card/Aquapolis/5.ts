@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Flower Supplement",
 				fr: "Engrais",
@@ -87,14 +87,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 83796,
-				cardmarket: 275059
+				cardmarket: 275077,
+				cardtrader: 110079
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 83796,
-				cardmarket: 275059
+				cardmarket: 275077,
+				cardtrader: 110079
 			}
 		},
 	]

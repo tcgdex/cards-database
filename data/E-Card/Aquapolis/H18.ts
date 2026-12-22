@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Earth Rage",
 				fr: "Frénésie-terre",
@@ -88,7 +88,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 87692,
-				cardmarket: 275096
+				cardmarket: 275043,
+				cardtrader: 110056
 			}
 		},
 	]

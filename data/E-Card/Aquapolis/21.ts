@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Ion Coating",
 				fr: "Couche ionique",
@@ -80,14 +80,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 86601,
-				cardmarket: 275092
+				cardmarket: 275093,
+				cardtrader: 110111
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 86601,
-				cardmarket: 275092
+				cardmarket: 275093,
+				cardtrader: 110111
 			}
 		},
 	]

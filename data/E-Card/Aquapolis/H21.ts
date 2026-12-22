@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Poison Resistance",
 				fr: "Résistance au poison",
@@ -99,7 +99,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 88957,
-				cardmarket: 275104
+				cardmarket: 275045,
+				cardtrader: 110059
 			}
 		},
 		{

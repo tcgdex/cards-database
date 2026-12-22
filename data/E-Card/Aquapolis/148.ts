@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Crystal Type",
 				fr: "Type de cristal",
@@ -101,7 +101,16 @@ const card: Card = {
 			type: 'holo',
 			thirdParty: {
 				tcgplayer: 86444,
-				cardmarket: 275091
+				cardmarket: 275224,
+				cardtrader: 110373
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 275224,
+				tcgplayer: 86444,
+				cardtrader: 110373
 			}
 		},
 	]

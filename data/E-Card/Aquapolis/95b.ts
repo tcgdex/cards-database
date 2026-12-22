@@ -34,7 +34,7 @@ const card: Card = {
 			de: "Wenn Pantimos durch einen Angriff Schaden zugefügt würde, reduziere diesen Schaden für jede an Pantimos angelegte Basis-Energiekarte um 10. Die höchste Anzahl an Schaden, die durch die Energiebarriere verhindert werden kann, beträgt 20."
 		},
 
-		type: "Poke-BODY"
+		type: "Ability"
 	}],
 
 	attacks: [
@@ -72,14 +72,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 87591,
-				cardmarket: 275169
+				cardmarket: 275170,
+				cardtrader: 110265
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 87591,
-				cardmarket: 275169
+				cardmarket: 275170,
+				cardtrader: 110265
 			}
 		},
 	]

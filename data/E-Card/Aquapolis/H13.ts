@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Fluff",
 				fr: "Coton",
@@ -83,7 +83,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 86363,
-				cardmarket: 275089
+				cardmarket: 275054,
+				cardtrader: 110051
 			}
 		},
 	]

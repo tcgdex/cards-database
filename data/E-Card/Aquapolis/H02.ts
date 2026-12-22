@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Extreme Speed",
 				fr: "Vitesse extrême",
@@ -81,7 +81,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 83576,
-				cardmarket: 275074
+				cardmarket: 275041,
+				cardtrader: 110040
 			}
 		},
 	]

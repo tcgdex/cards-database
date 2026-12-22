@@ -25,7 +25,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Lightweight",
 				fr: "Poids-plume",
@@ -79,14 +79,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 86178,
-				cardmarket: 275157
+				cardmarket: 275157,
+				cardtrader: 110239
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 86178,
-				cardmarket: 275157
+				cardmarket: 275157,
+				cardtrader: 110239
 			}
 		},
 	]

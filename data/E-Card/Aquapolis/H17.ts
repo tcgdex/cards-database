@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Heavyweight",
 				fr: "Poids-lourd",
@@ -82,7 +82,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 87619,
-				cardmarket: 275095
+				cardmarket: 275048,
+				cardtrader: 110055
 			}
 		},
 	]

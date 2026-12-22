@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Backup",
 				fr: "Sauvegarde",
@@ -80,14 +80,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 88323,
-				cardmarket: 275100
+				cardmarket: 275100,
+				cardtrader: 110125
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 88323,
-				cardmarket: 275100
+				cardmarket: 275100,
+				cardtrader: 110125
 			}
 		},
 	]

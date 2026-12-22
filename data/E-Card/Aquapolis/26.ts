@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Suction Cups",
 				fr: "Ventouses",
@@ -81,14 +81,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 87829,
-				cardmarket: 275044
+				cardmarket: 275098,
+				cardtrader: 110121
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 87829,
-				cardmarket: 275044
+				cardmarket: 275098,
+				cardtrader: 110121
 			}
 		},
 	]

@@ -32,7 +32,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-BODY",
+			type: "Ability",
 			name: {
 				en: "Dense Body",
 				fr: "Corps dense",
@@ -81,14 +81,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 89302,
-				cardmarket: 275105
+				cardmarket: 275105,
+				cardtrader: 110135
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 89302,
-				cardmarket: 275105
+				cardmarket: 275105,
+				cardtrader: 110135
 			}
 		},
 	]

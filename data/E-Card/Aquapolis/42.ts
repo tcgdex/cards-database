@@ -31,7 +31,7 @@ const card: Card = {
 
 	abilities: [
 		{
-			type: "Poke-POWER",
+			type: "Ability",
 			name: {
 				en: "Fragrance Trap",
 				fr: "Piège parfumé",
@@ -81,14 +81,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				tcgplayer: 90361,
-				cardmarket: 275068
+				cardmarket: 275114,
+				cardtrader: 110153
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				tcgplayer: 90361,
-				cardmarket: 275068
+				cardmarket: 275114,
+				cardtrader: 110153
 			}
 		},
 	]
