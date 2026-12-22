@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Collect",
 				fr: "Collecte",
-				de: "Sammeln"
+				de: "Sammeln",
+				it: "Raccolta",
+				es: "Coleccionar"
 			},
 			effect: {
 				en: "Draw a card.",
@@ -53,7 +55,9 @@ const card: Card = {
 			name: {
 				en: "Scratch",
 				fr: "Griffe",
-				de: "Kratzer"
+				de: "Kratzer",
+				it: "Graffio",
+				es: "Arañazo"
 			},
 
 			damage: 20,
@@ -80,14 +84,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279983,
-				tcgplayer: 87941
+				tcgplayer: 87941,
+				cardtrader: 118133
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279983,
-				tcgplayer: 87941
+				tcgplayer: 87941,
+				cardtrader: 118133
 			}
 		},
 	],

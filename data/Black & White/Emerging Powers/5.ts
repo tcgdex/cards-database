@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Sewaddle",
 		fr: "Larveyette",
-		de: "Strawickl"
+		de: "Strawickl",
+		it: "Sewaddle",
+		es: "Sewaddle"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Gnaw",
 				fr: "Ronge",
-				de: "Nagen"
+				de: "Nagen",
+				it: "Rosicchiamento",
+				es: "Roer"
 			},
 
 			damage: 20,
@@ -57,14 +61,16 @@ const card: Card = {
 			name: {
 				en: "Double Razor Leaf",
 				fr: "Double Tranch'Herbe",
-				de: "Doppel-Rasierblatt"
+				de: "Doppel-Rasierblatt",
+				it: "Doppie Foglielama",
+				es: "Doble Hoja Afilada"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 50 damage times the number of heads.",
 				fr: "Lancez 2 pièces. Cette attaque inflige 50 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf 2 Münzen. Dieser Angriff fügt 50 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 50,
+			damage: "50×",
 
 		},
 	],
@@ -88,14 +94,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279970,
-				tcgplayer: 89665
+				tcgplayer: 89665,
+				cardtrader: 118106
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279970,
-				tcgplayer: 89665
+				tcgplayer: 89665,
+				cardtrader: 118106
 			}
 		},
 	],

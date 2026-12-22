@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Gust",
 				fr: "Tornade",
-				de: "Windstoß"
+				de: "Windstoß",
+				it: "Raffica",
+				es: "Tornado"
 			},
 
 			damage: 20,
@@ -71,14 +73,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280045,
-				tcgplayer: 88056
+				tcgplayer: 88056,
+				cardtrader: 118260
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280045,
-				tcgplayer: 88056
+				tcgplayer: 88056,
+				cardtrader: 118260
 			}
 		},
 	],

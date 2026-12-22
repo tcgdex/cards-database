@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Cubchoo",
 		fr: "Polarhume",
-		de: "Petznief"
+		de: "Petznief",
+		it: "Cubchoo",
+		es: "Cubchoo"
 	},
 
 	stage: "Stage1",
@@ -44,7 +46,9 @@ const card: Card = {
 			name: {
 				en: "Sheer Cold",
 				fr: "Glaciation",
-				de: "Eiseskälte"
+				de: "Eiseskälte",
+				it: "Purogelo",
+				es: "Frío Polar"
 			},
 			effect: {
 				en: "The Defending Pokémon can't attack during your opponent's next turn.",
@@ -64,7 +68,9 @@ const card: Card = {
 			name: {
 				en: "Icicle Crash",
 				fr: "Chute Glace",
-				de: "Eiszapfhagel"
+				de: "Eiszapfhagel",
+				it: "Scagliagelo",
+				es: "Chuzos"
 			},
 			effect: {
 				en: "This attack's damage isn't affected by Resistance.",
@@ -95,14 +101,16 @@ const card: Card = {
 			type: 'holo',
 			thirdParty: {
 				cardmarket: 279995,
-				tcgplayer: 83751
+				tcgplayer: 83751,
+				cardtrader: 118157
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279995,
-				tcgplayer: 83751
+				tcgplayer: 83751,
+				cardtrader: 118157
 			}
 		},
 	],

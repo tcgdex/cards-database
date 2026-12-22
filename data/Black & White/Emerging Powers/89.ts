@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Energy Wheel",
 				fr: "Roue d'Énergie",
-				de: "Energierad"
+				de: "Energierad",
+				it: "Ruotenergia",
+				es: "Rueda de Energía"
 			},
 			effect: {
 				en: "Move an Energy from 1 of your Benched Pokémon to this Pokémon.",
@@ -54,7 +56,9 @@ const card: Card = {
 			name: {
 				en: "Hurricane",
 				fr: "Vent Violent",
-				de: "Orkan"
+				de: "Orkan",
+				it: "Tifone",
+				es: "Vendaval"
 			},
 			effect: {
 				en: "Move a basic Energy from this Pokémon to 1 of your Benched Pokémon.",
@@ -92,14 +96,16 @@ const card: Card = {
 			type: 'holo',
 			thirdParty: {
 				cardmarket: 280054,
-				tcgplayer: 89974
+				tcgplayer: 89974,
+				cardtrader: 118278
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280054,
-				tcgplayer: 89974
+				tcgplayer: 89974,
+				cardtrader: 118278
 			}
 		},
 	],

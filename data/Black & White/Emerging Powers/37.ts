@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Woobat",
 		fr: "Chovsourir",
-		de: "Fleknoil"
+		de: "Fleknoil",
+		it: "Woobat",
+		es: "Woobat"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Psyshot",
 				fr: "Piqûre Psy",
-				de: "Psychoschuss"
+				de: "Psychoschuss",
+				it: "Psicosparo",
+				es: "Disparo Psi"
 			},
 
 			damage: 30,
@@ -56,7 +60,9 @@ const card: Card = {
 			name: {
 				en: "Phat Sound",
 				fr: "Cri Perçant",
-				de: "Fetter Sound"
+				de: "Fetter Sound",
+				it: "Sonata",
+				es: "Sonido Guay"
 			},
 			effect: {
 				en: "Flip 3 coins. This attack does 10 damage times the number of heads to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -93,14 +99,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280002,
-				tcgplayer: 89725
+				tcgplayer: 89725,
+				cardtrader: 118171
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280002,
-				tcgplayer: 89725
+				tcgplayer: 89725,
+				cardtrader: 118171
 			}
 		},
 	],

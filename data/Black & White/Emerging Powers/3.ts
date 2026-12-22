@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Tackle",
 				fr: "Charge",
-				de: "Tackle"
+				de: "Tackle",
+				it: "Azione",
+				es: "Placaje"
 			},
 
 			damage: 10,
@@ -49,7 +51,9 @@ const card: Card = {
 			name: {
 				en: "String Shot",
 				fr: "Sécrétion",
-				de: "Fadenschuss"
+				de: "Fadenschuss",
+				it: "Millebave",
+				es: "Disparo Demora"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
@@ -79,14 +83,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279968,
-				tcgplayer: 89089
+				tcgplayer: 89089,
+				cardtrader: 118102
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279968,
-				tcgplayer: 89089
+				tcgplayer: 89089,
+				cardtrader: 118102
 			}
 		},
 	],

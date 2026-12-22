@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Peck",
 				fr: "Picpic",
-				de: "Schnabel"
+				de: "Schnabel",
+				it: "Beccata",
+				es: "Picotazo"
 			},
 
 			damage: 10,
@@ -50,7 +52,9 @@ const card: Card = {
 			name: {
 				en: "Claw",
 				fr: "Ergots",
-				de: "Klaue"
+				de: "Klaue",
+				it: "Artiglio",
+				es: "Garra"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
@@ -88,14 +92,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280052,
-				tcgplayer: 88842
+				tcgplayer: 88842,
+				cardtrader: 118274
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280052,
-				tcgplayer: 88842
+				tcgplayer: 88842,
+				cardtrader: 118274
 			}
 		},
 	],

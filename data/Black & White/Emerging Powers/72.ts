@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Ferroseed",
 		fr: "Grindur",
-		de: "Kastadur"
+		de: "Kastadur",
+		it: "Ferroseed",
+		es: "Ferroseed"
 	},
 
 	stage: "Stage1",
@@ -42,14 +44,16 @@ const card: Card = {
 			name: {
 				en: "Steel Feelers",
 				fr: "Tentacules d'Acier",
-				de: "Stahlfühler"
+				de: "Stahlfühler",
+				it: "Ferracoli",
+				es: "Tentáculos de Acero"
 			},
 			effect: {
 				en: "Flip 3 coins. This attack does 30 damage times the number of heads.",
 				fr: "Lancez 3 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf 3 Münzen. Dieser Angriff fügt 30 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 30,
+			damage: "30×",
 
 		},
 		{
@@ -61,7 +65,9 @@ const card: Card = {
 			name: {
 				en: "Gyro Ball",
 				fr: "Gyroballe",
-				de: "Gyroball"
+				de: "Gyroball",
+				it: "Vortexpalla",
+				es: "Giro Bola"
 			},
 			effect: {
 				en: "Switch this Pokémon with 1 of your Benched Pokémon. Then, your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon.",
@@ -99,14 +105,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280037,
-				tcgplayer: 85428
+				tcgplayer: 85428,
+				cardtrader: 118243
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280037,
-				tcgplayer: 85428
+				tcgplayer: 85428,
+				cardtrader: 118243
 			}
 		},
 	],

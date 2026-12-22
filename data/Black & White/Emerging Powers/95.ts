@@ -5,7 +5,7 @@ const card: Card = {
 	name: {
 		en: "Pokémon Catcher",
 		fr: "Attrape-Pokémon",
-		es: "CapturaPokémon",
+		es: "Capturapokémon",
 		it: "Acchiappa-Pokémon",
 		pt: "Pegador de Pokémon",
 		de: "Pokémon-Fänger"
@@ -32,7 +32,8 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280060,
-				tcgplayer: 88209
+				tcgplayer: 88209,
+				cardtrader: 118290
 			}
 		},
 		{
@@ -46,7 +47,8 @@ const card: Card = {
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280060,
-				tcgplayer: 88209
+				tcgplayer: 88209,
+				cardtrader: 118290
 			}
 		},
 	],

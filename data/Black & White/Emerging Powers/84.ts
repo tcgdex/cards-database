@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Last Resort",
 				fr: "Dernierecour",
-				de: "Zuflucht"
+				de: "Zuflucht",
+				it: "Ultimascelta",
+				es: "Última Baza"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
@@ -67,14 +69,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280049,
-				tcgplayer: 87474
+				tcgplayer: 87474,
+				cardtrader: 118268
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280049,
-				tcgplayer: 87474
+				tcgplayer: 87474,
+				cardtrader: 118268
 			}
 		},
 	],

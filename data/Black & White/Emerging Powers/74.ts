@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Spinning Attack",
 				fr: "Attaque Tournante",
-				de: "Rundumangriff"
+				de: "Rundumangriff",
+				it: "Attacco Rotante",
+				es: "Ataque Giratorio"
 			},
 
 			damage: 10,
@@ -51,14 +53,16 @@ const card: Card = {
 			name: {
 				en: "Gear Grind",
 				fr: "Lancécrou",
-				de: "Klikkdiskus"
+				de: "Klikkdiskus",
+				it: "Ingracolpo",
+				es: "Rueda Doble"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 30 damage times the number of heads.",
 				fr: "Lancez 2 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf 2 Münzen. Dieser Angriff fügt 30 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 30,
+			damage: "30×",
 
 		},
 	],
@@ -89,14 +93,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280039,
-				tcgplayer: 86481
+				tcgplayer: 86481,
+				cardtrader: 118247
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280039,
-				tcgplayer: 86481
+				tcgplayer: 86481,
+				cardtrader: 118247
 			}
 		},
 	],

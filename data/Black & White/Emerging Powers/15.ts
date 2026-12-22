@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Tackle",
 				fr: "Charge",
-				de: "Tackle"
+				de: "Tackle",
+				it: "Azione",
+				es: "Placaje"
 			},
 
 			damage: 10,
@@ -50,7 +52,9 @@ const card: Card = {
 			name: {
 				en: "Wild Kick",
 				fr: "Coup Déchaîné",
-				de: "Stürmischer Kick"
+				de: "Stürmischer Kick",
+				it: "Calcio Selvaggio",
+				es: "Patada Salvaje"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
@@ -88,14 +92,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279980,
-				tcgplayer: 84725
+				tcgplayer: 84725,
+				cardtrader: 118127
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279980,
-				tcgplayer: 84725
+				tcgplayer: 84725,
+				cardtrader: 118127
 			}
 		},
 	],

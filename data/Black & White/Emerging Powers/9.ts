@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Absorb",
 				fr: "Vol-Vie",
-				de: "Absorber"
+				de: "Absorber",
+				it: "Assorbimento",
+				es: "Absorber"
 			},
 			effect: {
 				en: "Heal 10 damage from this Pokémon.",
@@ -74,14 +76,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279974,
-				tcgplayer: 84445
+				tcgplayer: 84445,
+				cardtrader: 118115
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279974,
-				tcgplayer: 84445
+				tcgplayer: 84445,
+				cardtrader: 118115
 			}
 		},
 	],
