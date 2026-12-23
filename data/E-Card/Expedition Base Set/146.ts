@@ -27,6 +27,7 @@ const card: Card = {
 			thirdParty: {
 				cardmarket: 275021,
 				tcgplayer: 88238,
+				cardtrader: 118838,
 			},
 		},
 		{
@@ -34,6 +35,7 @@ const card: Card = {
 			thirdParty: {
 				cardmarket: 275021,
 				tcgplayer: 88238,
+				cardtrader: 118838,
 			},
 		},
 	],

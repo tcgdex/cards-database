@@ -82,14 +82,16 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 86960,
-				cardmarket: 274891
+				cardmarket: 274891,
+				cardtrader: 118578
 			},
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				tcgplayer: 86960,
-				cardmarket: 274891
+				cardmarket: 274891,
+				cardtrader: 118578
 			},
 		},
 	],
