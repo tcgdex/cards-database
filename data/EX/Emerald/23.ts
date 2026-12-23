@@ -46,15 +46,11 @@ const card: Card = {
 				fr: "Si le Pokémon Défenseur est un Pokémon-ex, cette attaque inflige 20 dégâts plus 30 dégâts supplémentaires.",
 				de: "If the Defending Pokémon is Pokémon-ex, this attack does 20 plus 30 more damage."
 			},
-			damage: "20+",
+			damage: 20,
 
 		},
 		{
-			cost: [
-				"Fire",
-				"Fire",
-				"Colorless",
-			],
+			cost: ["Fire", "Colorless", "Colorless"],
 			name: {
 				en: "Super Singe",
 				fr: "Ça sent le roussi !",
@@ -90,7 +86,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84090,
-				cardmarket: 276534
+				cardmarket: 276534,
+				cardtrader: 115783
 			},
 		},
 		{
@@ -98,7 +95,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 84090,
-				cardmarket: 276534
+				cardmarket: 276534,
+				cardtrader: 115783
 			},
 		}
 	],

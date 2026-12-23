@@ -40,7 +40,7 @@ const card: Card = {
 				fr: "Si le Pokémon Défenseur est un Pokémon-ex, cette attaque inflige 10 dégâts plus 20 dégâts supplémentaires.",
 				de: "If the Defending Pokémon is Pokémon-ex, this attack does 10 damage plus 20 more damage."
 			},
-			damage: "10+",
+			damage: 10,
 
 		},
 		{
@@ -58,7 +58,7 @@ const card: Card = {
 				fr: "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts plus 10 dégâts supplémentaires.",
 				de: "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
 			},
-			damage: "20+",
+			damage: 20,
 
 		},
 	],
@@ -83,7 +83,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90703,
-				cardmarket: 276532
+				cardmarket: 276532,
+				cardtrader: 115779
 			},
 		},
 		{
@@ -91,7 +92,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 90703,
-				cardmarket: 276532
+				cardmarket: 276532,
+				cardtrader: 115779
 			},
 		}
 	],

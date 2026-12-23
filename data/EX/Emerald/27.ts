@@ -85,7 +85,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85154,
-				cardmarket: 276538
+				cardmarket: 276538,
+				cardtrader: 115791
 			},
 		},
 		{
@@ -93,7 +94,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 85154,
-				cardmarket: 276538
+				cardmarket: 276538,
+				cardtrader: 115791
 			},
 		}
 	],

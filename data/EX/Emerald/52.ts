@@ -41,6 +41,7 @@ const card: Card = {
 				fr: "Choisissez 1 des Pokémon de votre adversaire. Cette attaque lui inflige 20 dégâts. Les dégâts de cette attaque ne sont pas affectés par la Faiblesse ou la Résistance.",
 				de: "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. This attack's damage isn't affected by Weakness or Resistance."
 			},
+			damage: 0,
 
 		},
 	],
@@ -65,7 +66,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86639,
-				cardmarket: 276563
+				cardmarket: 276563,
+				cardtrader: 115841
 			},
 		},
 		{
@@ -73,7 +75,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 86639,
-				cardmarket: 276563
+				cardmarket: 276563,
+				cardtrader: 115841
 			},
 		}
 	],

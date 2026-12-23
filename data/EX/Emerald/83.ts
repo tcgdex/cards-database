@@ -30,7 +30,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88590,
-				cardmarket: 276594
+				cardmarket: 276594,
+				cardtrader: 115903
 			},
 		},
 		{
@@ -38,7 +39,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 88590,
-				cardmarket: 276594
+				cardmarket: 276594,
+				cardtrader: 115903
 			},
 		},
 		{
@@ -54,7 +56,8 @@ const card: Card = {
 			stamp: ["michael-gonzalez"],
 			thirdParty: {
 				tcgplayer: 88590,
-				cardmarket: 871572
+				cardmarket: 871572,
+				cardtrader: 115903
 			},
 		},
 		{
