@@ -56,7 +56,7 @@ const card: Card = {
 		},
 		{
 			type: "normal",
-			stamp: ['ross-cawthorn'],
+			stamp: ['ross-cawthon'],
 			thirdParty: {
 				cardmarket: 868206,
 			}
