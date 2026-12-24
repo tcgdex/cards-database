@@ -60,6 +60,10 @@ const card: Card = {
 	description: {
 		en: "It is very intelligent and calm. Being exposed to lots of sunlight makes its movements swifter.",
 	},
+
+	thirdParty: {
+		cardmarket: 279925
+	},
 }
 
 export default card

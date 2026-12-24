@@ -76,6 +76,10 @@ const card: Card = {
 	description: {
 		en: "Each has the ability to fool a large group of people simultaneously. They protect their lair with illusory scenery.",
 	},
+
+	thirdParty: {
+		cardmarket: 279928
+	},
 }
 
 export default card

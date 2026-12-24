@@ -78,6 +78,10 @@ const card: Card = {
 	description: {
 		en: "It basically does not fight. With cells similar to those of plants, it can perform photosynthesis.",
 	},
+
+	thirdParty: {
+		cardmarket: 279896
+	},
 }
 
 export default card

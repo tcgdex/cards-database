@@ -71,6 +71,10 @@ const card: Card = {
 	description: {
 		en: "Its fur is so sensitive, it can sense minute shifts in the air and predict the weather.",
 	},
+
+	thirdParty: {
+		cardmarket: 279883
+	},
 }
 
 export default card

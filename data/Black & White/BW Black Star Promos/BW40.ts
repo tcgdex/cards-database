@@ -71,6 +71,16 @@ const card: Card = {
 	description: {
 		en: "A sea of fire engulfs the surroundings of their battles, since they use their six wings to scatter their ember scales.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			stamp: ["set-logo"],
+			thirdParty: {
+				cardmarket: 279940
+			},
+		}
+	]
 }
 
 export default card
