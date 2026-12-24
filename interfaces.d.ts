@@ -19,25 +19,54 @@ export interface Serie {
 export type VariantType =  'normal' | 'holo' | 'reverse' | 'metal' | 'lenticular'
 export type VariantStamps = '1st-edition' | 'w-promo' | 'pre-release' | 'pokemon-center' | 'set-logo' | 'staff' | 'pikachu-tail'
 	| 'wotc' | 'd-edition-error' | '1st-edition-scratch-error' | "1st-edition-error" | '1st-movie' | '1st-movie-inverted'
-	| 'pokemon-4-ever' | 'pokemon-center-ny' | "winner" | '25th-celebration' | 'chris-fulop' | 'tsuguyoshi-yamato'
-	| 'reed-weichler' | 'kevin-nguyen' | 'professor-program' | 'takashi-yoneda' | 'michael-gonzalez' | 'curran-hill'
-	| 'jeremy-maron' | 'jimmy-ballard' | 'miska-saari' | 'hiroki-yano' | 'jason-klaczynski' | 'liao-fu-guan' | 'state-championships' | 'state-championships'
-	| 'national-championships' | 'gym-challenge' | 'city-championships' | 'jeremy-scharff-kim' | 'destiny-deoxys'
+	| 'pokemon-4-ever' | 'pokemon-center-ny'| '25th-celebration'
+	| 'professor-program'
+	| 'state-championships'
+	| 'national-championships' | 'gym-challenge' | 'city-championships' | 'destiny-deoxys'
 	| 'pokemon-day' | 'regional-championships' | 'international-championships' | 'stadium-challenge' | '10th-anniversary' | 'wizard-world-philadelphia'
-	| 'wizard-world-chicago' | 'comic-con' | 'nintendo-world' | 'gen-con' | 'akira-miyazaki' | 'tom-roos'
-	| 'pokemon-rocks-america' | 'jun-hasebe' | 'origins' | 'games-expo' | 'kraze-club' | 'dylan-lefavour'
-	| 'tristan-robinson' | 'paul-atanassov' | 'david-cohen' | 'tsubasa-nakamura' | 'worlds-2004' | 'worlds-2005' | 'worlds-2007' | 'finalist'
-	| 'quarter-finalist' | 'semi-finalist' | 'top-sixteen' | 'top-thirty-two' | 'worlds-2008' | 'worlds-2009'
-	| 'countdown-calendar' | 'michael-pramawat' | 'distributor-meeting' | 'mychael-bryan' | "stephen-silvestro"
-	| 'yuka-furusawa' | 'jason-martinez' | 'yuta-komatsuda' | 'origins-2008' | 'platinum' | 'worlds-2010'
-	| 'ross-cawthorn' | 'gustavo-wada' | 'christopher-kan' | 'player-rewards-program' | 'igor-costa'
-	| 'zachary-bokhari' | 'shuto-itagaki' | 'snowflake' | 'trick-or-trade' | 'horizons' | 'gamestop' | 'eb-games'
-	| 'illustration-contest-2022' | 'illustration-contest-2024' | 'worlds-2025' | 'top-eight' | "champion" | "poke-ball-league" | "great-ball-league" | "master-ball-league" | "ultra-ball-league" | "judge" | "asia-promo"
+	| 'wizard-world-chicago' | 'comic-con' | 'nintendo-world' | 'gen-con'
+	| 'pokemon-rocks-america' | 'origins' | 'games-expo' | 'kraze-club'
+	| 'countdown-calendar' | 'distributor-meeting'
+	| 'origins-2008' | 'platinum'
+	| 'player-rewards-program'
+	| 'snowflake' | 'trick-or-trade' | 'horizons' | 'gamestop' | 'eb-games'
+	| 'illustration-contest-2022' | 'illustration-contest-2024' | "poke-ball-league" | "great-ball-league" | "master-ball-league" | "ultra-ball-league" | "judge" | "asia-promo"
 	| "international-championship-europe" | "international-championship-latin-america" | "international-championship-north-america" | 'ace-trainer' | 'game-on'
 	| 'pikachu' | 'bulbasaur' | 'squirtle' | 'charmander' | 'pokeball' | '30th-pokeday' | 'mcdonalds' | 'pokemon-together' | 'rain-city' | 'tournament-collection' | 'fossil-museum'
-	| 'worlds-2024' | 'worlds-2023' | 'worlds-2022' | 'asia-2023-24' | 'thank-you' | 'jr-stamp-rally' | 'grey-star' | 'pop-tournament' | 'chase-moloney' | 'chicago-2009' | 'scrye' | 'inquest-gamer'
-	| 'jesse-parker' | 'gabriel-fernandez' | 'sakuya-ota' | 'shao-tong-yen' | 'poketour-99'  
-	| 'jose-cruz-galindo-resendiz' | '30th-anniversary' | '4th-place' | '3rd-place' | '2nd-place' | '1st-place' | 'toys-r-us' | 'build-a-bear'
+	| 'asia-2023-24' | 'thank-you' | 'jr-stamp-rally' | 'grey-star' | 'pop-tournament' | 'chicago-2009' | 'scrye' | 'inquest-gamer'
+	| 'poketour-99'  
+	| '30th-anniversary' | 'toys-r-us' | 'build-a-bear'
+	// placement cards
+	| 'top-eight' | '4th-place' | '3rd-place' | '2nd-place' | '1st-place' | 'winner'
+	// worlds-style placements
+	| 'top-thirty-two'| 'top-sixteen' | 'quarter-finalist' | 'semi-finalist' | 'finalist' | 'champion'
+	// '00s worlds
+	| 'worlds-2004' | 'worlds-2005' | 'worlds-2006' | 'worlds-2007' | 'worlds-2008' | 'worlds-2009'
+	// '10s worlds
+	| 'worlds-2010' | 'worlds-2011' | 'worlds-2012' | 'worlds-2013' | 'worlds-2014' | 'worlds-2015' | 'worlds-2016' | 'worlds-2017'| 'worlds-2018' | 'worlds-2019' 
+	// '20s worlds
+	| 'worlds-2022' | 'worlds-2023' | 'worlds-2024' | 'worlds-2025' | 'worlds-2026'
+	// worlds deck player signatures
+	| 'chris-fulop' | 'kevin-nguyen' | 'reed-weichler' | 'tsuguyoshi-yamato' // 2004
+	| 'curran-hill' | 'jeremy-maron' | 'michael-gonzalez' | 'takashi-yoneda' // 2005
+	| 'hiroki-yano' | 'jason-klaczynski' | 'jimmy-ballard' | 'miska-saari' // 2006
+	| 'akira-miyazaki' | 'jeremy-scharff-kim' | 'jun-hasebe' | 'tom-roos' // 2007
+	| 'dylan-lefavour' | 'paul-atanassov' | 'tristan-robinson' // 2008 + jason-klaczynski
+	| 'david-cohen' | 'jason-martinez' | 'stephen-silvestro' | 'tsubasa-nakamura' // 2009
+	| 'michael-pramawat' | 'mychael-bryan' | 'yuka-furusawa' | 'yuta-komatsuda' // 2010
+	| 'christopher-kan' | 'gustavo-wada' | 'ross-cawthon' // 2011 + david-cohen
+	| 'chase-moloney' | 'igor-costa' | 'shuto-itagaki' | 'zachary-bokhari' // 2012
+	| 'clement-lamberton' | 'yugo-sato' | 'ian-whiton' // 2013 + jason-klaczynski
+	| 'andrew-estrada' | 'michikazu-tsuda' | 'trent-orndorff' | 'haruto-kobayashi' // 2014
+	| 'patrick-martinez' | 'jacob-van-wagner' | 'rowan-stavenow' | 'alejandro-ng-guzman' // 2015
+	| 'shunto-sadahiro' | 'jesper-eriksen' | 'cody-walinski' | 'shintaro-ito' // 2016
+	| 'naoto-suzuki' | 'diego-cassiraga' | 'kabu-fukase' // 2017 + zachary-bokhari
+	| 'pedro-eugenio-torres' | 'magnus-pedersen' | 'naohito-inoue' | 'robin-schulz' // 2018
+	| 'henry-brand' | 'haruki-miyamoto' | 'kaya-lichtleitner' // 2019 + shintaro-ito
+	| 'andre-chiasson' | 'ondrej-skubal' | 'sebastian-lashmet' | 'rikuto-ohashi' // 2022
+	| 'gabriel-fernandez' | 'tord-reklev' | 'vance-kelley' | 'shao-tong-yen' // 2023
+	| 'jesse-parker' | 'sakuya-ota' | 'fernando-cifuentes' | 'evan-pavelski' // 2024
+	| 'jose-cruz-galindo-resendiz' | 'liao-fu-guan' | 'riley-mckay' | 'yuya-okita' // 2025
 
 export interface variant_detailed {
 	/**
