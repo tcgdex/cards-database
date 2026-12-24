@@ -60,6 +60,10 @@ const card: Card = {
 	description: {
 		en: "It shares the leaf on its head with weary-looking Pokémon. These leaves are known to relieve stress.",
 	},
+
+	thirdParty: {
+		cardmarket: 279915
+	},
 }
 
 export default card

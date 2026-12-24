@@ -67,6 +67,10 @@ const card: Card = {
 	description: {
 		en: "It uses its strong psychic power to squeeze its opponent's brain, causing unendurable headaches.",
 	},
+
+	thirdParty: {
+		cardmarket: 279877
+	},
 }
 
 export default card

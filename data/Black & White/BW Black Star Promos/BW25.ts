@@ -72,6 +72,10 @@ const card: Card = {
 	description: {
 		en: "It immediately headbutts anyone that makes eye contact with it. Its skull is massively thick.",
 	},
+
+	thirdParty: {
+		cardmarket: 279948
+	},
 }
 
 export default card

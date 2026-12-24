@@ -69,6 +69,10 @@ const card: Card = {
 	description: {
 		en: "This Pokémon came to the defense of Pokémon that had lost their homes in a war among humans.",
 	},
+
+	thirdParty: {
+		cardmarket: 279881
+	},
 }
 
 export default card

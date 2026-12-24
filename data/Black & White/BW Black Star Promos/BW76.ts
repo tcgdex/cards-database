@@ -74,6 +74,10 @@ const card: Card = {
 	description: {
 		en: "It is known to drift on winds if it is bloated to bursting with stored electricity.",
 	},
+
+	thirdParty: {
+		cardmarket: 279897
+	},
 }
 
 export default card

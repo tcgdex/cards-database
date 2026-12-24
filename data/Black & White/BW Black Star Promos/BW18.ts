@@ -55,6 +55,10 @@ const card: Card = {
 	description: {
 		en: "When its internal fire is burning, it cannot calm down and it runs around. When the fire diminishes, it falls asleep.",
 	},
+
+	thirdParty: {
+		cardmarket: 279918
+	},
 }
 
 export default card

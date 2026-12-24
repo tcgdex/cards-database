@@ -73,6 +73,10 @@ const card: Card = {
 	description: {
 		en: "This legendary Pokémon battled against humans to protect Pokémon. Its personality is calm and composed.",
 	},
+
+	thirdParty: {
+		cardmarket: 279882
+	},
 }
 
 export default card

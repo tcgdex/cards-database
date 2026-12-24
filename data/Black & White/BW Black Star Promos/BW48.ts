@@ -68,6 +68,16 @@ const card: Card = {
 	description: {
 		en: "If it bonds with a person, it will gently envelop the friend with its soft wings, then hum.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			stamp: ["set-logo"],
+			thirdParty: {
+				cardmarket: 279870
+			},
+		}
+	]
 }
 
 export default card
