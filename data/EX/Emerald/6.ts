@@ -80,7 +80,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 86547,
-				cardmarket: 276517
+				cardmarket: 276517,
+				cardtrader: 115749
 			},
 		},
 		{
@@ -88,8 +89,17 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 86547,
-				cardmarket: 276517
+				cardmarket: 276517,
+				cardtrader: 115749
 			},
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 276517,
+				tcgplayer: 86547,
+				cardtrader: 115749
+			}
 		}
 	],
 }

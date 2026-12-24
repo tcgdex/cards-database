@@ -27,7 +27,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			cost: ["Fighting", "Colorless", "Colorless"],
+			cost: ["Fighting", "Colorless"],
 			name: {
 				en: "Slash",
 				fr: "Tranche",
@@ -54,7 +54,7 @@ const card: Card = {
 				fr: "Chaque joueur défausse la carte du dessus de son deck. Cette attaque inflige 40 dégâts plus 10 dégâts supplémentaires pour chaque carte Énergie défaussée de cette façon.",
 				de: "Each Player discards the top card of his or her deck. This attack does 40 damage plus 10 more for each energie discarded in this way."
 			},
-			damage: "40+",
+			damage: 40,
 
 		},
 	],
@@ -79,7 +79,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85923,
-				cardmarket: 276525
+				cardmarket: 276525,
+				cardtrader: 115765
 			},
 		},
 		{
@@ -87,7 +88,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 85923,
-				cardmarket: 276525
+				cardmarket: 276525,
+				cardtrader: 115765
 			},
 		}
 	],

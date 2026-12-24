@@ -48,7 +48,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			cost: ["Grass", "Colorless", "Colorless", "Colorless"],
+			cost: ["Grass"],
 
 			name: {
 				en: "Razor Leaf",
@@ -56,7 +56,7 @@ const card: Card = {
 				de: "Swift"
 			},
 
-			damage: 60,
+			damage: 30,
 
 			effect: {
 				de: "This attack isn´t affected by Weakness,Resistance,Pokepowers,Pokebodys,or any other effects on the defending Pokémon."
@@ -78,7 +78,7 @@ const card: Card = {
 				en: "This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon.",
 				fr: "Les dégâts de cette attaque ne sont pas affectés par la Faiblesse, la Résistance, les Poké-Powers, les Poké-Bodies ou tout autre effet sur le Pokémon Défenseur."
 			},
-			damage: 30,
+			damage: 60,
 
 		},
 	],
@@ -110,7 +110,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 97730,
-				cardmarket: 276521
+				cardmarket: 276521,
+				cardtrader: 115757
 			},
 		},
 		{
@@ -118,7 +119,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 97730,
-				cardmarket: 276521
+				cardmarket: 276521,
+				cardtrader: 115757
 			},
 		},
 		{

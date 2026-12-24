@@ -80,7 +80,7 @@ const card: Card = {
 				fr: "Si le Pokémon Défenseur possède déjà des marqueurs de dégât, cette attaque inflige 50 dégâts plus 20 dégâts supplémentaires.",
 				de: "If the Defending Pokémon already has any damage counters on it, this attack does 50 damage plus 20 more damage"
 			},
-			damage: "50+",
+			damage: 50,
 
 		},
 	],
@@ -94,6 +94,7 @@ const card: Card = {
 
 	
 	retreat: 1,
+	stage: "Stage1",
 
 	thirdParty: {
 		tcgplayer: 84084,
@@ -105,8 +106,17 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 84084,
-				cardmarket: 276602
+				cardmarket: 276602,
+				cardtrader: 115918
 			},
+		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 276602,
+				tcgplayer: 84084,
+				cardtrader: 115918
+			}
 		},
 	],
 }

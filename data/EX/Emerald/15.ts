@@ -58,7 +58,7 @@ const card: Card = {
 				fr: "Inflige 40 dégâts plus 10 dégâts supplémentaires pour chaque Énergie  attachée à Kyogre qui n'a pas été utilisée pour payer le coût en Énergie de cette attaque. Vous ne pouvez pas ajouter plus de 20 dégâts de cette façon.",
 				de: "Does 40 damage plus 10 more damage for each @water Energy attached to Kyogre but not used pay for this attack's Energy cost. You can't add more than 20 damage in this way."
 			},
-			damage: "40+",
+			damage: 40,
 
 		},
 	],
@@ -83,7 +83,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 86548,
-				cardmarket: 276526
+				cardmarket: 276526,
+				cardtrader: 115767
 			},
 		},
 		{
@@ -91,7 +92,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 86548,
-				cardmarket: 276526
+				cardmarket: 276526,
+				cardtrader: 115767
 			},
 		}
 	],

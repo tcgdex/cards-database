@@ -63,7 +63,7 @@ const card: Card = {
 				fr: "Si le Pokémon Défenseur est un Pokémon Évolué, cette attaque inflige 40 dégâts plus 20 dégâts supplémentaires.",
 				de: "If the Defending Pokémon an evolved Pokémon,this attack does 40 damage plus 20 more damage."
 			},
-			damage: "40+",
+			damage: 40,
 
 		},
 	],
@@ -88,7 +88,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85753,
-				cardmarket: 276524
+				cardmarket: 276524,
+				cardtrader: 115763
 			},
 		},
 		{
@@ -96,7 +97,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 85753,
-				cardmarket: 276524
+				cardmarket: 276524,
+				cardtrader: 115763
 			},
 		}
 	],

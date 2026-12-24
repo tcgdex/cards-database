@@ -43,10 +43,7 @@ const card: Card = {
 
 		},
 		{
-			cost: [
-				"Lightning",
-				"Colorless",
-			],
+			cost: ["Grass", "Colorless"],
 			name: {
 				en: "Double-edge",
 				fr: "Damoclès",
@@ -82,7 +79,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90397,
-				cardmarket: 276553
+				cardmarket: 276553,
+				cardtrader: 115821
 			},
 		},
 		{
@@ -90,7 +88,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 90397,
-				cardmarket: 276553
+				cardmarket: 276553,
+				cardtrader: 115821
 			},
 		}
 	],

@@ -44,7 +44,8 @@ const card: Card = {
 				en: "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
 				fr: "Choisissez 1 des Pokémon de votre adversaire. Cette attaque lui inflige 10 dégâts. (Vous ne pouvez pas appliquer la Faiblesse et la Résistance aux Pokémon de Banc.)",
 				de: "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
-			}
+			},
+			damage: 10
 
 		},
 		{
@@ -83,7 +84,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85967,
-				cardmarket: 276541
+				cardmarket: 276541,
+				cardtrader: 115797
 			},
 		},
 		{
@@ -91,7 +93,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 85967,
-				cardmarket: 276541
+				cardmarket: 276541,
+				cardtrader: 115797
 			},
 		}
 	],

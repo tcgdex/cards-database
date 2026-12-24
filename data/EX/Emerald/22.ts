@@ -45,7 +45,7 @@ const card: Card = {
 				fr: "Inflige 10 dégâts plus 10 dégâts supplémentaires pour chaque Énergie attachée à Chapignon.",
 				de: "Does 10 damage plus 10 more damage for each Energy attached to Breloom"
 			},
-			damage: "10+",
+			damage: 10,
 
 		},
 		{
@@ -89,7 +89,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 83956,
-				cardmarket: 276533
+				cardmarket: 276533,
+				cardtrader: 115781
 			},
 		},
 		{
@@ -97,7 +98,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 83956,
-				cardmarket: 276533
+				cardmarket: 276533,
+				cardtrader: 115781
 			},
 		}
 	],

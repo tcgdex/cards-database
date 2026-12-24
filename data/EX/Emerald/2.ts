@@ -3,7 +3,7 @@ import Set from '../Emerald'
 
 const card: Card = {
 	name: {
-		en: "Deoxys",
+		en: "Deoxys [Speed Forme]",
 		fr: "Deoxys",
 		de: "Deoxys"
 	},
@@ -82,7 +82,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 84766,
-				cardmarket: 276513
+				cardmarket: 276513,
+				cardtrader: 115741
 			},
 		},
 		{
@@ -90,8 +91,17 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 84766,
-				cardmarket: 276513
+				cardmarket: 276513,
+				cardtrader: 115741
 			},
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 276513,
+				tcgplayer: 84766,
+				cardtrader: 115741
+			}
 		}
 	],
 }

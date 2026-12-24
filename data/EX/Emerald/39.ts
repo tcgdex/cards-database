@@ -27,9 +27,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			cost: [
-				"Colorless",
-			],
+			cost: ["Lightning", "Colorless"],
 			name: {
 				en: "Collect",
 				fr: "Collectionner",
@@ -40,6 +38,7 @@ const card: Card = {
 				fr: "Piochez une carte.",
 				de: "Draw a card."
 			},
+			damage: 0,
 
 		},
 		{
@@ -89,7 +88,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88165,
-				cardmarket: 276550
+				cardmarket: 276550,
+				cardtrader: 115815
 			},
 		},
 		{
@@ -97,7 +97,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 88165,
-				cardmarket: 276550
+				cardmarket: 276550,
+				cardtrader: 115815
 			},
 		}
 	],

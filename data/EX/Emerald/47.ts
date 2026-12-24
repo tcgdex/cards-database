@@ -40,7 +40,7 @@ const card: Card = {
 				fr: "Lancez 2 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de faces.",
 				de: "Flip 2 coins. This attack does 10 damage times the number of heads."
 			},
-			damage: "10x",
+			damage: 10,
 
 		},
 	],
@@ -72,7 +72,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 85134,
-				cardmarket: 276558
+				cardmarket: 276558,
+				cardtrader: 115831
 			},
 		},
 		{
@@ -80,7 +81,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 85134,
-				cardmarket: 276558
+				cardmarket: 276558,
+				cardtrader: 115831
 			},
 		}
 	],
