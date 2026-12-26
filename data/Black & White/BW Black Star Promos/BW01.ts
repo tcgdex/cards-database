@@ -60,6 +60,25 @@ const card: Card = {
 	description: {
 		en: "It is very intelligent and calm. Being exposed to lots of sunlight makes its movements swifter.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279925,
+				tcgplayer: 89377
+			},
+		},
+		{
+			type: "normal",
+			size: "jumbo",
+			stamp: ["25th-celebration"],
+			thirdParty: {
+				cardmarket: 547296,
+				tcgplayer: 231467
+			},
+		},
+	],
 }
 
 export default card

@@ -55,6 +55,16 @@ const card: Card = {
 	description: {
 		en: "It faces strong opponents with great courage. But, when at a disadvantage in a fight, this intelligent Pokémon flees.",
 	},
+
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 279879,
+				tcgplayer: 86801
+			},
+		},
+	],
 }
 
 export default card

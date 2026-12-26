@@ -78,6 +78,24 @@ const card: Card = {
 	description: {
 		en: "To protect itself, it afflicts those around it with nightmares. However, it means no harm.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279901,
+				tcgplayer: 84703
+			},
+		},
+		{
+			type: "normal",
+			size: "jumbo",
+			thirdParty: {
+				cardmarket: 363655,
+				tcgplayer: 211425
+			},
+		},
+	],
 }
 
 export default card

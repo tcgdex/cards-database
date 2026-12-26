@@ -20,6 +20,103 @@ const card: Card = {
 	},
 	trainerType: "Stadium",
 
+	variants: [
+		{
+			type: "normal",
+			stamp: ["worlds-2012"],
+			thirdParty: {
+				cardmarket: 279875,
+				tcgplayer: 90049
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "champion"],
+			thirdParty: {
+				cardmarket: 279875
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "top-thirty-two"],
+			thirdParty: {
+				cardmarket: 279875,
+				tcgplayer: 96875
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "top-sixteen"],
+			thirdParty: {
+				cardmarket: 279875,
+				tcgplayer: 96876
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "quarter-finalist"],
+			thirdParty: {
+				cardmarket: 279875,
+				tcgplayer: 96877
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "semi-finalist"],
+			thirdParty: {
+				cardmarket: 279875,
+				tcgplayer: 96878
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "finalist"],
+			thirdParty: {
+				cardmarket: 279875,
+				tcgplayer: 96879
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "staff"],
+			thirdParty: {
+				cardmarket: 279875,
+				tcgplayer: 96880
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "trent-orndorff"],
+			thirdParty: {
+				cardmarket: 867505,
+				tcgplayer: 481005
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "haruto-kobayashi"],
+			thirdParty: {
+				cardmarket: 867504,
+				tcgplayer: 481004
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "clement-lamberton"],
+			thirdParty: {
+				cardmarket: 867840,
+				tcgplayer: 480755
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2012", "ian-whiton"],
+			thirdParty: {
+				cardmarket: 867882,
+				tcgplayer: 480754
+			},
+		},
+	],
 }
 
 export default card

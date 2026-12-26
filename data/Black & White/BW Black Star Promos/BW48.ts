@@ -68,6 +68,25 @@ const card: Card = {
 	description: {
 		en: "If it bonds with a person, it will gently envelop the friend with its soft wings, then hum.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			stamp: ["pre-release"],
+			thirdParty: {
+				cardmarket: 279870,
+				tcgplayer: 83520
+			},
+		},
+		{
+			type: "holo",
+			stamp: ["pre-release", "staff"],
+			thirdParty: {
+				cardmarket: 279870,
+				tcgplayer: 96566
+			},
+		},
+	],
 }
 
 export default card

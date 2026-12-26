@@ -72,6 +72,16 @@ const card: Card = {
 	description: {
 		en: "This Pokémon appears in legends. It sends flames into the air from its tail, burning up everything around it.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279949,
+				tcgplayer: 88706
+			},
+		},
+	],
 }
 
 export default card

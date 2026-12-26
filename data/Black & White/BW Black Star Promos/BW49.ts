@@ -77,6 +77,16 @@ const card: Card = {
 	description: {
 		en: "Even veteran Trainers face a challenge in getting its beautiful flower to bloom. This Pokémon is popular with celebrities.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279874,
+				tcgplayer: 86795
+			},
+		},
+	],
 }
 
 export default card

@@ -72,6 +72,25 @@ const card: Card = {
 	description: {
 		en: "It immediately headbutts anyone that makes eye contact with it. Its skull is massively thick.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			foil: "cosmos",
+			thirdParty: {
+				cardmarket: 279948,
+				tcgplayer: 88982
+			},
+		},
+		{
+			type: "holo",
+			foil: "cracked-ice",
+			thirdParty: {
+				cardmarket: 279948,
+				tcgplayer: 96882
+			},
+		},
+	],
 }
 
 export default card

@@ -57,6 +57,16 @@ const card: Card = {
 	description: {
 		en: "Each follows its Trainer's orders as best it can, but they sometimes fail to understand complicated commands.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 279932,
+				tcgplayer: 88057
+			},
+		},
+	],
 }
 
 export default card

@@ -54,6 +54,16 @@ const card: Card = {
 	description: {
 		en: "When it wavers its big, round eyes, it begins singing a lullaby that makes everyone drowsy.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 279861,
+				tcgplayer: 86321
+			},
+		},
+	],
 }
 
 export default card

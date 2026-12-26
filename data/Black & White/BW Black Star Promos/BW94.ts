@@ -75,7 +75,8 @@ const card: Card = {
 			type: 'holo',
 			foil: "cosmos",
 			thirdParty: {
-				cardmarket: 279888
+				cardmarket: 279888,
+				tcgplayer: 85095
 			}
 		},
 	],

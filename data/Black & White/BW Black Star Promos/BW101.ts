@@ -72,6 +72,16 @@ const card: Card = {
 	description: {
 		en: "This Pokémon existed 300 million years ago. Team Plasma altered it and attached a cannon to its back.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 279914,
+				tcgplayer: 108421
+			},
+		},
+	],
 }
 
 export default card

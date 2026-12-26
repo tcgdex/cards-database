@@ -74,6 +74,25 @@ const card: Card = {
 	description: {
 		en: "Strong electricity courses through the tips of its sharp claws. A light scratch causes fainting in foes.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			foil: "cosmos",
+			thirdParty: {
+				cardmarket: 279934,
+				tcgplayer: 86945
+			},
+		},
+		{
+			type: "holo",
+			foil: "cracked-ice",
+			thirdParty: {
+				cardmarket: 279934,
+				tcgplayer: 96884
+			},
+		},
+	],
 }
 
 export default card

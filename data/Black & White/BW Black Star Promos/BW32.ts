@@ -67,6 +67,23 @@ const card: Card = {
 	description: {
 		en: "This Pokémon brings victory. It is said that Trainers with Victini always win, regardless of the type of encounter.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279936,
+				tcgplayer: 90346
+			},
+		},
+		{
+			type: "normal",
+			size: "jumbo",
+			thirdParty: {
+				cardmarket: 398039
+			},
+		},
+	],
 }
 
 export default card

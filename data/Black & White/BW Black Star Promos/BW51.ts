@@ -76,6 +76,25 @@ const card: Card = {
 	description: {
 		en: "Having four wings allows it to fly more quickly and quietly so it can sneak up on prey without its noticing.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			stamp: ["pre-release"],
+			thirdParty: {
+				cardmarket: 279880,
+				tcgplayer: 84492
+			},
+		},
+		{
+			type: "holo",
+			stamp: ["pre-release", "staff"],
+			thirdParty: {
+				cardmarket: 279880,
+				tcgplayer: 96573
+			},
+		},
+	],
 }
 
 export default card

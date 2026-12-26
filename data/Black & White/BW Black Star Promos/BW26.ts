@@ -50,6 +50,16 @@ const card: Card = {
 	description: {
 		en: "They mark their territory by leaving gashes in trees with their tusks. If a tusk breaks, a new one grows in quickly.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279953,
+				tcgplayer: 83669
+			},
+		},
+	],
 }
 
 export default card

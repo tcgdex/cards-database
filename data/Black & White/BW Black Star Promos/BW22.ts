@@ -69,6 +69,16 @@ const card: Card = {
 	description: {
 		en: "Part of the armor on its anterior legs becomes a giant sword. Its cry alone is enough to intimidate most enemies.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279946,
+				tcgplayer: 88909
+			},
+		},
+	],
 }
 
 export default card

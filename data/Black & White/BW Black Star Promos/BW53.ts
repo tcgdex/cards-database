@@ -72,6 +72,25 @@ const card: Card = {
 	description: {
 		en: "Known as \"The Desert Spirit,\" this Pokémon hides in the sandstorms it causes by beating its wings.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			stamp: ["pre-release"],
+			thirdParty: {
+				cardmarket: 279878,
+				tcgplayer: 85528
+			},
+		},
+		{
+			type: "holo",
+			stamp: ["pre-release", "staff"],
+			thirdParty: {
+				cardmarket: 279878,
+				tcgplayer: 96574
+			},
+		},
+	],
 }
 
 export default card

@@ -72,6 +72,16 @@ const card: Card = {
 	description: {
 		en: "At dusk, swarms of them are carried aloft on winds. When noticed, they suddenly vanish.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279860,
+				tcgplayer: 84950
+			},
+		},
+	],
 }
 
 export default card

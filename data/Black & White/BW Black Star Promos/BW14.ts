@@ -60,6 +60,16 @@ const card: Card = {
 	description: {
 		en: "It shares the leaf on its head with weary-looking Pokémon. These leaves are known to relieve stress.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 279915,
+				tcgplayer: 87935
+			},
+		},
+	],
 }
 
 export default card

@@ -71,8 +71,24 @@ const card: Card = {
 	],
 	retreat: 1,
 
-
-
+	variants: [
+		{
+			type: "holo",
+			stamp: ["pre-release"],
+			thirdParty: {
+				cardmarket: 279894,
+				tcgplayer: 89979
+			},
+		},
+		{
+			type: "holo",
+			stamp: ["pre-release", "staff"],
+			thirdParty: {
+				cardmarket: 279894,
+				tcgplayer: 97092
+			},
+		},
+	],
 }
 
 export default card

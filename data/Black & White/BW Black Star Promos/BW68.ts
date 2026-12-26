@@ -70,6 +70,16 @@ const card: Card = {
 	description: {
 		en: "Its melodies are sung with a special vocalization method that can control the feelings of those who hear it.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 279864,
+				tcgplayer: 87300
+			},
+		},
+	],
 }
 
 export default card

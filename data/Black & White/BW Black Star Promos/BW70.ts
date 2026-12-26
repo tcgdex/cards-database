@@ -73,6 +73,16 @@ const card: Card = {
 	description: {
 		en: "This Pokémon fought humans in order to protect its friends. Legends about it continue to be passed down.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279863,
+				tcgplayer: 90389
+			},
+		},
+	],
 }
 
 export default card

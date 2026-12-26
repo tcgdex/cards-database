@@ -23,6 +23,7 @@ export type VariantStamps = '1st-edition' | 'w-promo' | 'pre-release' | 'pokemon
 	| 'professor-program'
 	| 'state-championships'
 	| 'national-championships' | 'gym-challenge' | 'city-championships' | 'destiny-deoxys'
+	| 'battle-road-autumn-2011' | 'battle-road-spring-2012' | 'battle-road-autumn-2012' | 'battle-road-spring-2013'
 	| 'pokemon-day' | 'regional-championships' | 'international-championships' | 'stadium-challenge' | '10th-anniversary' | 'wizard-world-philadelphia'
 	| 'wizard-world-chicago' | 'comic-con' | 'nintendo-world' | 'gen-con'
 	| 'pokemon-rocks-america' | 'origins' | 'games-expo' | 'kraze-club'
