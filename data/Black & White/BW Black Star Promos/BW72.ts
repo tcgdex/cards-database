@@ -73,6 +73,16 @@ const card: Card = {
 	description: {
 		en: "This legendary Pokémon battled against humans to protect Pokémon. Its personality is calm and composed.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279882,
+				tcgplayer: 84379
+			},
+		},
+	],
 }
 
 export default card

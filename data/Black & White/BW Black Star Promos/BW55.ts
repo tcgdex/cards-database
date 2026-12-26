@@ -67,6 +67,16 @@ const card: Card = {
 	description: {
 		en: "It uses its strong psychic power to squeeze its opponent's brain, causing unendurable headaches.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 279877,
+				tcgplayer: 85178
+			},
+		},
+	],
 }
 
 export default card

@@ -55,6 +55,16 @@ const card: Card = {
 	description: {
 		en: "When its internal fire is burning, it cannot calm down and it runs around. When the fire diminishes, it falls asleep.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279918,
+				tcgplayer: 84720
+			},
+		},
+	],
 }
 
 export default card

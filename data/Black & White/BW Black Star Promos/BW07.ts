@@ -69,6 +69,16 @@ const card: Card = {
 	description: {
 		en: "It can deftly dodge its foe's attacks while shooting fireballs from its nose. It roasts berries before it eats them.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279930,
+				tcgplayer: 89883
+			},
+		},
+	],
 }
 
 export default card

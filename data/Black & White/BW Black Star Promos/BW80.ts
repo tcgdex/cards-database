@@ -70,6 +70,24 @@ const card: Card = {
 	description: {
 		en: "It runs through the narrow tunnels formed by Excadrill and Onix. It uses its sharp claws to catch prey.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279902,
+				tcgplayer: 84983
+			},
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			thirdParty: {
+				cardmarket: 279902,
+				tcgplayer: 242032
+			},
+		},
+	],
 }
 
 export default card

@@ -79,6 +79,24 @@ const card: Card = {
 	description: {
 		en: "Bonds between these Pokémon are very strong. It protects the safety of its pack by tricking its opponents.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279917,
+				tcgplayer: 90752
+			},
+		},
+		{
+			type: "normal",
+			size: "jumbo",
+			thirdParty: {
+				cardmarket: 363651,
+				tcgplayer: 180717
+			},
+		},
+	],
 }
 
 export default card

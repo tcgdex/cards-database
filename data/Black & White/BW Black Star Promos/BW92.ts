@@ -71,6 +71,16 @@ const card: Card = {
 	description: {
 		en: "Its fur is so sensitive, it can sense minute shifts in the air and predict the weather.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279883,
+				tcgplayer: 85326
+			},
+		},
+	],
 }
 
 export default card

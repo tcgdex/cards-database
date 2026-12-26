@@ -71,6 +71,16 @@ const card: Card = {
 	description: {
 		en: "Many famous songs have been inspired by the melodies that Meloetta plays.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 279862,
+				tcgplayer: 87301
+			},
+		},
+	],
 }
 
 export default card

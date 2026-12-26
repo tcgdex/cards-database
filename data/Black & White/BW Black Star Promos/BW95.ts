@@ -20,6 +20,72 @@ const card: Card = {
 	},
 	trainerType: "Stadium",
 
+	variants: [
+		{
+			type: "normal",
+			stamp: ["worlds-2013"],
+			thirdParty: {
+				cardmarket: 279889,
+				tcgplayer: 84162
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2013", "top-thirty-two"],
+			thirdParty: {
+				cardmarket: 279889,
+				tcgplayer: 96567
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2013", "top-sixteen"],
+			thirdParty: {
+				cardmarket: 279889,
+				tcgplayer: 96568
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2013", "quarter-finalist"],
+			thirdParty: {
+				cardmarket: 279889,
+				tcgplayer: 96569
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2013", "semi-finalist"],
+			thirdParty: {
+				cardmarket: 279889,
+				tcgplayer: 96570
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2013", "finalist"],
+			thirdParty: {
+				cardmarket: 279889,
+				tcgplayer: 96571
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2013", "staff"],
+			thirdParty: {
+				cardmarket: 279889,
+				tcgplayer: 96572
+			},
+		},
+		{
+			type: "normal",
+			stamp: ["worlds-2013", "champion"],
+			thirdParty: {
+				cardmarket: 279889,
+				tcgplayer: 97089
+			},
+		},
+	],
 }
 
 export default card

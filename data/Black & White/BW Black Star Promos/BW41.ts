@@ -70,6 +70,16 @@ const card: Card = {
 	description: {
 		en: "The spikes on its tail discharge immense bolts of lightning. It flies around the Unova region firing off lightning bolts.",
 	},
+
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 279939,
+				tcgplayer: 89904
+			},
+		},
+	],
 }
 
 export default card

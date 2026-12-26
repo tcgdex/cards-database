@@ -67,6 +67,24 @@ const card: Card = {
 	description: {
 		en: "When it is resolute, its body fills with power and it becomes swifter. Its jumps are then too fast to follow.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			foil: "tinsel",
+			thirdParty: {
+				cardmarket: 279857,
+				tcgplayer: 86435
+			},
+		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 279857,
+				tcgplayer: 96885
+			},
+		},
+	],
 }
 
 export default card

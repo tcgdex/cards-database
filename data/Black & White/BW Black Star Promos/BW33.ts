@@ -67,6 +67,24 @@ const card: Card = {
 	description: {
 		en: "It has the peculiar power of being able to see emotions such as joy and rage in the form of waves.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			foil: "cosmos",
+			thirdParty: {
+				cardmarket: 279935,
+				tcgplayer: 88760
+			},
+		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 279935,
+				tcgplayer: 96883
+			},
+		},
+	],
 }
 
 export default card

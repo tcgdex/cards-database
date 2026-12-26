@@ -20,6 +20,40 @@ const card: Card = {
 	},
 	trainerType: "Item",
 
+	variants: [
+		{
+			type: "holo",
+			stamp: ["battle-road-autumn-2011", "3rd-place"],
+			thirdParty: {
+				cardmarket: 279952,
+				tcgplayer: 90355
+			},
+		},
+		{
+			type: "holo",
+			stamp: ["battle-road-autumn-2012", "3rd-place"],
+			thirdParty: {
+				cardmarket: 279952,
+				tcgplayer: 96862
+			},
+		},
+		{
+			type: "holo",
+			stamp: ["battle-road-spring-2012", "3rd-place"],
+			thirdParty: {
+				cardmarket: 279952,
+				tcgplayer: 96863
+			},
+		},
+		{
+			type: "holo",
+			stamp: ["battle-road-spring-2013", "3rd-place"],
+			thirdParty: {
+				cardmarket: 279952,
+				tcgplayer: 96868
+			},
+		},
+	],
 }
 
 export default card

@@ -75,6 +75,16 @@ const card: Card = {
 	description: {
 		en: "The lower half of its body is wrapped in a cloud of energy. It zooms through the sky at 200 mph.",
 	},
+
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 279910,
+				tcgplayer: 89975
+			},
+		},
+	],
 }
 
 export default card

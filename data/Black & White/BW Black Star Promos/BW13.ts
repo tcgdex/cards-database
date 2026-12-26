@@ -64,6 +64,25 @@ const card: Card = {
 	description: {
 		en: "They greet one another by rubbing each other with their tails, which are always kept well groomed and clean.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			foil: "cosmos",
+			thirdParty: {
+				cardmarket: 279911,
+				tcgplayer: 87475
+			},
+		},
+		{
+			type: "holo",
+			foil: "cracked-ice",
+			thirdParty: {
+				cardmarket: 279911,
+				tcgplayer: 96881
+			},
+		},
+	],
 }
 
 export default card

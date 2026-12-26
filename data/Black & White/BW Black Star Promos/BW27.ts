@@ -66,6 +66,16 @@ const card: Card = {
 	description: {
 		en: "Litwick shines a light that absorbs the life energy of people and Pokémon, which becomes the fuel that it burns.",
 	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 279951,
+				tcgplayer: 86810
+			},
+		},
+	],
 }
 
 export default card
