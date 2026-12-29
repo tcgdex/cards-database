@@ -20,7 +20,7 @@ const card: Card = {
 	dexId: [700],
 	hp: 270,
 	types: ["Psychic"],
-	stage: "Basic",
+	stage: "Stage1",
 	suffix: "ex",
 
 	attacks: [{
