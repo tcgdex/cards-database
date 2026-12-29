@@ -23,7 +23,7 @@ const card: Card = {
 
 	hp: 280,
 	types: ["Darkness"],
-	stage: "Basic",
+	stage: "Stage2",
 	suffix: "ex",
 
 	abilities: [{
