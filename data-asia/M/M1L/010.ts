@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 	name: {
 		ja: "ロコン",
+		"zh-tw": "六尾",
 	},
 
 	illustrator: "Naoyo Kimura",
@@ -14,11 +15,12 @@ const card: Card = {
 
 	description: {
 		ja: "自分より 強い 相手に 襲われると キズついた ふりをして 惑わせ その隙に 逃げてしまう。",
+		"zh-tw": "遭到比自己強大的對手襲擊時， 會假裝受傷來迷惑對手， 然後趁機逃走。",
 	},
 
 	stage: "Basic",
 
-	attacks: [{"name": {"ja": "ふむ"}, "damage": 10, "cost": ["Colorless"]}, {"name": {"ja": "かえん"}, "damage": 20, "cost": ["Fire", "Colorless"]}],
+	attacks: [{"name": {"ja": "ふむ", "zh-tw": "踩"}, "damage": 10, "cost": ["Colorless"]}, {"name": {"ja": "かえん", "zh-tw": "烈焰"}, "damage": 20, "cost": ["Fire", "Colorless"]}],
 
 	weaknesses: [{"type": "Water", "value": "x2"}],
 	resistances: [],

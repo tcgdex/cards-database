@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 	name: {
 		ja: "ヤングース",
+		"zh-tw": "貓鼬少",
 	},
 
 	illustrator: "Mékayu",
@@ -14,11 +15,12 @@ const card: Card = {
 
 	description: {
 		ja: "胴体の ほとんどが 胃袋。 毎日 同じ ルートを うろつき 新鮮な エサを 探してまわる。",
+		"zh-tw": "整個身體幾乎都是胃。 每天都徘徊在固定的路線上， 四處尋找新鮮的食物。",
 	},
 
 	stage: "Basic",
 
-	attacks: [{"name": {"ja": "もってくる"}, "cost": ["Colorless"], "effect": {"ja": "自分の山札を1枚引く。"}}, {"name": {"ja": "かじる"}, "damage": 20, "cost": ["Colorless", "Colorless"]}],
+	attacks: [{"name": {"ja": "もってくる", "zh-tw": "呼喚"}, "cost": ["Colorless"], "effect": {"ja": "自分の山札を1枚引く。", "zh-tw": "從自己的牌庫抽出1張卡。"}}, {"name": {"ja": "かじる", "zh-tw": "咬"}, "damage": 20, "cost": ["Colorless", "Colorless"]}],
 
 	weaknesses: [{"type": "Fighting", "value": "x2"}],
 	resistances: [],

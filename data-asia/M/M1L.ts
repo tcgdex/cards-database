@@ -5,6 +5,7 @@ const set: Set = {
 	id: "M1L",
 	name: {
 		ja: "メガブレイブ",
+		"zh-tw": "超級勇氣",
 	},
 
 	serie: serie,
@@ -14,6 +15,7 @@ const set: Set = {
 	},
 	releaseDate: {
 		ja: "2025-08-01",
+		"zh-tw": "2025-08-15",
 	},
 };
 
