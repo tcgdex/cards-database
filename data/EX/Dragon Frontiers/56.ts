@@ -3,7 +3,7 @@ import Set from '../Dragon Frontiers'
 
 const card: Card = {
 	name: {
-		en: "Nidoran♀ δ",
+		en: "Nidoran ♀ δ",
 		fr: "Nidoran ♀ δ",
 		de: "Nidoran W δ"
 	},
@@ -68,11 +68,24 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 277261,
+				tcgplayer: 87722,
+				cardtrader: 115645
+			}
 		},
 		{
 			type: "normal",
 			stamp: ["set-logo"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277261,
+				tcgplayer: 87722,
+				cardtrader: 115645
+			}
 		}
 	]
 }

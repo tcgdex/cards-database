@@ -59,12 +59,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436314,
+				tcgplayer: 208308,
+				cardtrader: 129083
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436314,
+				tcgplayer: 208308,
+				cardtrader: 129083
+			}
+		}
+	],
 
 	description: {
 		en: "It has special pads on the backs of its feet, and one on its nose. Once it's raring to fight, these pads radiate tremendous heat.",
@@ -72,11 +84,6 @@ const card: Card = {
 	},
 
 	dexId: [813],
-
-	thirdParty: {
-		cardmarket: 427161,
-		tcgplayer: 208308
-	}
 }
 
 export default card

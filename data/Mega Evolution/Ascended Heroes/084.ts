@@ -70,7 +70,7 @@ const card: Card = {
 
 		effect: {
 			en: "This attack does 40 more damage for each {P} Energy attached to this Pokémon.",
-			fr: "Cette attaque inflige 40 dégâts supplémentaires pour chaque Énergie {P} attachée à ce Pokémon.",
+			fr: "Cette attaque inflige 40 dégâts supplémentaires pour chaque Énergie {P} attachée à ce Pokémon.",
 			es: "Este ataque hace 40 puntos de daño más por cada Energía {P} unida a este Pokémon.",
 			'es-mx': "Este ataque hace 40 puntos de daño más por cada Energía {P} unida a este Pokémon.",
 			de: "Diese Attacke fügt für jede an dieses Pokémon angelegte {P}-Energie 40 Schadenspunkte mehr zu.",
@@ -95,7 +95,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869695,
-				tcgplayer: 675896
+				tcgplayer: 675896,
+				cardtrader: 370722
 			}
 		}
 	],

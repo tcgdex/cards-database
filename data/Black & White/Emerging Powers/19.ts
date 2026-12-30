@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Pansear",
 		fr: "Flamajou",
-		de: "Grillmak"
+		de: "Grillmak",
+		it: "Pansear",
+		es: "Pansear"
 	},
 
 	stage: "Stage1",
@@ -43,7 +45,9 @@ const card: Card = {
 			name: {
 				en: "Water's Power",
 				fr: "Pouvoir Submergeant",
-				de: "Wassermacht"
+				de: "Wassermacht",
+				it: "Idropotere",
+				es: "Poder de Agua"
 			},
 			effect: {
 				en: "If this Pokémon has any Water Energy attached to it, the Defending Pokémon is now Asleep.",
@@ -62,7 +66,9 @@ const card: Card = {
 			name: {
 				en: "Flamethrower",
 				fr: "Lance-Flamme",
-				de: "Flammenwurf"
+				de: "Flammenwurf",
+				it: "Lanciafiamme",
+				es: "Lanzallamas"
 			},
 			effect: {
 				en: "Discard an Energy attached to this Pokémon.",
@@ -93,14 +99,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279984,
-				tcgplayer: 89226
+				tcgplayer: 89226,
+				cardtrader: 118135
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279984,
-				tcgplayer: 89226
+				tcgplayer: 89226,
+				cardtrader: 118135
 			}
 		},
 	],

@@ -52,12 +52,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436449,
+				tcgplayer: 208360,
+				cardtrader: 129146
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436449,
+				tcgplayer: 208360,
+				cardtrader: 129146
+			}
+		}
+	],
 
 	description: {
 		en: "It eats snow that piles up on the ground. The more snow it eats, the bigger and more impressive the spikes on its back grow.",
@@ -65,11 +77,6 @@ const card: Card = {
 	},
 
 	dexId: [872],
-
-	thirdParty: {
-		cardmarket: 436449,
-		tcgplayer: 208360
-	}
 }
 
 export default card

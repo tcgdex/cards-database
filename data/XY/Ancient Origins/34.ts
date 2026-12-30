@@ -74,11 +74,24 @@ const card: Card = {
 	description: {
 		en: "Ancient science fashioned this Pokémon from clay. It's been active for thousands of years.",
 	},
-
-	thirdParty: {
-		cardmarket: 284215,
-		tcgplayer: 101457
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284215,
+				tcgplayer: 101457,
+				cardtrader: 109909
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284215,
+				tcgplayer: 101457,
+				cardtrader: 109909
+			}
+		}
+	],
 }
 
 export default card

@@ -29,7 +29,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87668,
-				cardmarket: 274874
+				cardmarket: 274874,
+				cardtrader: 121750
 			}
 		}
 	],

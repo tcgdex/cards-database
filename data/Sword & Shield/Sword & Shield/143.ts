@@ -82,12 +82,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436809,
+				tcgplayer: 208461,
+				cardtrader: 129293
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436809,
+				tcgplayer: 208461,
+				cardtrader: 129293
+			}
+		}
+	],
 
 	description: {
 		en: "It begins to hoot at the same time every day. Some Trainers use them in place of clocks.",
@@ -95,11 +107,6 @@ const card: Card = {
 	},
 
 	dexId: [163],
-
-	thirdParty: {
-		cardmarket: 436809,
-		tcgplayer: 208461
-	}
 }
 
 export default card

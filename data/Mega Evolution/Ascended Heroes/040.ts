@@ -71,10 +71,10 @@ const card: Card = {
 
 		effect: {
 			en: "This attack does 20 more damage for each {W} Energy attached to this Pokémon.",
-			fr: "Cette attaque inflige 20 dégâts supplémentaires pour chaque Énergie {W} attachée à ce Pokémon.",
+			fr: "Cette attaque inflige 20 dégâts supplémentaires pour chaque Énergie {W} attachée à ce Pokémon.",
 			es: "Este ataque hace 20 puntos de daño más por cada Energía {W} unida a este Pokémon.",
 			'es-mx': "Este ataque hace 20 puntos de daño más por cada Energía {W} unida a este Pokémon.",
-			de: "Diese Attacke fügt für jede an dieses Pokémon angelegte Wasser {W}-Energie 20 Schadenspunkte mehr zu.",
+			de: "Diese Attacke fügt für jede an dieses Pokémon angelegte {W}-Energie 20 Schadenspunkte mehr zu.",
 			it: "Questo attacco infligge 20 danni in più per ogni Energia {W} assegnata a questo Pokémon.",
 			pt: "Este ataque causa 20 pontos de dano a mais para cada Energia {W} ligada a este Pokémon."
 		},
@@ -102,7 +102,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869651,
-			tcgplayer: 675852
+			tcgplayer: 675852,
+			cardtrader: 370678
 		}
 	},
 	{
@@ -110,7 +111,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870202,
-			tcgplayer: 676885
+			tcgplayer: 676885,
+			cardtrader: 370975
 		}
 	},
 	{
@@ -118,7 +120,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870201,
-			tcgplayer: 677025
+			tcgplayer: 677025,
+			cardtrader: 371116
 		}
 	},
 ],

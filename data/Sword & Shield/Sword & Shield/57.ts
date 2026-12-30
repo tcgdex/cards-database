@@ -78,12 +78,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436424,
+				tcgplayer: 208354,
+				cardtrader: 129134
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436424,
+				tcgplayer: 208354,
+				cardtrader: 129134
+			}
+		}
+	],
 
 	description: {
 		en: "A clever combatant, this Pokémon battles using water balloons created with moisture secreted from its palms.",
@@ -91,11 +103,6 @@ const card: Card = {
 	},
 
 	dexId: [817],
-
-	thirdParty: {
-		cardmarket: 436419,
-		tcgplayer: 208354
-	}
 }
 
 export default card

@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Whirlipede",
 		fr: "Scobolide",
-		de: "Rollum"
+		de: "Rollum",
+		it: "Whirlipede",
+		es: "Whirlipede"
 	},
 
 	stage: "Stage2",
@@ -43,7 +45,9 @@ const card: Card = {
 			name: {
 				en: "Toxic Claws",
 				fr: "Griffes Toxiques",
-				de: "Giftige Klauen"
+				de: "Giftige Klauen",
+				it: "Tossicartigli",
+				es: "Garras Tóxicas"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on that Pokémon between turns.",
@@ -62,14 +66,16 @@ const card: Card = {
 			name: {
 				en: "Wild Horn",
 				fr: "Corne Sauvage",
-				de: "Wildhorn"
+				de: "Wildhorn",
+				it: "Raspocorno",
+				es: "Cuerno Salvaje"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 20 more damage for each heads.",
 				fr: "Lancez 2 pièces. Cette attaque inflige 20 dégâts supplémentaires pour chaque côté face.",
 				de: "Wirf 2 Münzen. Dieser Angriff fügt 20 weitere Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 50,
+			damage: "50+",
 
 		},
 	],
@@ -93,7 +99,8 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280005,
-				tcgplayer: 88969
+				tcgplayer: 88969,
+				cardtrader: 118177
 			}
 		},
 		{
@@ -107,7 +114,8 @@ const card: Card = {
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280005,
-				tcgplayer: 88969
+				tcgplayer: 88969,
+				cardtrader: 118177
 			}
 		},
 	],

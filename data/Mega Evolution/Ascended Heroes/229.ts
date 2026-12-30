@@ -47,7 +47,7 @@ const card: Card = {
 
 		effect: {
 			en: "Once during your turn, if you played Canari from your hand this turn, you may use this Ability. Search your deck for up to 2 Basic {L} Energy cards and attach them to this Pokémon. Then, shuffle your deck.",
-			fr: "Une fois pendant votre tour, si vous avez joué Narica de votre main pendant ce tour, vous pouvez utiliser ce talent. Cherchez dans votre deck jusqu'à 2 cartes Énergie {L} de base, puis attachez-les à ce Pokémon. Mélangez ensuite votre deck.",
+			fr: "Une fois pendant votre tour, si vous avez joué Narica de votre main pendant ce tour, vous pouvez utiliser ce talent. Cherchez dans votre deck jusqu’à 2 cartes Énergie {L} de base, puis attachez-les à ce Pokémon. Mélangez ensuite votre deck.",
 			es: "Una vez durante tu turno, si has jugado Naria de tu mano en este turno, puedes usar esta habilidad. Busca en tu baraja hasta 2 cartas de Energía {L} Básica y únelas a este Pokémon. Después, baraja las cartas de tu baraja.",
 			'es-mx': "Una vez durante tu turno, si jugaste Naria de tu mano en este turno, puedes usar esta Habilidad. Busca en tu mazo hasta 2 cartas de Energía {L} Básica y únelas a este Pokémon. Después, baraja tu mazo.",
 			de: "Einmal während deines Zuges, wenn du Canary während dieses Zuges aus deiner Hand gespielt hast, kannst du diese Fähigkeit einsetzen. Durchsuche dein Deck nach bis zu 2 Basis-{L}-Energiekarten und lege sie an dieses Pokémon an. Mische anschließend dein Deck.",
@@ -102,7 +102,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869840,
-				tcgplayer: 676041
+				tcgplayer: 676041,
+				cardtrader: 370867
 			}
 		}
 	],

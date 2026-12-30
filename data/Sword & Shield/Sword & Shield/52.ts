@@ -80,22 +80,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436409,
+				tcgplayer: 208350,
+				cardtrader: 129125
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436409,
+				tcgplayer: 208350,
+				cardtrader: 129125
+			}
+		}
+	],
 
 	description: {
 		en: "If it builds up enough speed swimming, it can jump out above the waves and glide for over 300 feet.",
 		de: "Schwimmt es schnell genug, kann es über die Wellen springen und bis zu 100 m durch die Lüfte gleiten."
 	},
-
-	thirdParty: {
-		cardmarket: 436409,
-		tcgplayer: 208350
-	}
 }
 
 export default card

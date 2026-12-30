@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Gothita",
 		fr: "Scrutella",
-		de: "Mollimorba"
+		de: "Mollimorba",
+		it: "Gothita",
+		es: "Gothita"
 	},
 
 	stage: "Stage1",
@@ -42,14 +44,16 @@ const card: Card = {
 			name: {
 				en: "Double Slap",
 				fr: "Torgnoles",
-				de: "Duplexhieb"
+				de: "Duplexhieb",
+				it: "Doppiasberla",
+				es: "Doblebofetón"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 20 damage times the number of heads.",
 				fr: "Lancez 2 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf 2 Münzen. Dieser Angriff fügt 20 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 20,
+			damage: "20×",
 
 		},
 		{
@@ -60,7 +64,9 @@ const card: Card = {
 			name: {
 				en: "Psybeam",
 				fr: "Rafale Psy",
-				de: "Psystrahl"
+				de: "Psystrahl",
+				it: "Psicoraggio",
+				es: "Psicorrayo"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Confused.",
@@ -91,14 +97,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280010,
-				tcgplayer: 85855
+				tcgplayer: 85855,
+				cardtrader: 118187
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280010,
-				tcgplayer: 85855
+				tcgplayer: 85855,
+				cardtrader: 118187
 			}
 		},
 	],

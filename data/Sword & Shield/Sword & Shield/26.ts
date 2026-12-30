@@ -81,22 +81,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436294,
+				tcgplayer: 208304,
+				cardtrader: 129075
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436294,
+				tcgplayer: 208304,
+				cardtrader: 129075
+			}
+		}
+	],
 
 	description: {
 		en: "There's a hole in its tail that allows it to draw in the air it needs to keep its fire burning. If the hole gets blocked, this Pokémon will fall ill.",
 		de: "Es saugt über das Loch in seinem Schweif Luft für seine Flammen ein. Eine Verstopfung des Lochs schlägt Furnifraß sofort auf die Gesundheit."
 	},
-
-	thirdParty: {
-		cardmarket: 436294,
-		tcgplayer: 208304
-	}
 }
 
 export default card

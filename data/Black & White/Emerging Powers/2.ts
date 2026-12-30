@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Pansage",
 		fr: "Feuillajou",
-		de: "Vegimak"
+		de: "Vegimak",
+		it: "Pansage",
+		es: "Pansage"
 	},
 
 	stage: "Stage1",
@@ -43,7 +45,9 @@ const card: Card = {
 			name: {
 				en: "Fire's Power",
 				fr: "Pouvoir Incendiaire",
-				de: "Feuermacht"
+				de: "Feuermacht",
+				it: "Fuocopotere",
+				es: "Poder de Fuego"
 			},
 			effect: {
 				en: "If this Pokémon has any Fire Energy attached to it, the Defending Pokémon is now Burned.",
@@ -62,7 +66,9 @@ const card: Card = {
 			name: {
 				en: "Seed Bomb",
 				fr: "Canon Graine",
-				de: "Samenbomben"
+				de: "Samenbomben",
+				it: "Semebomba",
+				es: "Bomba Germen"
 			},
 
 			damage: 60,
@@ -96,14 +102,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279967,
-				tcgplayer: 89222
+				tcgplayer: 89222,
+				cardtrader: 118100
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279967,
-				tcgplayer: 89222
+				tcgplayer: 89222,
+				cardtrader: 118100
 			}
 		},
 	],

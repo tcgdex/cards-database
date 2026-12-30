@@ -36,14 +36,16 @@ const card: Card = {
 			name: {
 				en: "Flail",
 				fr: "Fléau",
-				de: "Dreschflegel"
+				de: "Dreschflegel",
+				it: "Flagello",
+				es: "Azote"
 			},
 			effect: {
 				en: "Does 10 damage times the number of damage counters on this Pokémon.",
 				fr: "Inflige 10 dégâts multipliés par le nombre de marqueurs de dégâts placés sur ce Pokémon.",
 				de: "Dieser Angriff fügt 10 Schadenspunkte für jede Schadensmarke auf diesem Pokémon zu."
 			},
-			damage: 10,
+			damage: "10×",
 
 		},
 		{
@@ -55,7 +57,9 @@ const card: Card = {
 			name: {
 				en: "Final Gambit",
 				fr: "Tout ou Rien",
-				de: "Wagemut"
+				de: "Wagemut",
+				it: "Azzardo",
+				es: "Sacrificio"
 			},
 			effect: {
 				en: "Flip 2 coins. If both of them are tails, this Pokémon does 80 damage to itself.",
@@ -86,14 +90,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279989,
-				tcgplayer: 83731
+				tcgplayer: 83731,
+				cardtrader: 118145
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279989,
-				tcgplayer: 83731
+				tcgplayer: 83731,
+				cardtrader: 118145
 			}
 		},
 	],

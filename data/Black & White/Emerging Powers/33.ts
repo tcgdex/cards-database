@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Gnaw",
 				fr: "Ronge",
-				de: "Nagen"
+				de: "Nagen",
+				it: "Rosicchiamento",
+				es: "Roer"
 			},
 
 			damage: 10,
@@ -63,14 +65,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279998,
-				tcgplayer: 86355
+				tcgplayer: 86355,
+				cardtrader: 118163
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279998,
-				tcgplayer: 86355
+				tcgplayer: 86355,
+				cardtrader: 118163
 			}
 		},
 	],

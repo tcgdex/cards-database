@@ -28,17 +28,24 @@ const card: Card = {
 	trainerType: "Tool",
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
-
-	thirdParty: {
-		cardmarket: 437004,
-		tcgplayer: 208515
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 437004,
+				tcgplayer: 208515,
+				cardtrader: 129370
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 437004,
+				tcgplayer: 208515,
+				cardtrader: 129370
+			}
+		}
+	],
 }
 
 export default card

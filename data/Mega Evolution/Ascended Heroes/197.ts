@@ -14,16 +14,16 @@ const card: Card = {
 		pt: "Mina Noturna"
 	},
 
-	illustrator: "Takashi Yamaguchi",
+	illustrator: "Kenichi Yamaguchi",
 	rarity: "Uncommon",
 	category: "Trainer",
 
 	effect: {
-		en: "Attacks used by each Tera Pokémon in play (both yours and your opponent's) cost {C} more.",
+		en: "Attacks used by each Tera Pokémon in play (both yours and your opponent’s) cost {C} more.",
 		fr: "Les attaques utilisées par chacun des Pokémon Téracristal en jeu (les vôtres et ceux de votre adversaire) coûtent {C} de plus.",
 		es: "Los ataques usados por cada Pokémon Teracristal en juego (tanto tuyos como de tu rival) cuestan {C} más.",
 		'es-mx': "Los ataques usados por cada Pokémon Teracristal en juego (tanto tuyos como de tu rival) cuestan {C} más.",
-		de: "Die Kosten der von allen Terakristall-Pokémon im Spiel (deinen und denen deines Gegners) eingesetzten Attacken erhöhen sich um {C}. Du kannst während deines Zuges nur 1 Stadionkarte spielen. Lege sie neben die Aktive Position, und lege sie auf den Ablagestapel, wenn ein anderes Stadion ins Spiel kommt. Ein Stadion mit demselben Namen kann nicht gespielt werden.",
+		de: "Die Kosten der von allen Terakristall-Pokémon im Spiel (deinen und denen deines Gegners) eingesetzten Attacken erhöhen sich um {C}.",
 		it: "Il costo degli attacchi usati da ogni Pokémon Teracristal in gioco, sia tuo che del tuo avversario, aumenta di {C}.",
 		pt: "Os ataques usados por cada Pokémon Tera em jogo (seus e do seu oponente) custam {C} a mais."
 	},
@@ -36,14 +36,16 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869808,
-			tcgplayer: 676009
+			tcgplayer: 676009,
+			cardtrader: 370835
 		}
 	},
 	{
 		type: "reverse",
 		thirdParty: {
 			cardmarket: 869808,
-			tcgplayer: 676009
+			tcgplayer: 676009,
+			cardtrader: 370835
 		}
 	},
 ],

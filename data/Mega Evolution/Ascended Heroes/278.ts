@@ -30,7 +30,7 @@ const card: Card = {
 	dexId: [604],
 	hp: 350,
 	types: ["Lightning"],
-	stage: "Stage2",
+	stage: "MEGA",
 
 	attacks: [{
 		cost: ["Lightning", "Lightning"],
@@ -68,8 +68,8 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "You may discard 2 {L} Energy from this Pokémon and make your opponent's Active Pokémon Paralyzed.",
-			fr: "Vous pouvez défausser 2 Énergies {L} de ce Pokémon et rendre le Pokémon Actif de votre adversaire Paralysé.",
+			en: "You may discard 2 {L} Energy from this Pokémon and make your opponent’s Active Pokémon Paralyzed.",
+			fr: "Vous pouvez défausser 2 Énergies {L} de ce Pokémon et rendre le Pokémon Actif de votre adversaire Paralysé.",
 			es: "Puedes descartar 2 Energías {L} de este Pokémon y dejar al Pokémon Activo de tu rival Paralizado.",
 			'es-mx': "Puedes descartar 2 Energías {L} de este Pokémon y dejar Paralizado al Pokémon Activo de tu rival.",
 			de: "Du kannst 2 {L}-Energien von diesem Pokémon auf deinen Ablagestapel legen und das Aktive Pokémon deines Gegners paralysieren.",
@@ -94,7 +94,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869889,
-				tcgplayer: 676090
+				tcgplayer: 676090,
+				cardtrader: 370916
 			}
 		}
 	],

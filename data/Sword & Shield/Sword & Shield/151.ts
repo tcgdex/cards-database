@@ -92,12 +92,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436849,
+				tcgplayer: 208472,
+				cardtrader: 129309
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436849,
+				tcgplayer: 208472,
+				cardtrader: 129309
+			}
+		}
+	],
 
 	description: {
 		en: "Smart enough to use tools in battle, these Pokémon have been seen picking up rocks and flinging them or using ropes to wrap up enemies.",
@@ -105,11 +117,6 @@ const card: Card = {
 	},
 
 	dexId: [822],
-
-	thirdParty: {
-		cardmarket: 436849,
-		tcgplayer: 208472
-	}
 }
 
 export default card

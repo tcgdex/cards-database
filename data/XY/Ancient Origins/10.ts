@@ -99,11 +99,24 @@ const card: Card = {
 	description: {
 		en: "Its abdomen is a honeycomb for grubs. It raises its grubs on honey collected by Combee.",
 	},
-
-	thirdParty: {
-		cardmarket: 284191,
-		tcgplayer: 101435
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284191,
+				tcgplayer: 101435,
+				cardtrader: 109865
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284191,
+				tcgplayer: 101435,
+				cardtrader: 109865
+			}
+		}
+	],
 }
 
 export default card

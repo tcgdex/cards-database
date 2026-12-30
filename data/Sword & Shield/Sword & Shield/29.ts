@@ -84,22 +84,29 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436309,
+				tcgplayer: 208307,
+				cardtrader: 129081
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436309,
+				tcgplayer: 208307,
+				cardtrader: 129081
+			}
+		}
+	],
 
 	description: {
 		en: "Explosive substances coat the shell on its back. Enemies that dare attack it will be blown away by an immense detonation.",
 		de: "Sein Panzer ist mit einer explosiven Schicht überzogen. Gegnerische Angriffe quittiert es mit gewaltigen Explosionen."
 	},
-
-	thirdParty: {
-		cardmarket: 436309,
-		tcgplayer: 208307
-	}
 }
 
 export default card

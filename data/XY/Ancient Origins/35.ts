@@ -43,18 +43,18 @@ const card: Card = {
 			name: {
 				en: "Double Type",
 				fr: "Type Double",
-				es: "{title}:",
-				it: "{title}:",
+				es: "Doble Tipo",
+				it: "Doppio Tipo",
 				pt: "{title}:",
-				de: "{title}:"
+				de: "Doppeltyp"
 			},
 			effect: {
 				en: "As long as this Pokémon is in play, it is Psychic and Fighting type.",
 				fr: "Tant que ce Pokémon est en jeu, il est de type Psychic et Fighting.",
-				es: "{title}: Evita todos los efectos de las habilidades de los Pokémon de tu rival infligidos a este Pokémon.",
-				it: "{title}: Previeni tutti gli effetti delle abilità dei Pokémon del tuo avversario inflitti a questo Pokémon.",
+				es: "Mientras este Pokémon esté en juego, es de tipo Psychic y Fighting.",
+				it: "Fintanto che questo Pokémon è in gioco, è di tipo Psychic e Fighting.",
 				pt: "{title}: Impede todos os efeitos das Habilidades causadas neste Pokémon pelo Pokémon do seu oponente.",
-				de: "{title}: Verhindere alle Effekte von Fähigkeiten gegnerischer Pokémon, die diesem Pokémon zugefügt werden."
+				de: "Solang dieses Pokémon im Spiel ist, ist es vom Typ Psychic und Fighting."
 			},
 		},
 	],
@@ -107,11 +107,24 @@ const card: Card = {
 	description: {
 		en: "It flies across the sky at Mach speeds. Removing the seal on its chest makes its internal energy go out of control.",
 	},
-
-	thirdParty: {
-		cardmarket: 284216,
-		tcgplayer: 101458
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284216,
+				tcgplayer: 101458,
+				cardtrader: 109911
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284216,
+				tcgplayer: 101458,
+				cardtrader: 109911
+			}
+		}
+	],
 }
 
 export default card

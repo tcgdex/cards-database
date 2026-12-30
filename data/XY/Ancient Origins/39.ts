@@ -94,11 +94,24 @@ const card: Card = {
 	description: {
 		en: "This carefree Pokémon has an easy-going nature. While swimming, it always bumps into boat hulls.",
 	},
-
-	thirdParty: {
-		cardmarket: 284220,
-		tcgplayer: 101461
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284220,
+				tcgplayer: 101461,
+				cardtrader: 109917
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284220,
+				tcgplayer: 101461,
+				cardtrader: 109917
+			}
+		}
+	],
 }
 
 export default card

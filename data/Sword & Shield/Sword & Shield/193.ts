@@ -75,21 +75,20 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437059,
+				tcgplayer: 208424,
+				cardtrader: 129386
+			}
+		}
+	],
 
 	stage: "Basic",
 	suffix: "V",
 	dexId: [874],
-
-	thirdParty: {
-		cardmarket: 437059,
-		tcgplayer: 208424
-	}
 }
 
 export default card

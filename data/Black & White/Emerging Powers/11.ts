@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Cottonee",
 		fr: "Doudouvet",
-		de: "Waumboll"
+		de: "Waumboll",
+		it: "Cottonee",
+		es: "Cottonee"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Helping Hand",
 				fr: "Coup d'Main",
-				de: "Rechte Hand"
+				de: "Rechte Hand",
+				it: "Altruismo",
+				es: "Refuerzo"
 			},
 			effect: {
 				en: "Search your deck for a basic Energy card and attach it to 1 of your Benched Pokémon. Shuffle your deck afterward.",
@@ -58,7 +62,9 @@ const card: Card = {
 			name: {
 				en: "Cotton Guard",
 				fr: "Cotogarde",
-				de: "Watteschild"
+				de: "Watteschild",
+				it: "Cotonscudo",
+				es: "Rizo Algodón"
 			},
 			effect: {
 				en: "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 30 (after applying Weakness and Resistance).",
@@ -96,14 +102,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279976,
-				tcgplayer: 90567
+				tcgplayer: 90567,
+				cardtrader: 118119
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279976,
-				tcgplayer: 90567
+				tcgplayer: 90567,
+				cardtrader: 118119
 			}
 		},
 	],

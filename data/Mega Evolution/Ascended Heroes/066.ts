@@ -47,7 +47,7 @@ const card: Card = {
 
 		effect: {
 			en: "Switch this Pokémon with 1 of your Benched {L} Pokémon.",
-			fr: "Échangez ce Pokémon contre l'un de vos Pokémon {L} de Banc.",
+			fr: "Échangez ce Pokémon contre l’un de vos Pokémon {L} de Banc.",
 			es: "Cambia este Pokémon por uno de tus Pokémon {L} en Banca.",
 			'es-mx': "Cambia este Pokémon por 1 de tus Pokémon {L} en Banca.",
 			de: "Tausche dieses Pokémon gegen 1 {L}-Pokémon auf deiner Bank aus.",
@@ -92,7 +92,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869677,
-			tcgplayer: 675878
+			tcgplayer: 675878,
+			cardtrader: 370704
 		}
 	},
 	{
@@ -100,7 +101,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870242,
-			tcgplayer: 676905
+			tcgplayer: 676905,
+			cardtrader: 370995
 		}
 	},
 	{
@@ -108,7 +110,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870241,
-			tcgplayer: 677045
+			tcgplayer: 677045,
+			cardtrader: 371136
 		}
 	},
 ],

@@ -78,7 +78,7 @@ const card: Card = {
 		},
 		{
 			type: "normal",
-			stamp: ["ross-cawthorn"],
+			stamp: ["ross-cawthon"],
 			thirdParty: {
 				tcgplayer: 480471
 			}
@@ -93,7 +93,7 @@ const card: Card = {
 		},
 		{
 			type: "normal",
-			stamp: ["ross-cawthorn"],
+			stamp: ["ross-cawthon"],
 			thirdParty: {
 				cardmarket: 868187,
 				tcgplayer: 480471

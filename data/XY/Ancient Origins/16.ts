@@ -60,11 +60,24 @@ const card: Card = {
 	description: {
 		en: "The base of volcanoes is where they make their homes. They shoot fire from their five horns to repel attacking enemies.",
 	},
-
-	thirdParty: {
-		cardmarket: 284197,
-		tcgplayer: 101438
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284197,
+				tcgplayer: 101438,
+				cardtrader: 109877
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284197,
+				tcgplayer: 101438,
+				cardtrader: 109877
+			}
+		}
+	],
 }
 
 export default card

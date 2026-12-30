@@ -24,7 +24,7 @@ const card: Card = {
 	],
 
 	evolveFrom: {
-		en: "Nidoran?",
+		en: "Nidoran♂",
 		fr: "Nidoran"
 	},
 
@@ -82,11 +82,24 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 277240,
+				tcgplayer: 87749,
+				cardtrader: 115603
+			}
 		},
 		{
 			type: "normal",
 			stamp: ["set-logo"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277240,
+				tcgplayer: 87749,
+				cardtrader: 115603
+			}
 		}
 	]
 }

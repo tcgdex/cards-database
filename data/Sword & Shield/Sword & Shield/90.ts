@@ -98,12 +98,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436574,
+				tcgplayer: 208399,
+				cardtrader: 129196
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436574,
+				tcgplayer: 208399,
+				cardtrader: 129196
+			}
+		}
+	],
 
 	description: {
 		en: "This species lives in antique teapots. Most pots are forgeries, but on rare occasions, an authentic work is found.",
@@ -111,11 +123,6 @@ const card: Card = {
 	},
 
 	dexId: [855],
-
-	thirdParty: {
-		cardmarket: 436574,
-		tcgplayer: 208399
-	}
 }
 
 export default card

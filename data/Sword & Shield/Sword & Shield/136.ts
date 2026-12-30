@@ -67,12 +67,24 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436789,
+				tcgplayer: 208447,
+				cardtrader: 129283
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436789,
+				tcgplayer: 208447,
+				cardtrader: 129283
+			}
+		}
+	],
 
 	description: {
 		en: "If a job requires serious strength, this Pokémon will excel at it. Its copper body tarnishes in the rain, turning a vibrant green color.",
@@ -80,11 +92,6 @@ const card: Card = {
 	},
 
 	dexId: [878],
-
-	thirdParty: {
-		cardmarket: 436789,
-		tcgplayer: 208447
-	}
 }
 
 export default card

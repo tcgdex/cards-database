@@ -36,14 +36,16 @@ const card: Card = {
 			name: {
 				en: "Quick Turn",
 				fr: "Vif Retournement",
-				de: "Schnelldrehung"
+				de: "Schnelldrehung",
+				it: "Virasvelto",
+				es: "Vuelta Rápida"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 10 damage times the number of heads.",
 				fr: "Lancez 2 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf 2 Münzen. Dieser Angriff fügt 10 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 10,
+			damage: "10×",
 
 		},
 		{
@@ -55,14 +57,16 @@ const card: Card = {
 			name: {
 				en: "Psychic Assault",
 				fr: "Assaut Psychique",
-				de: "Psycho-Ansturm"
+				de: "Psycho-Ansturm",
+				it: "Psicoassalto",
+				es: "Asalto Psíquico"
 			},
 			effect: {
 				en: "Does 10 more damage for each damage counter on the Defending Pokémon.",
 				fr: "Inflige 10 dégâts supplémentaires pour chaque marqueur de dégâts placé sur le Pokémon Défenseur.",
 				de: "Dieser Angriff fügt 10 weitere Schadenspunkte für jede Schadensmarke auf dem Verteidigenden Pokémon zu."
 			},
-			damage: 40,
+			damage: "40+",
 
 		},
 	],
@@ -93,14 +97,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280007,
-				tcgplayer: 89205
+				tcgplayer: 89205,
+				cardtrader: 118181
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280007,
-				tcgplayer: 89205
+				tcgplayer: 89205,
+				cardtrader: 118181
 			}
 		},
 	],

@@ -70,12 +70,24 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436649,
+				tcgplayer: 208415,
+				cardtrader: 129226
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436649,
+				tcgplayer: 208415,
+				cardtrader: 129226
+			}
+		}
+	],
 
 	description: {
 		en: "Mud that hardens around a Mudsdale's legs sets harder than stone. It's so hard that it allows this Pokémon to scrap a truck with a single kick.",
@@ -83,11 +95,6 @@ const card: Card = {
 	},
 
 	dexId: [750],
-
-	thirdParty: {
-		cardmarket: 436649,
-		tcgplayer: 208415
-	}
 }
 
 export default card

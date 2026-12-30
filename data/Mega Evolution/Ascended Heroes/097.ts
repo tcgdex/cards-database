@@ -72,7 +72,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869708,
-			tcgplayer: 675909
+			tcgplayer: 675909,
+			cardtrader: 370735
 		}
 	},
 	{
@@ -80,7 +81,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870289,
-			tcgplayer: 677069
+			tcgplayer: 677069,
+			cardtrader: 371161
 		}
 	},
 	{
@@ -88,7 +90,8 @@ const card: Card = {
 		foil: "team-rocket",
 		thirdParty: {
 			cardmarket: 870290,
-			tcgplayer: 676929
+			tcgplayer: 676929,
+			cardtrader: 371020
 		}
 	},
 ],

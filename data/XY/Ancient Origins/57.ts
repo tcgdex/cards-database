@@ -88,11 +88,16 @@ const card: Card = {
 
 	retreat: 3,
 	stage: "Basic",
-
-	thirdParty: {
-		cardmarket: 284238,
-		tcgplayer: 101479
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284238,
+				tcgplayer: 101479,
+				cardtrader: 109951
+			}
+		}
+	],
 }
 
 export default card

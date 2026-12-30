@@ -71,7 +71,7 @@ const card: Card = {
 
 		effect: {
 			en: "Discard up to 5 {R} Energy from this Pokémon. This attack does 70 damage for each card you discarded in this way.",
-			fr: "Défaussez jusqu'à 5 Énergies {R} de ce Pokémon. Cette attaque inflige 70 dégâts pour chaque carte défaussée de cette façon.",
+			fr: "Défaussez jusqu’à 5 Énergies {R} de ce Pokémon. Cette attaque inflige 70 dégâts pour chaque carte défaussée de cette façon.",
 			es: "Descarta hasta 5 Energías {R} de este Pokémon. Este ataque hace 70 puntos de daño por cada carta que hayas descartado de esta manera.",
 			'es-mx': "Descarta hasta 5 Energías {R} de este Pokémon. Este ataque hace 70 puntos de daño por cada carta que descartaste de esta manera.",
 			de: "Lege bis zu 5 {R}-Energien von diesem Pokémon auf deinen Ablagestapel. Diese Attacke fügt für jede auf diese Weise abgelegte Karte 70 Schadenspunkte zu.",
@@ -102,7 +102,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869635,
-			tcgplayer: 675836
+			tcgplayer: 675836,
+			cardtrader: 370662
 		}
 	},
 	{
@@ -110,7 +111,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870176,
-			tcgplayer: 676872
+			tcgplayer: 676872,
+			cardtrader: 370962
 		}
 	},
 	{
@@ -118,7 +120,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870175,
-			tcgplayer: 677012
+			tcgplayer: 677012,
+			cardtrader: 371103
 		}
 	},
 ],

@@ -69,12 +69,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436489,
+				tcgplayer: 208370,
+				cardtrader: 129162
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436489,
+				tcgplayer: 208370,
+				cardtrader: 129162
+			}
+		}
+	],
 
 	description: {
 		en: "It launches electrified fur from its abdomen as its means of attack. Opponents hit by the fur could be in for three full days and nights of paralysis.",
@@ -82,11 +94,6 @@ const card: Card = {
 	},
 
 	dexId: [596],
-
-	thirdParty: {
-		cardmarket: 436489,
-		tcgplayer: 208370
-	}
 }
 
 export default card

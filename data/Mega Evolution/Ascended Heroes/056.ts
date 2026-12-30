@@ -71,11 +71,11 @@ const card: Card = {
 
 		effect: {
 			en: "Discard a {L} Energy from this Pokémon.",
-			fr: "Défaussez une Énergie {L} de ce Pokémon.",
+			fr: "Défaussez une Énergie {L} de ce Pokémon.",
 			es: "Descarta 1 Energía {L} de este Pokémon.",
 			'es-mx': "Descarta 1 Energía {L} de este Pokémon.",
 			de: "Lege 1 {L}-Energie von diesem Pokémon auf deinen Ablagestapel.",
-			it: "Scarta un'Energia {L} da questo Pokémon.",
+			it: "Scarta un’Energia {L} da questo Pokémon.",
 			pt: "Descarte uma Energia {L} deste Pokémon."
 		},
 
@@ -102,7 +102,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869667,
-			tcgplayer: 675868
+			tcgplayer: 675868,
+			cardtrader: 370694
 		}
 	},
 	{
@@ -110,7 +111,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870228,
-			tcgplayer: 676898
+			tcgplayer: 676898,
+			cardtrader: 370988
 		}
 	},
 	{
@@ -118,7 +120,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870227,
-			tcgplayer: 677038
+			tcgplayer: 677038,
+			cardtrader: 371129
 		}
 	},
 ],

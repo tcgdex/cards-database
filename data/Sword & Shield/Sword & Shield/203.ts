@@ -30,9 +30,9 @@ const card: Card = {
 		en: "Lapras V",
 		fr: "Lokhlass-V",
 		es: "Lapras V",
-		it: "Lapras V",
+		it: "Lapras-V",
 		pt: "Lapras V",
-		de: "Lapras V"
+		de: "Lapras-V"
 	},
 
 	stage: "VMAX",
@@ -75,17 +75,16 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
-
-	thirdParty: {
-		cardmarket: 437104,
-		tcgplayer: 208365
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 437104,
+				tcgplayer: 208365,
+				cardtrader: 129396
+			}
+		}
+	],
 }
 
 export default card

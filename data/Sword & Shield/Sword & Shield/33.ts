@@ -78,12 +78,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436324,
+				tcgplayer: 208311,
+				cardtrader: 129089
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436324,
+				tcgplayer: 208311,
+				cardtrader: 129089
+			}
+		}
+	],
 
 	description: {
 		en: "Its thick and fluffy fur protects it from the cold and enables it to use hotter fire moves.",
@@ -91,11 +103,6 @@ const card: Card = {
 	},
 
 	dexId: [814],
-
-	thirdParty: {
-		cardmarket: 436319,
-		tcgplayer: 208311
-	}
 }
 
 export default card

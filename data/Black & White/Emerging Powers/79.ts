@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Patrat",
 		fr: "Ratentif",
-		de: "Nagelotz"
+		de: "Nagelotz",
+		it: "Patrat",
+		es: "Patrat"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Watcheck",
 				fr: "Contrôle Radar",
-				de: "Kukmardeck"
+				de: "Kukmardeck",
+				it: "Ingerenza",
+				es: "Watchequeo"
 			},
 			effect: {
 				en: "Look at the top 5 cards of your opponent's deck and put them back on top of his or her deck in any order.",
@@ -59,14 +63,16 @@ const card: Card = {
 			name: {
 				en: "Quick Tail Smash",
 				fr: "Rapid'Claqueue",
-				de: "Schneller Schmetterschweif"
+				de: "Schneller Schmetterschweif",
+				it: "Velocodata",
+				es: "Coletazo Rápido"
 			},
 			effect: {
 				en: "Before doing damage, you may flip a coin. If heads, this attack does 60 more damage. If tails, this attack does nothing.",
 				fr: "Avant d'infliger des dégâts, vous pouvez lancer une pièce. Si c'est face, cette attaque inflige 60 dégâts supplémentaires. Si c'est pile, cette attaque ne fait rien.",
 				de: "Bevor du Schaden zufügst, kannst du 1 Münze werfen. Bei „Kopf“ fügt dieser Angriff 60 weitere Schadenspunkte zu. Bei „Zahl“ hat dieser Angriff keine Auswirkungen."
 			},
-			damage: 20,
+			damage: "20+",
 
 		},
 	],
@@ -90,14 +96,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280044,
-				tcgplayer: 90496
+				tcgplayer: 90496,
+				cardtrader: 118258
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280044,
-				tcgplayer: 90496
+				tcgplayer: 90496,
+				cardtrader: 118258
 			}
 		},
 	],

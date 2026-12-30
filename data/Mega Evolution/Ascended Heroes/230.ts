@@ -47,7 +47,7 @@ const card: Card = {
 
 		effect: {
 			en: "Switch this Pokémon with 1 of your Benched {L} Pokémon.",
-			fr: "Échangez ce Pokémon contre l'un de vos Pokémon {L} de Banc.",
+			fr: "Échangez ce Pokémon contre l’un de vos Pokémon {L} de Banc.",
 			es: "Cambia este Pokémon por uno de tus Pokémon {L} en Banca.",
 			'es-mx': "Cambia este Pokémon por 1 de tus Pokémon {L} en Banca.",
 			de: "Tausche dieses Pokémon gegen 1 {L}-Pokémon auf deiner Bank aus.",
@@ -92,7 +92,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869841,
-				tcgplayer: 676042
+				tcgplayer: 676042,
+				cardtrader: 370868
 			}
 		}
 	],

@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Hyper Fang",
 				fr: "Croc de Mort",
-				de: "Hyperzahn"
+				de: "Hyperzahn",
+				it: "Iperzanna",
+				es: "Hipercolmillo"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
@@ -67,14 +69,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280043,
-				tcgplayer: 87963
+				tcgplayer: 87963,
+				cardtrader: 118255
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280043,
-				tcgplayer: 87963
+				tcgplayer: 87963,
+				cardtrader: 118255
 			}
 		},
 	],

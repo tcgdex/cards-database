@@ -5,7 +5,7 @@ const card: Card = {
 	name: {
 		en: "M Ampharos EX",
 		fr: "M-Pharamp EX",
-		es: "M-Ampharos EX",
+		es: "M Ampharos EX",
 		it: "M Ampharos EX",
 		pt: "M-Ampharos EX",
 		de: "M-Ampharos EX"
@@ -82,11 +82,16 @@ const card: Card = {
 
 	retreat: 3,
 	suffix: "EX",
-
-	thirdParty: {
-		cardmarket: 284269,
-		tcgplayer: 101510
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284269,
+				tcgplayer: 101510,
+				cardtrader: 110007
+			}
+		}
+	],
 }
 
 export default card

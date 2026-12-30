@@ -5,8 +5,8 @@ const card: Card = {
 	name: {
 		en: "Poké Kid",
 		fr: "Poké Enfant",
-		es: "Pokéchica",
-		it: "Poké Bimba",
+		es: "Pokéchico",
+		it: "Poké Bimbo",
 		pt: "Poké Criança",
 		de: "Poké-Kind"
 	},
@@ -28,16 +28,24 @@ const card: Card = {
 	trainerType: "Supporter",
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
-
-	thirdParty: {
-		cardmarket: 436959
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436959,
+				tcgplayer: 208503,
+				cardtrader: 129352
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436959,
+				tcgplayer: 208503,
+				cardtrader: 129352
+			}
+		}
+	],
 }
 
 export default card

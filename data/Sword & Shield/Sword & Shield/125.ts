@@ -58,12 +58,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436734,
+				tcgplayer: 208436,
+				cardtrader: 129261
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436734,
+				tcgplayer: 208436,
+				cardtrader: 129261
+			}
+		}
+	],
 
 	description: {
 		en: "Aided by the soft pads on its feet, it silently raids the food stores of other Pokémon. It survives off its ill-gotten gains.",
@@ -71,11 +83,6 @@ const card: Card = {
 	},
 
 	dexId: [827],
-
-	thirdParty: {
-		cardmarket: 436734,
-		tcgplayer: 208436
-	}
 }
 
 export default card

@@ -106,7 +106,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869689,
-			tcgplayer: 675890
+			tcgplayer: 675890,
+			cardtrader: 370716
 		}
 	},
 	{
@@ -114,7 +115,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870257,
-			tcgplayer: 677053
+			tcgplayer: 677053,
+			cardtrader: 371144
 		}
 	},
 	{
@@ -122,7 +124,8 @@ const card: Card = {
 		foil: "team-rocket",
 		thirdParty: {
 			cardmarket: 870258,
-			tcgplayer: 676913
+			tcgplayer: 676913,
+			cardtrader: 371003
 		}
 	},
 ],

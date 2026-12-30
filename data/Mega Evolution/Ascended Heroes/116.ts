@@ -21,7 +21,7 @@ const card: Card = {
 	dexId: [701],
 	hp: 250,
 	types: ["Fighting"],
-	stage: "Basic",
+	stage: "MEGA",
 
 	abilities: [{
 		type: "Ability",
@@ -87,7 +87,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869727,
-				tcgplayer: 675928
+				tcgplayer: 675928,
+				cardtrader: 370754
 			}
 		}
 	],

@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Swadloon",
 		fr: "Couverdure",
-		de: "Folikon"
+		de: "Folikon",
+		it: "Swadloon",
+		es: "Swadloon"
 	},
 
 	stage: "Stage2",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Slash",
 				fr: "Tranche",
-				de: "Schlitzer"
+				de: "Schlitzer",
+				it: "Lacerazione",
+				es: "Cuchillada"
 			},
 
 			damage: 30,
@@ -57,14 +61,16 @@ const card: Card = {
 			name: {
 				en: "Triple Cutter",
 				fr: "Triple Lame",
-				de: "Dreifachschnitt"
+				de: "Dreifachschnitt",
+				it: "Triplotaglio",
+				es: "Corte Triple"
 			},
 			effect: {
 				en: "Flip 3 coins. This attack does 60 damage times the number of heads.",
 				fr: "Lancez 3 pièces. Cette attaque inflige 60 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf 3 Münzen. Dieser Angriff fügt 60 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 60,
+			damage: "60×",
 
 		},
 	],
@@ -88,14 +94,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279973,
-				tcgplayer: 86686
+				tcgplayer: 86686,
+				cardtrader: 118113
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279973,
-				tcgplayer: 86686
+				tcgplayer: 86686,
+				cardtrader: 118113
 			}
 		},
 	],

@@ -91,7 +91,7 @@ const card: Card = {
 		},
 		{
 			type: "normal",
-			stamp: ["ross-cawthorn"],
+			stamp: ["ross-cawthon"],
 			thirdParty: {
 				tcgplayer: 480359,
 				cardmarket: 279030

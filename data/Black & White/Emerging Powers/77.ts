@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Metal Horns",
 				fr: "Cornes de Métal",
-				de: "Metallhörner"
+				de: "Metallhörner",
+				it: "Metalcorni",
+				es: "Cuernos Metálicos"
 			},
 			effect: {
 				en: "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon.",
@@ -56,7 +58,9 @@ const card: Card = {
 			name: {
 				en: "Sacred Sword",
 				fr: "Lame Sainte",
-				de: "Sanctoklinge"
+				de: "Sanctoklinge",
+				it: "Spadasolenne",
+				es: "Espadasanta"
 			},
 			effect: {
 				en: "This Pokémon can't use Sacred Sword during your next turn.",
@@ -94,14 +98,16 @@ const card: Card = {
 			type: 'holo',
 			thirdParty: {
 				cardmarket: 280042,
-				tcgplayer: 84377
+				tcgplayer: 84377,
+				cardtrader: 118253
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280042,
-				tcgplayer: 84377
+				tcgplayer: 84377,
+				cardtrader: 118253
 			}
 		},
 	],

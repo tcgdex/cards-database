@@ -90,12 +90,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436829,
+				tcgplayer: 208467,
+				cardtrader: 129301
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436829,
+				tcgplayer: 208467,
+				cardtrader: 129301
+			}
+		}
+	],
 
 	description: {
 		en: "Its body secretes oil that this Pokémon spreads over its nest as a coating to protect it from dust. Cinccino won't tolerate even a speck of the stuff.",
@@ -103,11 +115,6 @@ const card: Card = {
 	},
 
 	dexId: [573],
-
-	thirdParty: {
-		cardmarket: 436829,
-		tcgplayer: 208467
-	}
 }
 
 export default card

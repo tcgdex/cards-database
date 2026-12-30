@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Rufflet",
 		fr: "Furaiglon",
-		de: "Geronimatz"
+		de: "Geronimatz",
+		it: "Rufflet",
+		es: "Rufflet"
 	},
 
 	stage: "Stage1",
@@ -43,7 +45,9 @@ const card: Card = {
 			name: {
 				en: "Wing Attack",
 				fr: "Cru-Aile",
-				de: "Flügelschlag"
+				de: "Flügelschlag",
+				it: "Attacco d’Ala",
+				es: "Ataque Ala"
 			},
 
 			damage: 40,
@@ -58,7 +62,9 @@ const card: Card = {
 			name: {
 				en: "Brave Bird",
 				fr: "Rapace",
-				de: "Sturzflug"
+				de: "Sturzflug",
+				it: "Baldeali",
+				es: "Pájaro Osado"
 			},
 			effect: {
 				en: "This Pokémon does 30 damage to itself.",
@@ -96,14 +102,16 @@ const card: Card = {
 			type: 'holo',
 			thirdParty: {
 				cardmarket: 280053,
-				tcgplayer: 83950
+				tcgplayer: 83950,
+				cardtrader: 118276
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280053,
-				tcgplayer: 83950
+				tcgplayer: 83950,
+				cardtrader: 118276
 			}
 		},
 	],

@@ -77,12 +77,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436604,
+				tcgplayer: 208406,
+				cardtrader: 129209
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436604,
+				tcgplayer: 208406,
+				cardtrader: 129209
+			}
+		}
+	],
 
 	description: {
 		en: "Strong, but not too bright, this Pokémon can shatter even a skyscraper with its charging tackles.",
@@ -90,11 +102,6 @@ const card: Card = {
 	},
 
 	dexId: [111],
-
-	thirdParty: {
-		cardmarket: 436599,
-		tcgplayer: 208406
-	}
 }
 
 export default card

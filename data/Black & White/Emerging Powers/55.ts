@@ -38,7 +38,9 @@ const card: Card = {
 			name: {
 				en: "Mud-Slap",
 				fr: "Coud'Boue",
-				de: "Lehmschelle"
+				de: "Lehmschelle",
+				it: "Fangosberla",
+				es: "Bofetón Lodo"
 			},
 
 			damage: 40,
@@ -72,14 +74,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280020,
-				tcgplayer: 84965
+				tcgplayer: 84965,
+				cardtrader: 118208
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280020,
-				tcgplayer: 84965
+				tcgplayer: 84965,
+				cardtrader: 118208
 			}
 		},
 	],

@@ -80,7 +80,12 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "holo"
+			type: "holo",
+			thirdParty: {
+				cardmarket: 277300,
+				tcgplayer: 86661,
+				cardtrader: 115718
+			}
 		},
 	]
 }

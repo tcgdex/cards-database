@@ -58,12 +58,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436654,
+				tcgplayer: 208416,
+				cardtrader: 129228
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436654,
+				tcgplayer: 208416,
+				cardtrader: 129228
+			}
+		}
+	],
 
 	description: {
 		en: "It spews sand from its nostrils. While the enemy is blinded, it burrows into the ground to hide.",
@@ -71,11 +83,6 @@ const card: Card = {
 	},
 
 	dexId: [843],
-
-	thirdParty: {
-		cardmarket: 436654,
-		tcgplayer: 208416
-	}
 }
 
 export default card

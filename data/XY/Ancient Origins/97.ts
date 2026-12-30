@@ -97,11 +97,23 @@ const card: Card = {
 			de: "{title}: Wenn 1 deiner Pokémon zu diesem Pokémon wird, heile allen Schaden bei diesem Pokémon."
 		}
 	}],
-
-	thirdParty: {
-		cardmarket: 284278,
-		tcgplayer: 101519
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284278,
+				tcgplayer: 101519,
+				cardtrader: 110016
+			}
+		},
+		{
+			type: "holo",
+			size: "jumbo",
+			thirdParty: {
+				tcgplayer: 211510
+			}
+		}
+	],
 }
 
 export default card

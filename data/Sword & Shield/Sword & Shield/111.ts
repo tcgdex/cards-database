@@ -59,12 +59,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436674,
+				tcgplayer: 208420,
+				cardtrader: 129236
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436674,
+				tcgplayer: 208420,
+				cardtrader: 129236
+			}
+		}
+	],
 
 	description: {
 		en: "It's very curious, but its means of investigating things is to try to punch them with its tentacles. The search for food is what brings it onto land.",
@@ -72,11 +84,6 @@ const card: Card = {
 	},
 
 	dexId: [852],
-
-	thirdParty: {
-		cardmarket: 436674,
-		tcgplayer: 208420
-	}
 }
 
 export default card

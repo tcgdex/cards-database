@@ -28,17 +28,30 @@ const card: Card = {
 	trainerType: "Item",
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
-
-	thirdParty: {
-		cardmarket: 436914,
-		tcgplayer: 208490
-	}
+	variants: [
+		{
+			type: "normal"
+		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			thirdParty: {
+				tcgplayer: 476118
+			}
+		},
+		{
+			type: "reverse"
+		},
+		{
+			type: "reverse",
+			foil: "greatball",
+			thirdParty: {
+				cardmarket: 436914,
+				tcgplayer: 208490,
+				cardtrader: 129334
+			}
+		}
+	],
 }
 
 export default card

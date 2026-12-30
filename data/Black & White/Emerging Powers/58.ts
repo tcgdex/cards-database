@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Scarf Hold",
 				fr: "Kesa-Gatame",
-				de: "Schalhalter"
+				de: "Schalhalter",
+				it: "Immobilizzazione",
+				es: "Sujetabufanda"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon can't attack during your opponent's next turn.",
@@ -68,14 +70,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280023,
-				tcgplayer: 89900
+				tcgplayer: 89900,
+				cardtrader: 118214
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280023,
-				tcgplayer: 89900
+				tcgplayer: 89900,
+				cardtrader: 118214
 			}
 		},
 	],

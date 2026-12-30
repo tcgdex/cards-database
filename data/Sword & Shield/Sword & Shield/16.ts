@@ -52,12 +52,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436249,
+				tcgplayer: 208295,
+				cardtrader: 129057
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436249,
+				tcgplayer: 208295,
+				cardtrader: 129057
+			}
+		}
+	],
 
 	description: {
 		en: "Often found in gardens, this Pokémon has hairs on its body that it uses to assess its surroundings.",
@@ -65,11 +77,6 @@ const card: Card = {
 	},
 
 	dexId: [824],
-
-	thirdParty: {
-		cardmarket: 436249,
-		tcgplayer: 208295
-	}
 }
 
 export default card

@@ -90,11 +90,27 @@ const card: Card = {
 	description: {
 		en: "Legends say this Pokémon confounded opponents with its swift movements.",
 	},
-
-	thirdParty: {
-		cardmarket: 284193,
-		tcgplayer: 100619
-	}
+	variants: [
+		{
+			type: "normal"
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284193,
+				tcgplayer: 100619,
+				cardtrader: 109869
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284193,
+				tcgplayer: 100619,
+				cardtrader: 109869
+			}
+		}
+	],
 }
 
 export default card

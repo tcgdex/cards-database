@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Icicle Punch",
 				fr: "Poing Stalactite",
-				de: "Eiswatsche"
+				de: "Eiswatsche",
+				it: "Freddopugno",
+				es: "Puñetazo Gélido"
 			},
 
 			damage: 30,
@@ -64,14 +66,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279994,
-				tcgplayer: 84524
+				tcgplayer: 84524,
+				cardtrader: 118155
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279994,
-				tcgplayer: 84524
+				tcgplayer: 84524,
+				cardtrader: 118155
 			}
 		},
 	],

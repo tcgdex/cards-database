@@ -79,12 +79,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436464,
+				tcgplayer: 208363,
+				cardtrader: 129152
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436464,
+				tcgplayer: 208363,
+				cardtrader: 129152
+			}
+		}
+	],
 
 	description: {
 		en: "Its long tail serves as a ground to protect itself from its own high-voltage power.",
@@ -92,11 +104,6 @@ const card: Card = {
 	},
 
 	dexId: [26],
-
-	thirdParty: {
-		cardmarket: 436464,
-		tcgplayer: 208363
-	}
 }
 
 export default card

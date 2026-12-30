@@ -58,12 +58,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436254,
+				tcgplayer: 208296,
+				cardtrader: 129059
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436254,
+				tcgplayer: 208296,
+				cardtrader: 129059
+			}
+		}
+	],
 
 	description: {
 		en: "A constant collector of information, this Pokémon is very smart. Very strong is what it isn't.",
@@ -71,11 +83,6 @@ const card: Card = {
 	},
 
 	dexId: [824],
-
-	thirdParty: {
-		cardmarket: 436249,
-		tcgplayer: 208296
-	}
 }
 
 export default card

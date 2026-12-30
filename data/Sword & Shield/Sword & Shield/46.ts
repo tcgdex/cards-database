@@ -80,22 +80,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436384,
+				tcgplayer: 208345,
+				cardtrader: 129115
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436384,
+				tcgplayer: 208345,
+				cardtrader: 129115
+			}
+		}
+	],
 
 	description: {
 		en: "Its dorsal, pectoral, and tail fins wave elegantly in water. That is why it is known as the Water Dancer.",
 		de: "Seine Brust-, Rücken- und Schwanzflossen bewegen sich anmutig. Daher nennt man es den „Wassertänzer“."
 	},
-
-	thirdParty: {
-		cardmarket: 436379,
-		tcgplayer: 208345
-	}
 }
 
 export default card

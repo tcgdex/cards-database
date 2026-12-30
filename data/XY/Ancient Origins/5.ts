@@ -65,11 +65,24 @@ const card: Card = {
 	description: {
 		en: "It lies still in the same pose for days in its web, waiting for its unsuspecting prey to wander close.",
 	},
-
-	thirdParty: {
-		cardmarket: 284186,
-		tcgplayer: 101454
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284186,
+				tcgplayer: 101454,
+				cardtrader: 109857
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284186,
+				tcgplayer: 101454,
+				cardtrader: 109857
+			}
+		}
+	],
 }
 
 export default card

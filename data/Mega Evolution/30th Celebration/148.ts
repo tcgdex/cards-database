@@ -23,7 +23,7 @@ const card: Card = {
 
 	hp: 300,
 	types: ["Water"],
-	stage: "Basic",
+	stage: "Stage2",
 	suffix: "ex",
 
 	attacks: [{

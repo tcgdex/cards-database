@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Harden",
 				fr: "Armure",
-				de: "Härtner"
+				de: "Härtner",
+				it: "Rafforzatore",
+				es: "Fortaleza"
 			},
 			effect: {
 				en: "During your opponent's next turn, if this Pokémon would be damaged by an attack, prevent that attack's damage done to this Pokémon if that damage is 40 or less.",
@@ -54,7 +56,9 @@ const card: Card = {
 			name: {
 				en: "Headbutt",
 				fr: "Coup d'Boule",
-				de: "Kopfnuss"
+				de: "Kopfnuss",
+				it: "Bottintesta",
+				es: "Golpe Cabeza"
 			},
 
 			damage: 40,
@@ -81,14 +85,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280014,
-				tcgplayer: 88805
+				tcgplayer: 88805,
+				cardtrader: 118196
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280014,
-				tcgplayer: 88805
+				tcgplayer: 88805,
+				cardtrader: 118196
 			}
 		},
 	],

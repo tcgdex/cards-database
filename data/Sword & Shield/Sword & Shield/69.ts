@@ -86,12 +86,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436479,
+				tcgplayer: 208368,
+				cardtrader: 129158
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436479,
+				tcgplayer: 208368,
+				cardtrader: 129158
+			}
+		}
+	],
 
 	description: {
 		en: "This Pokémon flashes a bright light that blinds its prey. This creates an opening for it to deliver an electrical attack.",
@@ -99,11 +111,6 @@ const card: Card = {
 	},
 
 	dexId: [171],
-
-	thirdParty: {
-		cardmarket: 436479,
-		tcgplayer: 208368
-	}
 }
 
 export default card

@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Venipede",
 		fr: "Venipatte",
-		de: "Toxiped"
+		de: "Toxiped",
+		it: "Venipede",
+		es: "Venipede"
 	},
 
 	stage: "Stage1",
@@ -42,14 +44,16 @@ const card: Card = {
 			name: {
 				en: "Venoshock",
 				fr: "Choc Venin",
-				de: "Giftschock"
+				de: "Giftschock",
+				it: "Velenoshock",
+				es: "Cargatóxica"
 			},
 			effect: {
 				en: "If the Defending Pokémon is Poisoned, this attack does 60 more damage.",
 				fr: "Si le Pokémon Défenseur est Empoisonné, cette attaque inflige 60 dégâts supplémentaires.",
 				de: "Wenn das Verteidigende Pokémon vergiftet ist, fügt dieser Angriff 60 weitere Schadenspunkte zu."
 			},
-			damage: 10,
+			damage: "10+",
 
 		},
 		{
@@ -61,7 +65,9 @@ const card: Card = {
 			name: {
 				en: "Steamroller",
 				fr: "Bulldoboule",
-				de: "Quetschwalze"
+				de: "Quetschwalze",
+				it: "Rulloduro",
+				es: "Rodillo Púas"
 			},
 			effect: {
 				en: "This attack's damage isn't affected by Resistance.",
@@ -92,14 +98,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280004,
-				tcgplayer: 90571
+				tcgplayer: 90571,
+				cardtrader: 118175
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280004,
-				tcgplayer: 90571
+				tcgplayer: 90571,
+				cardtrader: 118175
 			}
 		},
 	],

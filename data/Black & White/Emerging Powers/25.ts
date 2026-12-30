@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Tackle",
 				fr: "Charge",
-				de: "Tackle"
+				de: "Tackle",
+				it: "Azione",
+				es: "Placaje"
 			},
 
 			damage: 10,
@@ -50,7 +52,9 @@ const card: Card = {
 			name: {
 				en: "Splatter",
 				fr: "Crépitement",
-				de: "Verspritzer"
+				de: "Verspritzer",
+				it: "Spruzzo",
+				es: "Esparcido"
 			},
 			effect: {
 				en: "Does 30 damage to one of your oppoent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -80,14 +84,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279990,
-				tcgplayer: 83732
+				tcgplayer: 83732,
+				cardtrader: 118147
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279990,
-				tcgplayer: 83732
+				tcgplayer: 83732,
+				cardtrader: 118147
 			}
 		},
 	],

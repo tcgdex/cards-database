@@ -99,11 +99,24 @@ const card: Card = {
 	description: {
 		en: "When the heavy rainfall season ends, it is drawn out by warm sunlight to dance in the open.",
 	},
-
-	thirdParty: {
-		cardmarket: 284185,
-		tcgplayer: 100616
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284185,
+				tcgplayer: 100616,
+				cardtrader: 109855
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284185,
+				tcgplayer: 100616,
+				cardtrader: 109855
+			}
+		}
+	],
 }
 
 export default card

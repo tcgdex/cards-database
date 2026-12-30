@@ -63,22 +63,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436299,
+				tcgplayer: 208305,
+				cardtrader: 129077
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436299,
+				tcgplayer: 208305,
+				cardtrader: 129077
+			}
+		}
+	],
 
 	description: {
 		en: "Its venom sacs produce a fluid that this Pokémon then heats up with the flame in its tail. This process creates Salandit's poisonous gas.",
 		de: "Es erhitzt die Körperflüssigkeit, die es in seinen Giftsäcken produziert, mit Flammen aus seiner Rute. Dadurch wird Giftgas freigesetzt."
 	},
-
-	thirdParty: {
-		cardmarket: 436299,
-		tcgplayer: 208305
-	}
 }
 
 export default card

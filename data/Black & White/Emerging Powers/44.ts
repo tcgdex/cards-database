@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Smack",
 				fr: "Claque",
-				de: "Klatscher"
+				de: "Klatscher",
+				it: "Schiaffo",
+				es: "Palmetazo"
 			},
 
 			damage: 20,
@@ -64,14 +66,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280009,
-				tcgplayer: 85846
+				tcgplayer: 85846,
+				cardtrader: 118185
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280009,
-				tcgplayer: 85846
+				tcgplayer: 85846,
+				cardtrader: 118185
 			}
 		},
 	],

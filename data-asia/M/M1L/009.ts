@@ -26,7 +26,7 @@ const card: Card = {
 	variants: [{"type": "normal"}],
 
 	evolveFrom: {
-		ja: "ダーテングGX",
+		ja: "コノハナ",
 	},
 
 	retreat: 2,

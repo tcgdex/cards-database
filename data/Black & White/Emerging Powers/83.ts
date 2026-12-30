@@ -36,14 +36,16 @@ const card: Card = {
 			name: {
 				en: "Powerful Slap",
 				fr: "Grosse Baffe",
-				de: "Kraftklatscher"
+				de: "Kraftklatscher",
+				it: "Schiaffettone",
+				es: "Tremendo Bofetón"
 			},
 			effect: {
 				en: "Flip a coin for each Energy attached to this Pokémon. This attack does 40 damage times the number of heads.",
 				fr: "Lancez une pièce pour chaque Énergie attachée à ce Pokémon. Cette attaque inflige 40 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf für jede an dieses Pokémon angelegte Energie 1 Münze. Dieser Angriff fügt 40 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 40,
+			damage: "40×",
 
 		},
 		{
@@ -55,7 +57,9 @@ const card: Card = {
 			name: {
 				en: "Heal Pulse",
 				fr: "Vibra Soin",
-				de: "Heilwoge"
+				de: "Heilwoge",
+				it: "Ondasana",
+				es: "Pulso Cura"
 			},
 			effect: {
 				en: "Heal 50 damage from 1 of your Pokémon.",
@@ -85,14 +89,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280048,
-				tcgplayer: 83661
+				tcgplayer: 83661,
+				cardtrader: 118266
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280048,
-				tcgplayer: 83661
+				tcgplayer: 83661,
+				cardtrader: 118266
 			}
 		},
 	],

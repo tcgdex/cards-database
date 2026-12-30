@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Powder Snow",
 				fr: "Poudreuse",
-				de: "Pulverschnee"
+				de: "Pulverschnee",
+				it: "Polneve",
+				es: "Nieve Polvo"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Asleep.",
@@ -54,7 +56,9 @@ const card: Card = {
 			name: {
 				en: "Rest",
 				fr: "Repos",
-				de: "Erholung"
+				de: "Erholung",
+				it: "Riposo",
+				es: "Descanso"
 			},
 			effect: {
 				en: "Heal 60 damage from this Pokémon. This Pokémon is now Asleep.",
@@ -84,14 +88,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 279993,
-				tcgplayer: 84523
+				tcgplayer: 84523,
+				cardtrader: 118153
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 279993,
-				tcgplayer: 84523
+				tcgplayer: 84523,
+				cardtrader: 118153
 			}
 		},
 	],

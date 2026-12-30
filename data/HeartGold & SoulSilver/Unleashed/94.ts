@@ -44,7 +44,7 @@ const card: Card = {
 		},
 		{
 			type: 'holo',
-			stamp: ["ross-cawthorn"],
+			stamp: ["ross-cawthon"],
 			thirdParty: {
 				cardmarket: 868168,
 				tcgplayer: 480498

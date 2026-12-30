@@ -57,22 +57,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436279,
+				tcgplayer: 208301,
+				cardtrader: 129069
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436279,
+				tcgplayer: 208301,
+				cardtrader: 129069
+			}
+		}
+	],
 
 	description: {
 		en: "While young, it has six gorgeous tails. When it grows, several new tails are sprouted.",
 		de: "In seiner Jugend hat es sechs hinreißende Schweife. Während es wächst, kommen noch weitere neue Schweife hinzu."
 	},
-
-	thirdParty: {
-		cardmarket: 436279,
-		tcgplayer: 208301
-	}
 }
 
 export default card

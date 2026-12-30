@@ -73,11 +73,24 @@ const card: Card = {
 	description: {
 		en: "Perhaps because they feel more at ease in a group, they stick to others they find. They end up looking like a cloud.",
 	},
-
-	thirdParty: {
-		cardmarket: 284236,
-		tcgplayer: 101477
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284236,
+				tcgplayer: 101477,
+				cardtrader: 109947
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284236,
+				tcgplayer: 101477,
+				cardtrader: 109947
+			}
+		}
+	],
 }
 
 export default card

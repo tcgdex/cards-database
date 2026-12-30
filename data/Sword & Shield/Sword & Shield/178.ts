@@ -5,10 +5,10 @@ const card: Card = {
 	name: {
 		en: "Professor's Research (Professor Magnolia)",
 		fr: "Recherches Professorales (Professeure Magnolia)",
-		es: "Investigación de Profesores",
-		it: "Ricerca Accademica",
-		pt: "Pesquisa de Professores",
-		de: "Forschung des Professors"
+		es: "Investigación de Profesores (Profesora Magnolia)",
+		it: "Ricerca Accademica (Prof.ssa Flora)",
+		pt: "Pesquisa de Professores (Profª Magnólia)",
+		de: "Forschung des Professors (Prof. Magnolica)"
 	},
 
 	illustrator: "Yusuke Ohmura",
@@ -28,12 +28,24 @@ const card: Card = {
 	trainerType: "Supporter",
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	}
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436984,
+				tcgplayer: 208508,
+				cardtrader: 129362
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436984,
+				tcgplayer: 208508,
+				cardtrader: 129362
+			}
+		}
+	]
 }
 
 export default card

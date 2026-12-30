@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Headbutt",
 				fr: "Coup d'Boule",
-				de: "Kopfnuss"
+				de: "Kopfnuss",
+				it: "Bottintesta",
+				es: "Golpe Cabeza"
 			},
 
 			damage: 10,
@@ -50,7 +52,9 @@ const card: Card = {
 			name: {
 				en: "Reckless Charge",
 				fr: "Attaque Imprudente",
-				de: "Waghalsiger Sturmangriff"
+				de: "Waghalsiger Sturmangriff",
+				it: "Carica Avventata",
+				es: "Carga Descuidada"
 			},
 			effect: {
 				en: "This Pokémon does 10 damage to itself.",
@@ -81,14 +85,16 @@ const card: Card = {
 			type: 'normal',
 			thirdParty: {
 				cardmarket: 280015,
-				tcgplayer: 88806
+				tcgplayer: 88806,
+				cardtrader: 118198
 			}
 		},
 		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280015,
-				tcgplayer: 88806
+				tcgplayer: 88806,
+				cardtrader: 118198
 			}
 		},
 	],

@@ -23,7 +23,7 @@ const card: Card = {
 
 	hp: 330,
 	types: ["Dragon"],
-	stage: "Basic",
+	stage: "Stage2",
 	suffix: "ex",
 
 	attacks: [{
