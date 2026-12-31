@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 160,
 	types: ["Metal"],
 
+	evolveFrom: {
+		ja: "Nのギギアル"
+	},
+
 	description: {
 		ja: "棘の 先から 強い 電撃を 発射。 赤いコアに たくさんの エネルギーを 蓄えている。",
 		'zh-tw': "會從尖刺的前端發出強力 電擊。紅色核心裡填充著 非常多的能量。",
@@ -26,31 +30,29 @@ const card: Card = {
 	stage: "Stage2",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "マグネブラスト",
 			'zh-tw': "磁力爆破",
 			'zh-cn': "磁力爆破"
 		},
 
-		damage: 50
+		damage: 50,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Metal", "Metal", "Colorless"],
-
 		name: {
 			ja: "トリプルスマッシュ",
 			'zh-tw': "三重粉碎",
 			'zh-cn': "三重粉碎"
 		},
 
-		damage: "120×",
-
 		effect: {
 			ja: "コインを3回投げ、オモテの数×120ダメージ。",
 			'zh-tw': "擲3次硬幣，造成正面出現的次數×120點傷害。",
 			'zh-cn': "擲3次硬幣，造成正面出現的次數×120點傷害。"
-		}
+		},
+
+		damage: "120×",
+		cost: ["Metal", "Metal", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -63,18 +65,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 3,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807653,
 				tcgplayer: 614917,
+				cardtrader: 318147,
 			},
 		},
-	],
-
-	retreat: 3,
-	regulationMark: "I"
+	]
 }
 
 export default card

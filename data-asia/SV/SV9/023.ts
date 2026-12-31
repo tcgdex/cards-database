@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 140,
 	types: ["Water"],
 
+	evolveFrom: {
+		ja: "ハスブレロ"
+	},
+
 	description: {
 		ja: "陽気な リズムの 音波を 受けると エネルギーを 作りだす 仕組みを 全身に 持っている。",
 		'zh-tw': "全身都有著獨特的結構， 讓牠一接收歡樂節奏的 音波就會製造出能量。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Water", "Water", "Colorless"],
-
 		name: {
 			ja: "ハイドロスプラッシュ",
 			'zh-tw': "水炮濺射",
 			'zh-cn': "水炮濺射"
 		},
 
-		damage: 130
+		damage: 130,
+		cost: ["Water", "Water", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -58,18 +61,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807610,
 				tcgplayer: 614874,
+				cardtrader: 317079,
 			},
 		},
 	],
-
-	retreat: 2,
-	regulationMark: "I",
 }
 
 export default card

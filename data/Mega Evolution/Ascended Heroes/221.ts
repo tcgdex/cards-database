@@ -57,6 +57,7 @@ const card: Card = {
 
 	description: {
 		en: "The pollen it releases contains poison. If this Pokémon is raised on clean water, the poison’s toxicity is increased.",
+		fr: "Plus l'eau dont il se nourrit est pure, plus le niveau de toxicité du pollen qu'il répand est élevé.",
 		de: "Es verstreut giftigen Pollen. Je sauberer das Wasser war, mit dem es gegossen wurde, desto stärker ist der Giftstoff."
 	},
 
@@ -65,7 +66,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869832,
-				tcgplayer: 676033
+				tcgplayer: 676033,
+				cardtrader: 370859
 			}
 		}
 	],

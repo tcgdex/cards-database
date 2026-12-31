@@ -3,6 +3,7 @@ import Set from '../Dragon Vault'
 
 const card: Card = {
 	name: {
+		de: "Milza",
 		en: "Axew",
 		fr: "Coupenotte",
 	},
@@ -66,10 +67,15 @@ const card: Card = {
 		en: "They use their tusks to crush the berries they eat. Repeated regrowth makes their tusks strong and sharp.",
 	},
 
-	thirdParty: {
-		cardmarket: 281012,
-		tcgplayer: 83670
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281012,
+				tcgplayer: 83670
+			}
+		},
+	],
 }
 
 export default card

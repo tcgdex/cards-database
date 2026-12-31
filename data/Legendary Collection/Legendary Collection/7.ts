@@ -64,6 +64,7 @@ const card: Card = {
 	},
 	{
 		type: "reverse",
+			foil: "firework",
 		thirdParty: {
 			tcgplayer: 84646
 		}
@@ -72,11 +73,13 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			tcgplayer: 84646,
-			cardmarket: 274772
+			cardmarket: 274772,
+			cardtrader: 121546
 		}
 	},
 	{
 		type: "reverse",
+			foil: "firework",
 		size: 'jumbo',
 		thirdParty: {
 			tcgplayer: 210843

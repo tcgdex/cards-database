@@ -3,6 +3,7 @@ import Set from '../Dragon Vault'
 
 const card: Card = {
 	name: {
+		de: "Sharfax",
 		en: "Fraxure",
 		fr: "Incisache",
 	},
@@ -73,10 +74,15 @@ const card: Card = {
 		en: "Since a broken tusk will not grow back, they diligently sharpen their tusks on river rocks after they've been fighting.",
 	},
 
-	thirdParty: {
-		cardmarket: 281014,
-		tcgplayer: 85559
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281014,
+				tcgplayer: 85559
+			}
+		},
+	],
 }
 
 export default card

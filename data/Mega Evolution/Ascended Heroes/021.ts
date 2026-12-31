@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "It lashes about with its tail to knock down its foe. It then tears up the fallen opponent with sharp claws.",
+		fr: "Il se sert de sa queue pour faire tomber ses adversaires. Une fois qu'ils sont au sol, il les lacère de ses griffes acérées.",
 		de: "Es schlägt mit dem Schwanz um sich und stößt damit seine Gegner um. Anschließend zerfetzt es die Gegner mit seinen scharfen Klauen."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869632,
-			tcgplayer: 675833
+			tcgplayer: 675833,
+			cardtrader: 370660
 		}
 	},
 	{
@@ -75,7 +77,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870172,
-			tcgplayer: 676870
+			tcgplayer: 676870,
+			cardtrader: 370960
 		}
 	},
 	{
@@ -83,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870171,
-			tcgplayer: 677010
+			tcgplayer: 677010,
+			cardtrader: 371101
 		}
 	},
 ],

@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Scyther",
 		fr: "Insécateur",
+		es: "Scyther",
 		it: "Scyther",
 		de: "Sichlor"
 	},
@@ -95,7 +96,7 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			stamp: ["1st-edition"],
+			subtype: "missing-expansion-symbol",
 			thirdParty: {
 				cardmarket: 273807,
 				tcgplayer: 45121
@@ -103,8 +104,12 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			subtype: "missing-expansion-symbol",
-		}
+			stamp: ["1st-edition"],
+			thirdParty: {
+				cardmarket: 273807,
+				tcgplayer: 45121
+			}
+		},
 	],
 }
 

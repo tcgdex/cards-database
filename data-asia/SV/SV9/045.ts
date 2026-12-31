@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 100,
 	types: ["Fighting"],
 
+	evolveFrom: {
+		ja: "ウリムー"
+	},
+
 	description: {
 		ja: "長い 体毛に 覆われていて 寒さに 強く 氷の キバは 雪が降ると さらに 太くなる。",
 		'zh-tw': "全身被長長的體毛覆蓋， 非常耐寒。冰的獠牙在 下雪時會變得更粗。",
@@ -26,25 +30,23 @@ const card: Card = {
 	stage: "Stage1",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "かいりき",
 			'zh-tw': "怪力",
 			'zh-cn': "怪力"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Fighting", "Fighting"],
-
 		name: {
 			ja: "キバでつく",
 			'zh-tw': "牙撞",
 			'zh-cn': "牙撞"
 		},
 
-		damage: 50
+		damage: 50,
+		cost: ["Fighting", "Fighting"]
 	}],
 
 	weaknesses: [{
@@ -52,18 +54,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 3,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807632,
 				tcgplayer: 614896,
+				cardtrader: 317091,
 			},
 		},
 	],
-
-	retreat: 3,
-	regulationMark: "I",
 }
 
 export default card

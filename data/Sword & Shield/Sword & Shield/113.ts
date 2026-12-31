@@ -93,12 +93,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436684,
+				tcgplayer: 208422,
+				cardtrader: 129240
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436684,
+				tcgplayer: 208422,
+				cardtrader: 129240
+			}
+		}
+	],
 
 	description: {
 		en: "A body made up of nothing but muscle makes the grappling moves this Pokémon performs with its tentacles tremendously powerful.",
@@ -106,11 +118,6 @@ const card: Card = {
 	},
 
 	dexId: [853],
-
-	thirdParty: {
-		cardmarket: 436684,
-		tcgplayer: 208422
-	}
 }
 
 export default card

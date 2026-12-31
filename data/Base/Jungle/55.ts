@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Mankey",
 		fr: "Férosinge",
+		es: "Mankey",
 		it: "Mankey",
 		de: "Menki"
 	},
@@ -91,7 +92,7 @@ const card: Card = {
 				cardmarket: 273852,
 				tcgplayer: 45158
 			}
-		}
+		},
 	],
 }
 

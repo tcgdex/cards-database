@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Reflect",
 				fr: "Protection",
-				de: "Reflektor"
+				de: "Reflektor",
+				it: "Riflesso",
+				es: "Reflejo"
 			},
 			effect: {
 				en: "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 40 (after applying Weakness and Resistance).",
@@ -54,7 +56,9 @@ const card: Card = {
 			name: {
 				en: "Telekinesis",
 				fr: "Lévikinésie",
-				de: "Telekinese"
+				de: "Telekinese",
+				it: "Telecinesi",
+				es: "Telequinesis"
 			},
 			effect: {
 				en: "Does 50 damage to 1 of your opponent's Pokémon. This attack's damage isn't affected by Weakness or Resistance.",
@@ -86,10 +90,24 @@ const card: Card = {
 		de: "Einst war es der Wächter einer Stadt aus uralten Zeiten. Wer sich in sein Revier wagt, lernt seine Psycho-Kräfte kennen."
 	},
 
-	thirdParty: {
-		cardmarket: 280006,
-		tcgplayer: 89204
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280006,
+				tcgplayer: 89204,
+				cardtrader: 118179
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280006,
+				tcgplayer: 89204,
+				cardtrader: 118179
+			}
+		},
+	],
 }
 
 export default card

@@ -4,6 +4,7 @@ import Set from "../SWSH Black Star Promos"
 const card: Card = {
 	dexId: [25],
 	set: Set,
+	illustrator: "AKIRA EGAWA",
 
 	name: {
 		fr: "Pikachu VMAX",

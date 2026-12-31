@@ -93,12 +93,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436784,
+				tcgplayer: 208446,
+				cardtrader: 129281
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436784,
+				tcgplayer: 208446,
+				cardtrader: 129281
+			}
+		}
+	],
 
 	description: {
 		en: "This Pokémon reigns supreme in the skies of the Galar region. The black luster of its steel body could drive terror into the heart of any foe.",
@@ -106,11 +118,6 @@ const card: Card = {
 	},
 
 	dexId: [823],
-
-	thirdParty: {
-		cardmarket: 436784,
-		tcgplayer: 208446
-	}
 }
 
 export default card

@@ -37,7 +37,7 @@ const card: Card = {
 
 		effect: {
 			en: "You may search your deck for any number of Pokémon that have \"Rotom\" in their name and put them onto your Bench. Then, shuffle your deck.",
-			fr: "Vous pouvez chercher dans votre deck le nombre voulu de Pokémon ayant \" Motisma \" dans leur nom, puis les placer sur votre Banc. Mélangez ensuite votre deck.",
+			fr: "Vous pouvez chercher dans votre deck le nombre voulu de Pokémon ayant « Motisma » dans leur nom, puis les placer sur votre Banc. Mélangez ensuite votre deck.",
 			es: "Puedes buscar en tu baraja cualquier cantidad de Pokémon que tengan \"Rotom\" en su nombre y ponerlos en tu Banca. Después, baraja las cartas de tu baraja.",
 			'es-mx': "Puedes buscar en tu mazo cualquier cantidad de Pokémon que tengan \"Rotom\" en su nombre y ponerlos en tu Banca. Después, baraja tu mazo.",
 			de: "Du kannst dein Deck nach beliebig vielen Pokémon durchsuchen, bei denen „Rotom“ zum Namen gehört, und sie auf deine Bank legen. Mische anschließend dein Deck.",
@@ -87,6 +87,7 @@ const card: Card = {
 
 	description: {
 		en: "Research continues on this Pokémon, which could be the power source of a unique motor.",
+		fr: "On étudie depuis longtemps sa capacité à servir de source d'énergie pour certains moteurs.",
 		de: "Dieses Pokémon wurde lange Zeit erforscht, um als Energiequelle für besondere Motoren zu dienen."
 	},
 
@@ -95,7 +96,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869703,
-			tcgplayer: 675904
+			tcgplayer: 675904,
+			cardtrader: 370730
 		}
 	},
 	{
@@ -103,7 +105,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870280,
-			tcgplayer: 676924
+			tcgplayer: 676924,
+			cardtrader: 371015
 		}
 	},
 	{
@@ -111,7 +114,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870279,
-			tcgplayer: 677064
+			tcgplayer: 677064,
+			cardtrader: 371156
 		}
 	},
 ],

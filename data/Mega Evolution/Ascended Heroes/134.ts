@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "Its skin has a rubbery elasticity, so it can reduce damage by defensively pulling its skin up to its neck.",
+		fr: "Il remonte sa peau jusqu'à son cou pour se protéger. Elle a une constitution élastique qui absorbe les coups.",
 		de: "Es nimmt eine Abwehrhaltung ein, indem es seine Haut bis zum Hals hochzieht. Da sie elastisch wie Gummi ist, nimmt es so weniger Schaden."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869745,
-			tcgplayer: 675946
+			tcgplayer: 675946,
+			cardtrader: 370772
 		}
 	},
 	{
@@ -75,7 +77,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870350,
-			tcgplayer: 676959
+			tcgplayer: 676959,
+			cardtrader: 371050
 		}
 	},
 	{
@@ -83,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870349,
-			tcgplayer: 677099
+			tcgplayer: 677099,
+			cardtrader: 371191
 		}
 	},
 ],

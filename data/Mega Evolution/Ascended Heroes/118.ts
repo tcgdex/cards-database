@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "Chunks of the surface of this Pokémon’s body that have grown old and flaked off have long been used for fuel as an alternative to coal.",
+		fr: "Au fil du temps, de petits morceaux de ce Pokémon se détachent. On s'en sert comme combustible à la place du charbon.",
 		de: "Bruchstücke der Oberfläche dieses Pokémon, die altersbedingt herabfallen, werden seit jeher als Brennstoffersatz für Steinkohle verwendet."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869729,
-			tcgplayer: 675930
+			tcgplayer: 675930,
+			cardtrader: 370756
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870322,
-			tcgplayer: 676945
+			tcgplayer: 676945,
+			cardtrader: 371036
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870321,
-			tcgplayer: 677085
+			tcgplayer: 677085,
+			cardtrader: 371177
 		}
 	},
 ],

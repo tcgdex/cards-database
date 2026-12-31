@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "Fire energy gathers in the pads of its feet, raising their temperature. Once hot, Scorbunny’s footpads can deal heavy damage to opponents.",
+		fr: "Lorsqu'il concentre son énergie incandescente dans ses coussinets, ses pattes deviennent brûlantes et il peut infliger d'énormes dégâts.",
 		de: "Die Ballen an seinen Läufen werden aufgrund der Feuer-Energie, die sich dort sammelt, sehr heiß und können Gegnern großen Schaden zufügen."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869647,
-			tcgplayer: 675848
+			tcgplayer: 675848,
+			cardtrader: 370674
 		}
 	},
 	{
@@ -75,7 +77,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870196,
-			tcgplayer: 676882
+			tcgplayer: 676882,
+			cardtrader: 370972
 		}
 	},
 	{
@@ -83,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870195,
-			tcgplayer: 677022
+			tcgplayer: 677022,
+			cardtrader: 371113
 		}
 	},
 ],

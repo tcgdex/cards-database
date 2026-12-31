@@ -29,7 +29,7 @@ const card: Card = {
 	dexId: [448],
 	hp: 340,
 	types: ["Fighting"],
-	stage: "Stage1",
+	stage: "MEGA",
 
 	attacks: [{
 		cost: ["Fighting"],
@@ -46,7 +46,7 @@ const card: Card = {
 
 		effect: {
 			en: "Attach up to 3 Basic {F} Energy cards from your discard pile to your Benched Pokémon in any way you like.",
-			fr: "Attachez jusqu'à 3 cartes Énergie {F} de base de votre pile de défausse à vos Pokémon de Banc comme il vous plaît.",
+			fr: "Attachez jusqu’à 3 cartes Énergie {F} de base de votre pile de défausse à vos Pokémon de Banc comme il vous plaît.",
 			es: "Une hasta 3 cartas de Energía {F} Básica de tu pila de descartes a tus Pokémon en Banca de la manera que desees.",
 			'es-mx': "Une hasta 3 cartas de Energía {F} Básica de tu pila de descartes a tus Pokémon en Banca de la manera que quieras.",
 			de: "Lege bis zu 3 Basis-{F}-Energiekarten aus deinem Ablagestapel beliebig an die Pokémon auf deiner Bank an.",
@@ -95,7 +95,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869724,
-				tcgplayer: 675925
+				tcgplayer: 675925,
+				cardtrader: 370751
 			}
 		}
 	],

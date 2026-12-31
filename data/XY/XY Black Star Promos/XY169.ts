@@ -3,6 +3,7 @@ import Set from '../XY Black Star Promos'
 
 const card: Card = {
 	name: {
+		de: "Knakracks Geistesbund",
 		en: "Garchomp Spirit Link",
 		fr: "Lien Spirituel Carchacrok"
 	},
@@ -11,7 +12,9 @@ const card: Card = {
 	rarity: "Promo",
 	category: "Trainer",
 	set: Set,
+
 	cameoDexIds: [445],
+
 	trainerType: "Tool",
 
 	effect: {

@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Omastar",
 		fr: "Amonistar",
+		es: "Omastar",
 		de: "Amoroso"
 	},
 
@@ -89,7 +90,14 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			foil: "galaxy",
+			subtype: "1999-2000-copyright",
+			thirdParty: {
+				cardmarket: 273901,
+				tcgplayer: 44442
+			}
+		},
+		{
+			type: "normal",
 			thirdParty: {
 				cardmarket: 273901,
 				tcgplayer: 44442
@@ -98,17 +106,12 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
 				cardmarket: 273901,
 				tcgplayer: 44442
 			}
 		},
-		{
-			type: "normal",
-			subtype: "1999-2000-copyright"
-		}
-	]
+	],
 }
 
 export default card

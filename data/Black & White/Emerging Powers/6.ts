@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Sewaddle",
 		fr: "Larveyette",
-		de: "Strawickl"
+		de: "Strawickl",
+		it: "Sewaddle",
+		es: "Sewaddle"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Grass Cocooning",
 				fr: "Cocon Vert",
-				de: "Pflanzenhülle"
+				de: "Pflanzenhülle",
+				it: "Erbocorazza",
+				es: "Abrigo Planta"
 			},
 			effect: {
 				en: "Heal 40 damage from this Pokémon.",
@@ -59,7 +63,9 @@ const card: Card = {
 			name: {
 				en: "Razor Leaf",
 				fr: "Tranch'Herbe",
-				de: "Rasierblatt"
+				de: "Rasierblatt",
+				it: "Foglielama",
+				es: "Hoja Afilada"
 			},
 
 			damage: 20,
@@ -81,10 +87,24 @@ const card: Card = {
 		de: "Es wandelt herabgefallenes Laub in Nährstoffe um. In Wäldern, wo es Folikon gibt, fühlen sich Pflanzen pudelwohl."
 	},
 
-	thirdParty: {
-		cardmarket: 279970,
-		tcgplayer: 89666
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279971,
+				tcgplayer: 89666,
+				cardtrader: 118108
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279971,
+				tcgplayer: 89666,
+				cardtrader: 118108
+			}
+		},
+	],
 }
 
 export default card

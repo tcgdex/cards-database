@@ -93,6 +93,7 @@ const card: Card = {
 
 	description: {
 		en: "A nocturnal Pokémon. Drawn by streetlights, they messily eat the leaves of trees lining boulevards.",
+		fr: "Ce Pokémon nocturne est attiré par les lueurs de la ville et aime les feuilles des arbres urbains.",
 		de: "Nachtaktives Pokémon, das vom Licht der Stadt angezogen wird und dort die Blätter der Bäume frisst."
 	},
 
@@ -101,7 +102,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				cardmarket: 869626,
-				tcgplayer: 675827
+				tcgplayer: 675827,
+				cardtrader: 370654
 			}
 		},
 		{
@@ -109,7 +111,8 @@ const card: Card = {
 			foil: "loveball",
 			thirdParty: {
 				cardmarket: 870160,
-				tcgplayer: 676864
+				tcgplayer: 676864,
+				cardtrader: 370954
 			}
 		},
 		{
@@ -117,7 +120,8 @@ const card: Card = {
 			foil: "energy",
 			thirdParty: {
 				cardmarket: 870159,
-				tcgplayer: 677004
+				tcgplayer: 677004,
+				cardtrader: 371095
 			}
 		},
 	],

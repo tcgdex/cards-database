@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Goldeen",
 		fr: "Poissirène",
+		es: "Goldeen",
 		it: "Goldeen",
 		de: "Goldini"
 	},
@@ -73,7 +74,7 @@ const card: Card = {
 				cardmarket: 273850,
 				tcgplayer: 45156
 			}
-		}
+		},
 	],
 }
 

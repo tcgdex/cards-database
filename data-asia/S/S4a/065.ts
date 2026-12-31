@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ピッピ",
 		'zh-tw': "皮皮"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "満月の夜 ピッピが 集まって ダンスを 踊るようすを 見ると しあわせに なれると 言われている。",
 		'zh-tw': "據說如果在滿月的夜晚看見皮皮們聚在一起跳舞，就能得到幸福。"
 	},
 
@@ -21,16 +23,19 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ひかるゆび",
 			'zh-tw': "閃耀指"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをねむりにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【睡眠】。"
 		},
 
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "マジカルショット",
 			'zh-tw': "魔法射擊"
 		},
 
@@ -44,7 +49,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [35]
 }
 
 export default card

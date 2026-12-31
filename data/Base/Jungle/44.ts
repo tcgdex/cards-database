@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Rapidash",
 		fr: "Galopa",
+		es: "Rapidash",
 		it: "Rapidash",
 		de: "Gallopa"
 	},
@@ -107,7 +108,7 @@ const card: Card = {
 				cardmarket: 273841,
 				tcgplayer: 45147
 			}
-		}
+		},
 	],
 }
 

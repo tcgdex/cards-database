@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Lickitung",
 		fr: "Excelangue",
+		es: "Lickitung",
 		it: "Lickitung",
 		de: "Schlurp"
 	},
@@ -106,7 +107,7 @@ const card: Card = {
 				cardmarket: 273835,
 				tcgplayer: 45141
 			}
-		}
+		},
 	],
 }
 

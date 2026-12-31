@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Drilbur",
 		fr: "Rototaupe",
-		de: "Rotomurf"
+		de: "Rotomurf",
+		it: "Drilbur",
+		es: "Drilbur"
 	},
 
 	stage: "Stage1",
@@ -43,7 +45,9 @@ const card: Card = {
 			name: {
 				en: "Dig",
 				fr: "Tunnel",
-				de: "Schaufler"
+				de: "Schaufler",
+				it: "Fossa",
+				es: "Excavar"
 			},
 			effect: {
 				en: "Flip a coin. If heads, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn.",
@@ -62,7 +66,9 @@ const card: Card = {
 			name: {
 				en: "Earthquake",
 				fr: "Séisme",
-				de: "Erdbeben"
+				de: "Erdbeben",
+				it: "Terremoto",
+				es: "Terremoto"
 			},
 			effect: {
 				en: "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -95,10 +101,24 @@ const card: Card = {
 		de: "Sein verworrener Bau liegt 100 Meter tief unter der Erde. Gelegentlich gräbt es auch U-Bahn-Schächte an."
 	},
 
-	thirdParty: {
-		cardmarket: 280021,
-		tcgplayer: 85337
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280022,
+				tcgplayer: 85337,
+				cardtrader: 118212
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280022,
+				tcgplayer: 85337,
+				cardtrader: 118212
+			}
+		},
+	],
 }
 
 export default card

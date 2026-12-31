@@ -13,7 +13,7 @@ const card: Card = {
 	category: "Pokemon",
 	set: Set,
 
-	dexId: [243],
+	dexId: [244, 243],
 	hp: 140,
 
 	types: [
@@ -80,7 +80,7 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 85276,
-				cardmarket: 279246
+				cardmarket: 279247
 			}
 		},
 	],

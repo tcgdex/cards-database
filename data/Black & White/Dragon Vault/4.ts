@@ -3,6 +3,7 @@ import Set from '../Dragon Vault'
 
 const card: Card = {
 	name: {
+		de: "Dragonir",
 		en: "Dragonair",
 		fr: "Draco",
 	},
@@ -75,10 +76,15 @@ const card: Card = {
 		en: "If its body takes on an aura, the weather changes instantly. It is said to live in seas and lakes.",
 	},
 
-	thirdParty: {
-		cardmarket: 281003,
-		tcgplayer: 84903
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281004,
+				tcgplayer: 84903
+			}
+		},
+	],
 }
 
 export default card

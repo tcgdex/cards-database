@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Bellsprout",
 		fr: "Chétiflor",
+		es: "Bellsprout",
 		it: "Bellsprout",
 		de: "Knofensa"
 	},
@@ -93,7 +94,7 @@ const card: Card = {
 				cardmarket: 273846,
 				tcgplayer: 45152
 			}
-		}
+		},
 	],
 }
 

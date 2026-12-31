@@ -38,7 +38,9 @@ const card: Card = {
 			name: {
 				en: "Mud-Slap",
 				fr: "Coud'Boue",
-				de: "Lehmschelle"
+				de: "Lehmschelle",
+				it: "Fangosberla",
+				es: "Bofetón Lodo"
 			},
 
 			damage: 40,
@@ -67,10 +69,24 @@ const card: Card = {
 		de: "Es führt seine beiden Klauen zusammen, dreht sich rapide um die eigene Achse und gräbt sich ratzfatz durch das Erdreich."
 	},
 
-	thirdParty: {
-		cardmarket: 280019,
-		tcgplayer: 84965
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280020,
+				tcgplayer: 84965,
+				cardtrader: 118208
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280020,
+				tcgplayer: 84965,
+				cardtrader: 118208
+			}
+		},
+	],
 }
 
 export default card

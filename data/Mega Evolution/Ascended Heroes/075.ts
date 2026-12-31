@@ -81,6 +81,7 @@ const card: Card = {
 
 	description: {
 		en: "It has an acute sense of hearing. It can easily hear a pin being dropped nearly 1,100 yards away.",
+		fr: "Ce Pokémon possède une ouïe très développée. Il peut facilement entendre une épingle tomber à 1 km de distance.",
 		de: "Es besitzt ein exzellentes Hörvermögen. Darum kann es eine Nadel fallen hören, selbst wenn sie 1 km entfernt ist."
 	},
 
@@ -89,7 +90,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869686,
-			tcgplayer: 675887
+			tcgplayer: 675887,
+			cardtrader: 370713
 		}
 	},
 	{
@@ -97,7 +99,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870254,
-			tcgplayer: 676911
+			tcgplayer: 676911,
+			cardtrader: 371001
 		}
 	},
 	{
@@ -105,7 +108,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870253,
-			tcgplayer: 677051
+			tcgplayer: 677051,
+			cardtrader: 371142
 		}
 	},
 ],

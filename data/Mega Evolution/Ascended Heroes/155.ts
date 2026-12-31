@@ -77,6 +77,7 @@ const card: Card = {
 
 	description: {
 		en: "When the interior part of its tail spins like a motor, Zekrom can generate many bolts of lightning to blast its surroundings.",
+		fr: "Lorsque sa queue se met à tourner comme un réacteur, il produit des éclairs qui transpercent tout autour de lui.",
 		de: "Rotiert das Innere seines Schweifs wie eine Turbine, werden dadurch unzählige Blitze erzeugt, welche die Umgebung durchzucken."
 	},
 
@@ -85,7 +86,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869766,
-			tcgplayer: 675967
+			tcgplayer: 675967,
+			cardtrader: 370793
 		}
 	},
 	{
@@ -110,7 +112,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870378,
-			tcgplayer: 676973
+			tcgplayer: 676973,
+			cardtrader: 371064
 		}
 	},
 	{
@@ -118,7 +121,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870377,
-			tcgplayer: 677113
+			tcgplayer: 677113,
+			cardtrader: 371205
 		}
 	},
 ],

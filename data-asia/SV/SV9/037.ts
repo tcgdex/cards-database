@@ -26,25 +26,23 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Psychic"],
-
 		name: {
 			ja: "かいてんアタック",
 			'zh-tw': "迴轉攻擊",
 			'zh-cn': "迴轉攻擊"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Psychic"]
 	}, {
-		cost: ["Psychic", "Psychic"],
-
 		name: {
 			ja: "ビーム",
 			'zh-tw': "光束",
 			'zh-cn': "光束"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Psychic", "Psychic"]
 	}],
 
 	weaknesses: [{
@@ -57,18 +55,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807624,
 				tcgplayer: 614888,
+				cardtrader: 317087,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

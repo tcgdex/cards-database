@@ -71,11 +71,11 @@ const card: Card = {
 
 		effect: {
 			en: "Move a {W} Energy from this Pokémon to 1 of your Benched Pokémon.",
-			fr: "Déplacez une Énergie {W} de ce Pokémon vers l'un de vos Pokémon de Banc.",
+			fr: "Déplacez une Énergie {W} de ce Pokémon vers l’un de vos Pokémon de Banc.",
 			es: "Mueve 1 Energía {W} de este Pokémon a uno de tus Pokémon en Banca.",
 			'es-mx': "Mueve 1 Energía {W} de este Pokémon a 1 de tus Pokémon en Banca.",
 			de: "Verschiebe 1 {W}-Energie von diesem Pokémon auf 1 Pokémon auf deiner Bank.",
-			it: "Sposta un'Energia {W} da questo Pokémon a uno di quelli nella tua panchina.",
+			it: "Sposta un’Energia {W} da questo Pokémon a uno di quelli nella tua panchina.",
 			pt: "Mova uma Energia {W} deste Pokémon para 1 dos seus Pokémon no Banco."
 		},
 
@@ -93,6 +93,7 @@ const card: Card = {
 
 	description: {
 		en: "It causes blizzards as it flies around with its huge, chill-emanating wings. Clean meltwater is its favorite thing to drink.",
+		fr: "Ce Pokémon provoque des blizzards en battant de ses grandes ailes, qui dégagent de l'air froid. Il aime l'eau pure de la neige fraîchement fondue.",
 		de: "Seine großen Flügel setzen beim Fliegen eine Eiseskälte frei, wodurch es Schneestürme auslöst. Klares Schmelzwasser trinkt es besonders gern."
 	},
 
@@ -101,7 +102,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869664,
-			tcgplayer: 675865
+			tcgplayer: 675865,
+			cardtrader: 370691
 		}
 	},
 	{
@@ -109,7 +111,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870222,
-			tcgplayer: 676895
+			tcgplayer: 676895,
+			cardtrader: 370985
 		}
 	},
 	{
@@ -117,7 +120,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870221,
-			tcgplayer: 677035
+			tcgplayer: 677035,
+			cardtrader: 371126
 		}
 	},
 ],

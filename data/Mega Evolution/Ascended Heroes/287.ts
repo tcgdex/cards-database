@@ -47,8 +47,8 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may search your deck for up to 5 Basic {D} Energy cards and attach them to your Marnie's Pokémon in any way you like. Then, shuffle your deck.",
-			fr: "Lorsque vous jouez ce Pokémon de votre main pour faire évoluer l'un de vos Pokémon pendant votre tour, vous pouvez chercher dans votre deck jusqu'à 5 cartes Énergie {D} de base et les attacher à vos Pokémon de Rosemary comme il vous plaît. Mélangez ensuite votre deck.",
+			en: "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may search your deck for up to 5 Basic {D} Energy cards and attach them to your Marnie’s Pokémon in any way you like. Then, shuffle your deck.",
+			fr: "Lorsque vous jouez ce Pokémon de votre main pour faire évoluer l’un de vos Pokémon pendant votre tour, vous pouvez chercher dans votre deck jusqu’à 5 cartes Énergie {D} de base et les attacher à vos Pokémon de Rosemary comme il vous plaît. Mélangez ensuite votre deck.",
 			es: "Cuando juegas este Pokémon de tu mano para hacer evolucionar a uno de tus Pokémon durante tu turno, puedes buscar en tu baraja hasta 5 cartas de Energía {D} Básica y unirlas a tus Pokémon de Roxy de la manera que desees. Después, baraja las cartas de tu baraja.",
 			'es-mx': "Cuando juegas este Pokémon de tu mano para hacer evolucionar a 1 de tus Pokémon durante tu turno, puedes buscar en tu mazo hasta 5 cartas de Energía {D} Básica y unirlas a tus Pokémon de Marnie de la manera que quieras. Después, baraja las cartas de tu mazo.",
 			de: "Wenn du dieses Pokémon aus deiner Hand spielst, um 1 deiner Pokémon während deines Zuges zu entwickeln, kannst du dein Deck nach bis zu 5 Basis-{D}-Energiekarten durchsuchen und sie beliebig an deine Marys Pokémon anlegen. Mische anschließend dein Deck.",
@@ -97,7 +97,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869898,
-				tcgplayer: 676099
+				tcgplayer: 676099,
+				cardtrader: 370924
 			}
 		}
 	],

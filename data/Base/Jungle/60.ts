@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Pikachu",
 		fr: "Pikachu",
+		es: "Pikachu",
 		it: "Pikachu",
 		de: "Pikachu"
 	},
@@ -96,7 +97,7 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["wotc"]
-		}
+		},
 	],
 }
 

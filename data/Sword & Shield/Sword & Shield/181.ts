@@ -29,17 +29,24 @@ const card: Card = {
 	trainerType: "Item",
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
-
-	thirdParty: {
-		cardmarket: 436999,
-		tcgplayer: 208514
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436999,
+				tcgplayer: 208514,
+				cardtrader: 129368
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436999,
+				tcgplayer: 208514,
+				cardtrader: 129368
+			}
+		}
+	],
 }
 
 export default card

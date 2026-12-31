@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Heisuke Kitazawa",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [492],
 	hp: 80,
@@ -42,15 +42,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "けとばす",
 			'zh-tw': "踢飛",
 			'zh-cn': "踢飛"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +58,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816718,
+				tcgplayer: 623314,
+				cardtrader: 325646,
+			},
+		},
+	]
 }
 
 export default card

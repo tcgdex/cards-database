@@ -69,6 +69,7 @@ const card: Card = {
 
 	description: {
 		en: "The more it eats, the more fuel it has to make the fire in its stomach stronger. This fills it with even more power.",
+		fr: "Plus il mange, plus il a de combustible pour attiser les flammes dans son estomac, ce qui lui permet de déployer davantage de puissance.",
 		de: "Je mehr es frisst, desto mehr Brennstoff hat es, um das Feuer in seinem Magen zu schüren und so seine Kraft zu erhöhen."
 	},
 
@@ -77,7 +78,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869641,
-			tcgplayer: 675842
+			tcgplayer: 675842,
+			cardtrader: 370668
 		}
 	},
 	{
@@ -85,7 +87,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870186,
-			tcgplayer: 676877
+			tcgplayer: 676877,
+			cardtrader: 370967
 		}
 	},
 	{
@@ -93,7 +96,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870185,
-			tcgplayer: 677017
+			tcgplayer: 677017,
+			cardtrader: 371108
 		}
 	},
 ],

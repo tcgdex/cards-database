@@ -19,25 +19,54 @@ export interface Serie {
 export type VariantType =  'normal' | 'holo' | 'reverse' | 'metal' | 'lenticular'
 export type VariantStamps = '1st-edition' | 'w-promo' | 'pre-release' | 'pokemon-center' | 'set-logo' | 'staff' | 'pikachu-tail'
 	| 'wotc' | 'd-edition-error' | '1st-edition-scratch-error' | "1st-edition-error" | '1st-movie' | '1st-movie-inverted'
-	| 'pokemon-4-ever' | 'pokemon-center-ny' | "winner" | '25th-celebration' | 'chris-fulop' | 'tsuguyoshi-yamato'
-	| 'reed-weichler' | 'kevin-nguyen' | 'professor-program' | 'takashi-yoneda' | 'michael-gonzalez' | 'curran-hill'
-	| 'jeremy-maron' | 'jimmy-ballard' | 'miska-saari' | 'hiroki-yano' | 'jason-klaczynski' | 'liao-fu-guan' | 'state-championships'
-	| 'national-championships' | 'gym-challenge' | 'city-championships' | 'jeremy-scharff-kim' | 'destiny-deoxys'
+	| 'pokemon-4-ever' | 'pokemon-center-ny'| '25th-celebration'
+	| 'professor-program'
+	| 'state-championships'
+	| 'national-championships' | 'gym-challenge' | 'city-championships' | 'destiny-deoxys'
 	| 'pokemon-day' | 'regional-championships' | 'international-championships' | 'stadium-challenge' | '10th-anniversary' | 'wizard-world-philadelphia'
-	| 'wizard-world-chicago' | 'comic-con' | 'nintendo-world' | 'gen-con' | 'akira-miyazaki' | 'tom-roos'
-	| 'pokemon-rocks-america' | 'jun-hasebe' | 'origins' | 'games-expo' | 'kraze-club' | 'dylan-lefavour'
-	| 'tristan-robinson' | 'paul-atanassov' | 'david-cohen' | 'tsubasa-nakamura' | 'worlds-2004' | 'worlds-2005' | 'worlds-2007' | 'finalist'
-	| 'quarter-finalist' | 'semi-finalist' | 'top-sixteen' | 'top-thirty-two' | 'worlds-2008' | 'worlds-2009'
-	| 'countdown-calendar' | 'michael-pramawat' | 'distributor-meeting' | 'mychael-bryan' | "stephen-silvestro"
-	| 'yuka-furusawa' | 'jason-martinez' | 'yuta-komatsuda' | 'origins-2008' | 'platinum' | 'worlds-2010'
-	| 'ross-cawthorn' | 'gustavo-wada' | 'christopher-kan' | 'player-rewards-program' | 'igor-costa'
-	| 'zachary-bokhari' | 'shuto-itagaki' | 'snowflake' | 'trick-or-trade' | 'horizons' | 'gamestop' | 'eb-games'
-	| 'illustration-contest-2022' | 'illustration-contest-2024' | 'worlds-2025' | 'top-eight' | "champion" | "poke-ball-league" | "great-ball-league" | "master-ball-league" | "ultra-ball-league" | "judge" | "asia-promo"
-	| "international-championship-europe" | "international-championship-latin-america" | "international-championship-north-america" | 'ace-trainer'
+	| 'wizard-world-chicago' | 'comic-con' | 'nintendo-world' | 'gen-con'
+	| 'pokemon-rocks-america' | 'origins' | 'games-expo' | 'kraze-club'
+	| 'countdown-calendar' | 'distributor-meeting'
+	| 'origins-2008' | 'platinum'
+	| 'player-rewards-program'
+	| 'snowflake' | 'trick-or-trade' | 'horizons' | 'gamestop' | 'eb-games'
+	| 'illustration-contest-2022' | 'illustration-contest-2024' | "poke-ball-league" | "great-ball-league" | "master-ball-league" | "ultra-ball-league" | "judge" | "asia-promo"
+	| "international-championship-europe" | "international-championship-latin-america" | "international-championship-north-america" | 'ace-trainer' | 'game-on'
 	| 'pikachu' | 'bulbasaur' | 'squirtle' | 'charmander' | 'pokeball' | '30th-pokeday' | 'mcdonalds' | 'pokemon-together' | 'rain-city' | 'tournament-collection' | 'fossil-museum'
-	| 'worlds-2024' | 'worlds-2023' | 'worlds-2022' | 'asia-2023-24' | 'thank-you' | 'jr-stamp-rally' | 'grey-star' | 'pop-tournament' | 'chase-moloney' | 'chicago-2009' | 'scrye' | 'inquest-gamer'
-	| 'jesse-parker' | 'gabriel-fernandez' | 'sakuya-ota' | 'shao-tong-yen' | 'poketour-99'
-	| 'jose-cruz-galindo-resendiz'
+	| 'asia-2023-24' | 'thank-you' | 'jr-stamp-rally' | 'grey-star' | 'pop-tournament' | 'chicago-2009' | 'scrye' | 'inquest-gamer'
+	| 'poketour-99'  
+	| '30th-anniversary' | 'toys-r-us' | 'build-a-bear'
+	// placement cards
+	| 'top-eight' | '4th-place' | '3rd-place' | '2nd-place' | '1st-place' | 'winner'
+	// worlds-style placements
+	| 'top-thirty-two'| 'top-sixteen' | 'quarter-finalist' | 'semi-finalist' | 'finalist' | 'champion'
+	// '00s worlds
+	| 'worlds-2004' | 'worlds-2005' | 'worlds-2006' | 'worlds-2007' | 'worlds-2008' | 'worlds-2009'
+	// '10s worlds
+	| 'worlds-2010' | 'worlds-2011' | 'worlds-2012' | 'worlds-2013' | 'worlds-2014' | 'worlds-2015' | 'worlds-2016' | 'worlds-2017'| 'worlds-2018' | 'worlds-2019' 
+	// '20s worlds
+	| 'worlds-2022' | 'worlds-2023' | 'worlds-2024' | 'worlds-2025' | 'worlds-2026'
+	// worlds deck player signatures
+	| 'chris-fulop' | 'kevin-nguyen' | 'reed-weichler' | 'tsuguyoshi-yamato' // 2004
+	| 'curran-hill' | 'jeremy-maron' | 'michael-gonzalez' | 'takashi-yoneda' // 2005
+	| 'hiroki-yano' | 'jason-klaczynski' | 'jimmy-ballard' | 'miska-saari' // 2006
+	| 'akira-miyazaki' | 'jeremy-scharff-kim' | 'jun-hasebe' | 'tom-roos' // 2007
+	| 'dylan-lefavour' | 'paul-atanassov' | 'tristan-robinson' // 2008 + jason-klaczynski
+	| 'david-cohen' | 'jason-martinez' | 'stephen-silvestro' | 'tsubasa-nakamura' // 2009
+	| 'michael-pramawat' | 'mychael-bryan' | 'yuka-furusawa' | 'yuta-komatsuda' // 2010
+	| 'christopher-kan' | 'gustavo-wada' | 'ross-cawthon' // 2011 + david-cohen
+	| 'chase-moloney' | 'igor-costa' | 'shuto-itagaki' | 'zachary-bokhari' // 2012
+	| 'clement-lamberton' | 'yugo-sato' | 'ian-whiton' // 2013 + jason-klaczynski
+	| 'andrew-estrada' | 'michikazu-tsuda' | 'trent-orndorff' | 'haruto-kobayashi' // 2014
+	| 'patrick-martinez' | 'jacob-van-wagner' | 'rowan-stavenow' | 'alejandro-ng-guzman' // 2015
+	| 'shunto-sadahiro' | 'jesper-eriksen' | 'cody-walinski' | 'shintaro-ito' // 2016
+	| 'naoto-suzuki' | 'diego-cassiraga' | 'kabu-fukase' // 2017 + zachary-bokhari
+	| 'pedro-eugenio-torres' | 'magnus-pedersen' | 'naohito-inoue' | 'robin-schulz' // 2018
+	| 'henry-brand' | 'haruki-miyamoto' | 'kaya-lichtleitner' // 2019 + shintaro-ito
+	| 'andre-chiasson' | 'ondrej-skubal' | 'sebastian-lashmet' | 'rikuto-ohashi' // 2022
+	| 'gabriel-fernandez' | 'tord-reklev' | 'vance-kelley' | 'shao-tong-yen' // 2023
+	| 'jesse-parker' | 'sakuya-ota' | 'fernando-cifuentes' | 'evan-pavelski' // 2024
+	| 'jose-cruz-galindo-resendiz' | 'liao-fu-guan' | 'riley-mckay' | 'yuya-okita' // 2025
 
 export interface variant_detailed {
 	/**
@@ -82,6 +111,7 @@ export interface variant_detailed {
 	 * - snowflake: a card that is stamped with a snowflake, available in the yearly advent calendar
 	 * - trick-or-trade: a card that is stamped with a pikachu-pumpkin, available in the yearly halloween/trick-or-trade boosters
 	 * - ace-trainer: a card that is stamped with a golden ACE TRAINER, won by getting 200 championship points in the season since 2025 season.
+	 * - game-on: a card that is stamped with "Pokémon Game On!", a regional exclusive promotional distribution in Southeast Asia.
 	 * - player-rewards-program: a card that is stamped with the player reward logo, available in the yearly player rewards program (play! pokemon prize pack)
 	 */
 	stamp?: Array<VariantStamps>
@@ -90,7 +120,8 @@ export interface variant_detailed {
 	 * for the holo & reverse, **optional** indicate which foil is used on the card
 	 */
 	foil?: 'pokeball' | 'greatball' | 'ultraball' | 'masterball' | 'gold' | 'cosmos' | 'galaxy' | 'starlight' | 'energy' | 'cracked-ice'
-	| 'mirror' | 'league' | 'player-reward' | 'professor-program' | 'tinsel' | 'loveball' | 'friendball' | 'quickball' | 'team-rocket' | 'duskball' | 'rainbow' | 'glitter'
+	| 'mirror' | 'league' | 'player-reward' | 'professor-program' | 'tinsel' | 'loveball' | 'friendball' | 'quickball' | 'team-rocket' | 'duskball' | 'rainbow' | 'glitter' | 'crosshatch' | 'firework'
+
 
 	/**
 	 * list of languages for which this variant is available
@@ -220,6 +251,7 @@ export interface Card {
 	 * - Rare Holo: https://www.tcgdex.net/database/Platinum/Platinum/1-Ampharos
 	 * - Rare Holo LV.X: https://www.tcgdex.net/database/Platinum/Platinum/122-Dialga-G
 	 * - Rare PRIME: https://www.tcgdex.net/database/HeartGold-&-SoulSilver/HeartGold-SoulSilver/105-Ampharos
+	 * - Rare Shining: https://www.tcgdex.net/database/Sun-&-Moon/Shining-Legends/9-Shining-Genesect
 	 * - Secret Rare: https://www.tcgdex.net/database/Sword-&-Shield/Shining-Fates/73-Alcremie-VMAX
 	 * - Shiny rare: https://www.tcgdex.net/database/Sword-&-Shield/Shining-Fates/SV001-Rowlet
 	 * - Shiny Ultra Rare: https://www.tcgdex.net/database/Scarlet-&-Violet/Paldean-Fates/213-Toedscruel-ex
@@ -233,17 +265,23 @@ export interface Card {
 			'Double rare' | 'Full Art Trainer' | 'Holo Rare' | 'Holo Rare V' |
 			'Holo Rare VMAX' | 'Holo Rare VSTAR' | 'Hyper rare' | 'Illustration rare' |
 			'LEGEND' | 'None' | 'Radiant Rare' | 'Rare' | 'Rare Holo' | 'Rare Holo LV.X' |
-			'Rare PRIME' | 'Secret Rare' | 'Shiny Ultra Rare' | 'Shiny rare' | 'Shiny rare V' |
+			'Rare PRIME' | 'Rare Shining' | 'Secret Rare' | 'Shiny Ultra Rare' | 'Shiny rare' | 'Shiny rare V' |
 			'Shiny rare VMAX' | 'Special illustration rare' | 'Ultra Rare' | 'Uncommon'
 			// Black White rare
 			| 'Black White Rare'
 			| 'Mega Hyper Rare'
+			| 'Mega Attack Rare'
 			| 'Triple Rare'
 			// Japanese Character Rares (since SM11b Dream League)
 			| 'Character Rare' | 'Character Super Rare'
+			// Futuristic Rare (30th Celebration)
+			| 'Futuristic Rare'
 			// Pokémon TCG Pocket Rarities
 			| 'One Diamond' | 'Two Diamond' | 'Three Diamond' | 'Four Diamond' | 'One Star' | 'Two Star' | 'Three Star' | 'Crown' | 'One Shiny' | 'Two Shiny'
-			| 'Promo'
+			| 'Promo' | 'Prism Star'
+			| 'Pikachu Rare'
+			// the red/green/blue Mew prints of 30th Celebration
+			| 'RGB Rare'
 
 	/**
 	 * Card Category

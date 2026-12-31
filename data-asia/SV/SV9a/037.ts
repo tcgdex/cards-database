@@ -26,25 +26,23 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "うしろげり",
 			'zh-tw': "後踢",
 			'zh-cn': "後踢"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Lightning", "Colorless"],
-
 		name: {
 			ja: "プチボルト",
 			'zh-tw': "小伏特",
 			'zh-cn': "小伏特"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Lightning", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -53,7 +51,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816690,
+				tcgplayer: 623283,
+				cardtrader: 324730,
+			},
+		},
+	]
 }
 
 export default card

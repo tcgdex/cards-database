@@ -42,21 +42,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "ダイナミックプレス",
 			'zh-tw': "極限壓制",
 			'zh-cn': "極限壓制"
 		},
 
-		damage: 140,
-
 		effect: {
 			ja: "このポケモンにも80ダメージ。",
 			'zh-tw': "這隻寶可夢也受到80點傷害。",
 			'zh-cn': "這隻寶可夢也受到80點傷害。"
-		}
+		},
+
+		damage: 140,
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -64,18 +63,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 4,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807662,
 				tcgplayer: 614926,
+				cardtrader: 317102,
 			},
 		},
-	],
-
-	retreat: 4,
-	regulationMark: "I"
+	]
 }
 
 export default card

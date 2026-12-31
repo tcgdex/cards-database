@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "It can deftly dodge its foe’s attacks while shooting fireballs from its nose. It roasts berries before it eats them.",
+		fr: "Il évite agilement les attaques ennemies et lance des boules de feu par le groin. Il aime griller des Baies pour les manger.",
 		de: "Es weicht flink gegnerischen Angriffen aus und schießt Feuerbälle aus seinem Rüssel. Bevor es Beeren verspeist, röstet es sie mit Flammen."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869640,
-			tcgplayer: 675841
+			tcgplayer: 675841,
+			cardtrader: 370667
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870184,
-			tcgplayer: 676876
+			tcgplayer: 676876,
+			cardtrader: 370966
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870183,
-			tcgplayer: 677016
+			tcgplayer: 677016,
+			cardtrader: 371107
 		}
 	},
 	{

@@ -53,12 +53,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436824,
+				tcgplayer: 208466,
+				cardtrader: 129299
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436824,
+				tcgplayer: 208466,
+				cardtrader: 129299
+			}
+		}
+	],
 
 	description: {
 		en: "The way it brushes away grime with its tail can be helpful when cleaning. But its focus on spotlessness can make cleaning more of a hassle.",
@@ -66,11 +78,6 @@ const card: Card = {
 	},
 
 	dexId: [572],
-
-	thirdParty: {
-		cardmarket: 436819,
-		tcgplayer: 208466
-	}
 }
 
 export default card

@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Grass", "Colorless"],
-
 		name: {
 			ja: "シェルヒット",
 			'zh-tw': "硬殼一擊",
 			'zh-cn': "硬殼一擊"
 		},
 
-		damage: 20,
-
 		effect: {
 			ja: "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージを受けない。",
 			'zh-tw': "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害。",
 			'zh-cn': "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害。"
-		}
+		},
+
+		damage: 20,
+		cost: ["Grass", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -48,18 +47,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 3,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807595,
 				tcgplayer: 614859,
+				cardtrader: 318128,
 			},
 		},
 	],
-
-	retreat: 3,
-	regulationMark: "I",
 }
 
 export default card

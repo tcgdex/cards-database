@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "It conceals itself in the mud of the seashore. Then it waits. When prey touch it, it delivers a jolt of electricity.",
+		fr: "Ce Pokémon guette ses proies en bord de mer, tapi dans la vase. Lorsque l'une d'elles le touche, il la paralyse avec une décharge électrique.",
 		de: "Es vergräbt sich im Morast der Meeresküste und lauert auf Beute. Wird es von dieser gestreift, lähmt es sie mit Strom."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869673,
-			tcgplayer: 675874
+			tcgplayer: 675874,
+			cardtrader: 370700
 		}
 	},
 	{
@@ -75,7 +77,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870234,
-			tcgplayer: 676901
+			tcgplayer: 676901,
+			cardtrader: 370991
 		}
 	},
 	{
@@ -83,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870233,
-			tcgplayer: 677041
+			tcgplayer: 677041,
+			cardtrader: 371132
 		}
 	},
 ],

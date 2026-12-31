@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Venonat",
 		fr: "Mimitoss",
+		es: "Venonat",
 		it: "Venonat",
 		de: "Bluzuk"
 	},
@@ -100,7 +101,7 @@ const card: Card = {
 				cardmarket: 273860,
 				tcgplayer: 45166
 			}
-		}
+		},
 	],
 }
 

@@ -72,10 +72,39 @@ const card: Card = {
 		de: "Aufgrund einer genetischen Anomalie kann es sehr schnell seine Form verändern."
 	},
 
-	thirdParty: {
-		cardmarket: 280411,
-		tcgplayer: 85091
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280412,
+				tcgplayer: 85091
+			}
+		},
+		{
+			type: 'reverse',
+			foil: 'crosshatch',
+			stamp: ['city-championships'],
+			thirdParty: {
+				cardmarket: 449458,
+				tcgplayer: 209530
+			}
+		},
+		{
+			type: 'reverse',
+			foil: 'crosshatch',
+			stamp: ['city-championships', 'staff'],
+			thirdParty: {
+				tcgplayer: 232886
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280412,
+				tcgplayer: 85091
+			}
+		},
+	],
 }
 
 export default card

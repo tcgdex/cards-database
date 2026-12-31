@@ -3,6 +3,7 @@ import Set from '../XY Black Star Promos'
 
 const card: Card = {
 	name: {
+		de: "Bibors Geistesbund",
 		en: "Beedrill Spirit Link",
 		fr: "Lien Spirituel Dardargnan"
 	},
@@ -11,7 +12,9 @@ const card: Card = {
 	rarity: "Promo",
 	category: "Trainer",
 	set: Set,
+
 	cameoDexIds: [15],
+
 	trainerType: "Tool",
 
 	effect: {

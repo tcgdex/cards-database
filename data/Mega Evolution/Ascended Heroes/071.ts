@@ -65,6 +65,7 @@ const card: Card = {
 
 	description: {
 		en: "When its wings catch the wind, the bones within produce electricity. This Pokémon dives into the ocean, catching prey by electrocuting them.",
+		fr: "Les os de ses ailes produisent de l'électricité grâce au vent. Pour chasser, ce Pokémon plonge dans la mer et électrocute ses proies.",
 		de: "Trifft Wind auf seine Flügel, erzeugen deren Knochen Strom. Es fängt Beute, indem es ins Meer taucht und ihr einen Stromschlag verpasst."
 	},
 
@@ -73,7 +74,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869682,
-			tcgplayer: 675883
+			tcgplayer: 675883,
+			cardtrader: 370709
 		}
 	},
 	{
@@ -81,7 +83,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870248,
-			tcgplayer: 676908
+			tcgplayer: 676908,
+			cardtrader: 370998
 		}
 	},
 	{
@@ -89,7 +92,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870247,
-			tcgplayer: 677048
+			tcgplayer: 677048,
+			cardtrader: 371139
 		}
 	},
 ],

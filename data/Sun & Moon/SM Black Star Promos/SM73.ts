@@ -18,6 +18,9 @@ const card: Card = {
 	dexId: [
 		758,
 	],
+
+	cameoDexIds: [757],
+
 	hp: 110,
 	types: [
 		"Psychic",
@@ -25,6 +28,7 @@ const card: Card = {
 	evolveFrom: {
 		en: "Salandit",
 		fr: "Tritox",
+		de: "Molunk"
 	},
 	stage: "Stage1",
 
@@ -89,6 +93,7 @@ const card: Card = {
 
 	description: {
 		en: "For some reason, only females have been found. It creates a reverse harem of male Salandit that it lives with.",
+		de: "Bisher wurden nur Weibchen entdeckt. Sie werden von männlichen Molunk verehrt und leben mit einer Gruppe von ihnen zusammen."
 	},
 
 	variants: [

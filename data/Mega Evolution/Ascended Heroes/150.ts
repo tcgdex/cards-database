@@ -43,6 +43,7 @@ const card: Card = {
 
 	description: {
 		en: "This Pokémon is full of life energy. It continually sheds its skin and grows steadily larger.",
+		fr: "Ce Pokémon est plein de vitalité. Il grandit de plus en plus chaque fois qu'il mue.",
 		de: "Dieses Pokémon strotzt vor Lebensenergie. Es häutet sich ständig und wird dadurch größer."
 	},
 
@@ -51,7 +52,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869761,
-			tcgplayer: 675962
+			tcgplayer: 675962,
+			cardtrader: 370788
 		}
 	},
 	{
@@ -67,7 +69,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870370,
-			tcgplayer: 676969
+			tcgplayer: 676969,
+			cardtrader: 371060
 		}
 	},
 	{
@@ -75,7 +78,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870369,
-			tcgplayer: 677109
+			tcgplayer: 677109,
+			cardtrader: 371201
 		}
 	},
 ],

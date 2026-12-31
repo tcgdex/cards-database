@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ジュラルドン",
 		'zh-tw': "鋁鋼龍"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "磨きあげた 金属の ような 体は 軽いうえに 硬いが 錆びやすいのが 欠点なのだ。",
 		'zh-tw': "身體猶如打磨過的金屬，雖然輕而堅硬，卻有著容易生鏽的弱點。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "メタルシャープナー",
 			'zh-tw': "金屬削卷"
 		},
 
 		effect: {
+			ja: "自分のトラッシュからエネルギーを1枚選び、自分のポケモンにつける。",
 			'zh-tw': "從自己的棄牌區選擇1張【鋼】能量卡，附於自己的寶可夢身上。"
 		},
 
@@ -32,6 +36,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "パワービーム",
 			'zh-tw': "强力光束"
 		},
 
@@ -50,7 +55,9 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [884]
 }
 
 export default card

@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Thundershock",
 				fr: "Éclair",
-				de: "Donnerschock"
+				de: "Donnerschock",
+				it: "Tuonoshock",
+				es: "Impactrueno"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
@@ -54,14 +56,16 @@ const card: Card = {
 			name: {
 				en: "Acrobatics",
 				fr: "Acrobatie",
-				de: "Akrobatik"
+				de: "Akrobatik",
+				it: "Acrobazia",
+				es: "Acróbata"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 20 more damage for each heads.",
 				fr: "Lancez 2 pièces. Cette attaque inflige 20 dégâts supplémentaires pour chaque côté face.",
 				de: "Wirf 2 Münzen. Dieser Angriff fügt 20 weitere Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 10,
+			damage: "10+",
 
 		},
 	],
@@ -80,10 +84,24 @@ const card: Card = {
 		de: "Im Flug entlädt es Strom, den es mit seinen Backentaschen erzeugt und in seinen Fluglappen gespeichert hat."
 	},
 
-	thirdParty: {
-		cardmarket: 279997,
-		tcgplayer: 85188
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279997,
+				tcgplayer: 85188,
+				cardtrader: 118161
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279997,
+				tcgplayer: 85188,
+				cardtrader: 118161
+			}
+		},
+	],
 }
 
 export default card

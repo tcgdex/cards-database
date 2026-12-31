@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Tackle",
 				fr: "Charge",
-				de: "Tackle"
+				de: "Tackle",
+				it: "Azione",
+				es: "Placaje"
 			},
 
 			damage: 10,
@@ -51,7 +53,9 @@ const card: Card = {
 			name: {
 				en: "Combustion",
 				fr: "Fournaise",
-				de: "Glühen"
+				de: "Glühen",
+				it: "Fuoco Continuo",
+				es: "Combustión"
 			},
 
 			damage: 30,
@@ -73,10 +77,24 @@ const card: Card = {
 		de: "Solang das Feuer in ihm brennt, rennt es rastlos durch die Gegend. Geht ihm das Brennmaterial aus, wird es schläfrig."
 	},
 
-	thirdParty: {
-		cardmarket: 279985,
-		tcgplayer: 84719
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279985,
+				tcgplayer: 84719,
+				cardtrader: 118137
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279985,
+				tcgplayer: 84719,
+				cardtrader: 118137
+			}
+		},
+	],
 }
 
 export default card

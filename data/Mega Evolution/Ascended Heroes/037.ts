@@ -73,6 +73,7 @@ const card: Card = {
 
 	description: {
 		en: "While it prides itself on its varied kicking moves, it can also deliver powerful headbutts once its flames have heated up its forehead.",
+		fr: "Sa maîtrise des différents types de coups de pied fait sa fierté, mais les coups de tête qu'il assène quand son front est brûlant sont aussi ravageurs.",
 		de: "Vielfältige Tritt-Attacken sind sein ganzer Stolz, aber ein Stoß mit seiner Stirn, die durch sein Feuer erhitzt wurde, hat es ebenfalls in sich."
 	},
 
@@ -81,7 +82,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869648,
-			tcgplayer: 675849
+			tcgplayer: 675849,
+			cardtrader: 370675
 		}
 	},
 	{
@@ -89,7 +91,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870198,
-			tcgplayer: 676883
+			tcgplayer: 676883,
+			cardtrader: 370973
 		}
 	},
 	{
@@ -97,7 +100,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870197,
-			tcgplayer: 677023
+			tcgplayer: 677023,
+			cardtrader: 371114
 		}
 	},
 ],

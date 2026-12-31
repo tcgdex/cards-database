@@ -3,6 +3,7 @@ import Set from '../Dragon Vault'
 
 const card: Card = {
 	name: {
+		de: "Ticket 1. Klasse",
 		en: "First Ticket",
 		fr: "Ticket Prioritaire",
 	},
@@ -19,10 +20,15 @@ const card: Card = {
 
 	trainerType: "Item",
 
-	thirdParty: {
-		cardmarket: 281019,
-		tcgplayer: 85470
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281019,
+				tcgplayer: 85470
+			}
+		},
+	],
 }
 
 export default card

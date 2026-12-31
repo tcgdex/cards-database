@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Joltik",
 		fr: "Statitik",
-		de: "Wattzapf"
+		de: "Wattzapf",
+		it: "Joltik",
+		es: "Joltik"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Gnaw",
 				fr: "Ronge",
-				de: "Nagen"
+				de: "Nagen",
+				it: "Rosicchiamento",
+				es: "Roer"
 			},
 
 			damage: 20,
@@ -56,7 +60,9 @@ const card: Card = {
 			name: {
 				en: "Stun Needle",
 				fr: "Para-Dard",
-				de: "Betäubungsnadel"
+				de: "Betäubungsnadel",
+				it: "Ago Paralizzante",
+				es: "Aguja Paralizante"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
@@ -82,10 +88,24 @@ const card: Card = {
 		de: "Wird es angegriffen, spuckt es mit vielen elektrisch geladenen Fäden um sich und baut sich eine Elektrobarriere."
 	},
 
-	thirdParty: {
-		cardmarket: 279999,
-		tcgplayer: 85611
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279999,
+				tcgplayer: 85611,
+				cardtrader: 118165
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279999,
+				tcgplayer: 85611,
+				cardtrader: 118165
+			}
+		},
+	],
 }
 
 export default card

@@ -42,21 +42,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "スパイクドロー",
 			'zh-tw': "扣殺抽出",
 			'zh-cn': "扣殺抽出"
 		},
 
-		damage: 20,
-
 		effect: {
 			ja: "自分の山札を2枚引く。",
 			'zh-tw': "從自己的牌庫抽出2張卡。",
 			'zh-cn': "從自己的牌庫抽出2張卡。"
-		}
+		},
+
+		damage: 20,
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -69,18 +68,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807654,
 				tcgplayer: 614918,
+				cardtrader: 317099,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

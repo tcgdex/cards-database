@@ -67,11 +67,23 @@ const card: Card = {
 		en: "Often found in forests and grasslands. It has a sharp, toxic barb of around two inches on top of its head.",
 		de: "Es lebt bevorzugt in Wäldern und in hohem Gras. Auf dem Kopf trägt es einen circa 5 cm langen, spitzen, giftigen Stachel."
 	},
-
-	thirdParty: {
-		cardmarket: 293362,
-		tcgplayer: 124018
-	}
+	
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293362,
+				tcgplayer: 124018
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293362,
+				tcgplayer: 124018
+			}
+		},
+	]
 }
 
 export default card

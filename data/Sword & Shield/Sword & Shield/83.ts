@@ -66,12 +66,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436539,
+				tcgplayer: 208388,
+				cardtrader: 129183
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436539,
+				tcgplayer: 208388,
+				cardtrader: 129183
+			}
+		}
+	],
 
 	description: {
 		en: "Born from gases, anyone would faint if engulfed by its gaseous body, which contains poison.",
@@ -79,11 +91,6 @@ const card: Card = {
 	},
 
 	dexId: [92],
-
-	thirdParty: {
-		cardmarket: 436539,
-		tcgplayer: 208388
-	}
 }
 
 export default card

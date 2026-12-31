@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Efoserp",
 		en: "Servine",
 	},
 
@@ -69,9 +70,22 @@ const card: Card = {
 		en: "When it gets dirty, its leaves can't be used in photosynthesis, so it always keeps itself clean.",
 	},
 
-	thirdParty: {
-		cardmarket: 281129
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281129,
+				tcgplayer: 89079
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281129,
+				tcgplayer: 89079
+			}
+		},
+	],
 }
 
 export default card

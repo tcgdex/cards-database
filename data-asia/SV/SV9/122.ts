@@ -9,24 +9,26 @@ const card: Card = {
 	},
 
 	illustrator: "Hideki Ishikawa",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {
 		ja: "相手のポケモンを1匹選び、そのポケモンについている「ポケモンのどうぐ」と「特殊エネルギー」を1枚ずつトラッシュする。"
 	},
 
+	trainerType: "Supporter",
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807709,
 				tcgplayer: 614998,
+				cardtrader: 318634,
 			},
 		},
-	],
-
-	trainerType: "Supporter"
+	]
 }
 
 export default card

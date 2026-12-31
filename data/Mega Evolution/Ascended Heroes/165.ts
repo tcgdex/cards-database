@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "It can’t stop itself from chasing moving things, and it runs in a circle, chasing its own tail.",
+		fr: "Il poursuit tout ce qui bouge. On le voit parfois courir en cercle, chassant sa propre queue.",
 		de: "Es muss Dinge, die sich bewegen, einfach jagen. Es rennt oft im Kreis und jagt seinen eigenen Schweif."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869776,
-			tcgplayer: 675977
+			tcgplayer: 675977,
+			cardtrader: 370803
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870392,
-			tcgplayer: 676980
+			tcgplayer: 676980,
+			cardtrader: 371071
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870391,
-			tcgplayer: 677120
+			tcgplayer: 677120,
+			cardtrader: 371212
 		}
 	},
 ],

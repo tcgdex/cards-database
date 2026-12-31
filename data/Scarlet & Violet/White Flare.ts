@@ -10,7 +10,8 @@ const set: Set = {
 		es: "Llama Blanca",
 		fr: "Flamme Blanche",
 		it: "Fuoco Bianco",
-		pt: "Fogo Branco"
+		pt: "Fogo Branco",
+		'es-mx': 'Llama Blanca'
 	},
 
 	serie: serie,

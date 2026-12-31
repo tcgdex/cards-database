@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Arktos",
 		en: "Articuno",
 	},
 
@@ -75,10 +76,22 @@ const card: Card = {
 		en: "A legendary bird Pokémon. It can create blizzards by freezing moisture in the air.",
 	},
 
-	thirdParty: {
-		cardmarket: 281183,
-		tcgplayer: 83653
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281183,
+				tcgplayer: 83653
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281183,
+				tcgplayer: 83653
+			}
+		},
+	],
 }
 
 export default card

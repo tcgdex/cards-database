@@ -77,6 +77,7 @@ const card: Card = {
 
 	description: {
 		en: "This Pokémon stores up energy in its lungs, then shoots it out. It takes care of Dreepy and battles alongside them until they’re all grown up.",
+		fr: "Il accumule de l'énergie dans ses poumons puis l'expulse. Il prend soin de son Fantyrm et se bat à ses côtés jusqu'à ce qu'il grandisse.",
 		de: "In der Lunge sammelt es Energie, die es dann abschießt. Es kümmert sich so lange um Grolldra, bis dieses ausgewachsen ist."
 	},
 
@@ -85,7 +86,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869770,
-			tcgplayer: 675971
+			tcgplayer: 675971,
+			cardtrader: 370797
 		}
 	},
 	{
@@ -93,7 +95,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870386,
-			tcgplayer: 676977
+			tcgplayer: 676977,
+			cardtrader: 371068
 		}
 	},
 	{
@@ -101,7 +104,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870385,
-			tcgplayer: 677117
+			tcgplayer: 677117,
+			cardtrader: 371209
 		}
 	},
 ],

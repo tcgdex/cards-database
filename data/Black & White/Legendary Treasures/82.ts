@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Stalobor",
 		en: "Excadrill-EX",
 	},
 
@@ -72,9 +73,15 @@ const card: Card = {
 
 	retreat: 3,
 
-	thirdParty: {
-		cardmarket: 281233
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281233,
+				tcgplayer: 85340
+			}
+		},
+	],
 }
 
 export default card

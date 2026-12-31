@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Hypnotic Gaze",
 				fr: "Regard Hypnotique",
-				de: "Hypnotischer Blick"
+				de: "Hypnotischer Blick",
+				it: "Ipnosguardo",
+				es: "Mirada Hipnótica"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Asleep.",
@@ -53,14 +55,16 @@ const card: Card = {
 			name: {
 				en: "Double Slap",
 				fr: "Torgnoles",
-				de: "Duplexhieb"
+				de: "Duplexhieb",
+				it: "Doppiasberla",
+				es: "Doblebofetón"
 			},
 			effect: {
 				en: "Flip 2 coins. This attack does 20 damage times the number of heads.",
 				fr: "Lancez 2 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf 2 Münzen. Dieser Angriff fügt 20 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 20,
+			damage: "20×",
 
 		},
 	],
@@ -79,10 +83,24 @@ const card: Card = {
 		de: "Die schleifenförmigen Fühler erhöhen seine Psycho-Kräfte. Es scheint stets irgendetwas anzustarren."
 	},
 
-	thirdParty: {
-		cardmarket: 280008,
-		tcgplayer: 85845
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280008,
+				tcgplayer: 85845,
+				cardtrader: 118183
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280008,
+				tcgplayer: 85845,
+				cardtrader: 118183
+			}
+		},
+	],
 }
 
 export default card

@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Gothorita",
 		fr: "Mesmérella",
-		de: "Hypnomorba"
+		de: "Hypnomorba",
+		it: "Gothorita",
+		es: "Gothorita"
 	},
 
 	stage: "Stage2",
@@ -66,14 +68,16 @@ const card: Card = {
 			name: {
 				en: "Madkinesis",
 				fr: "Mentalisme",
-				de: "Irrkinese"
+				de: "Irrkinese",
+				it: "Mentalismo",
+				es: "Mentalismo"
 			},
 			effect: {
 				en: "Does 20 more damage for each Psychic Energy attached to this Pokémon.",
 				fr: "Inflige 20 dégâts supplémentaires pour chaque Énergie Psychic attachée à ce Pokémon.",
 				de: "Dieser Angriff fügt 20 weitere Schadenspunkte für jede an dieses Pokémon angelegte {P}-Energie zu."
 			},
-			damage: 30,
+			damage: "30+",
 
 		},
 	],
@@ -92,10 +96,24 @@ const card: Card = {
 		de: "Durch seine mächtigen Psycho-Kräfte krümmt sich der Raum und Bilder eines Lichtjahre entfernten Ortes erscheinen."
 	},
 
-	thirdParty: {
-		cardmarket: 280012,
-		tcgplayer: 85851
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 280012,
+				tcgplayer: 85851,
+				cardtrader: 118191
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280012,
+				tcgplayer: 85851,
+				cardtrader: 118191
+			}
+		},
+	],
 }
 
 export default card

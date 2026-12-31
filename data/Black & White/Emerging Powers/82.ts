@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Tranquill",
 		fr: "Colombeau",
-		de: "Navitaub"
+		de: "Navitaub",
+		it: "Tranquill",
+		es: "Tranquill"
 	},
 
 	stage: "Stage2",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Tailwind",
 				fr: "Vent Arrière",
-				de: "Rückenwind"
+				de: "Rückenwind",
+				it: "Ventoincoda",
+				es: "Viento Afín"
 			},
 			effect: {
 				en: "Attach an Energy card from your hand to 1 of your Pokémon.",
@@ -60,14 +64,16 @@ const card: Card = {
 			name: {
 				en: "Feather Strike",
 				fr: "Tir de Plumes",
-				de: "Federschlag"
+				de: "Federschlag",
+				it: "Piumattacco",
+				es: "Ataque Pluma"
 			},
 			effect: {
 				en: "Flip a coin. If heads, this attack does 40 more damage. If tails, discard an Energy attached to the Defending Pokémon.",
 				fr: "Lancez une pièce. Si c'est face, cette attaque inflige 40 dégâts supplémentaires. Si c'est pile, défaussez une Énergie attachée au Pokémon Défenseur.",
 				de: "Wirf 1 Münze. Bei „Kopf“ fügt dieser Angriff 40 weitere Schadenspunkte zu. Lege bei „Zahl“ 1 an das Verteidigende Pokémon angelegte Energie auf den Ablagestapel deines Gegners."
 			},
-			damage: 40,
+			damage: "40+",
 
 		},
 	],
@@ -93,10 +99,31 @@ const card: Card = {
 		de: "Männliche Exemplare tragen eine Verzierung am Kopf. Lässt sich von Natur aus nur auf seinen Trainer ein."
 	},
 
-	thirdParty: {
-		cardmarket: 280047,
-		tcgplayer: 90160
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280047,
+				tcgplayer: 90160,
+				cardtrader: 118264
+			}
+		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			thirdParty: {
+				cardmarket: 371587
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280047,
+				tcgplayer: 90160,
+				cardtrader: 118264
+			}
+		},
+	],
 }
 
 export default card

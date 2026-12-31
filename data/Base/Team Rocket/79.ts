@@ -13,6 +13,8 @@ const card: Card = {
 	category: "Trainer",
 	set: Set,
 
+	cameoDexIds: [143],
+
 	effect: {
 		en: "Flip a coin. If heads, the Defending Pokémon is now Asleep.",
 		fr: "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Endormi.",
@@ -35,8 +37,8 @@ const card: Card = {
 				cardmarket: 274132,
 				tcgplayer: 89301
 			}
-		}
-	]
+		},
+	],
 }
 
 export default card

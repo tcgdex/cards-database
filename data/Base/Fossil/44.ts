@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Tentacruel",
 		fr: "Tentacruel",
+		es: "Tentacruel",
 		de: "Tentoxa"
 	},
 
@@ -85,7 +86,14 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			foil: "galaxy",
+			subtype: "1999-2000-copyright",
+			thirdParty: {
+				cardmarket: 273905,
+				tcgplayer: 44446
+			}
+		},
+		{
+			type: "normal",
 			thirdParty: {
 				cardmarket: 273905,
 				tcgplayer: 44446
@@ -94,17 +102,12 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
 				cardmarket: 273905,
 				tcgplayer: 44446
 			}
 		},
-		{
-			type: "normal",
-			subtype: "1999-2000-copyright"
-		}
-	]
+	],
 }
 
 export default card

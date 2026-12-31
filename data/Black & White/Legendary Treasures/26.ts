@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Ferkokel",
 		en: "Pignite",
 	},
 
@@ -70,10 +71,22 @@ const card: Card = {
 		en: "When its internal fire flares up, its movements grow sharper and faster. When it trouble, it emits smoke.",
 	},
 
-	thirdParty: {
-		cardmarket: 281177,
-		tcgplayer: 88063
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281177,
+				tcgplayer: 88063
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281177,
+				tcgplayer: 88063
+			}
+		},
+	],
 }
 
 export default card

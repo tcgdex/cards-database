@@ -9,12 +9,18 @@ const card: Card = {
 	},
 
 	illustrator: "5ban Graphics",
-	rarity: "None",
+	rarity: "Secret Rare",
 	category: "Pokemon",
+	dexId: [939],
 	hp: 280,
 	types: ["Lightning"],
+
+	evolveFrom: {
+		ja: "ナンジャモのズピカ"
+	},
+
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -24,22 +30,21 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の番に何回でも使える。自分の手札から「基本エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。"
+			ja: "自分の番に何回でも使える。自分の手札から「基本{L}エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。"
 		}
 	}],
 
 	attacks: [{
-		cost: ["Lightning", "Lightning", "Lightning", "Colorless"],
-
 		name: {
 			ja: "サンダーボルト"
 		},
 
-		damage: 230,
-
 		effect: {
 			ja: "次の自分の番、このポケモンはワザが使えない。"
-		}
+		},
+
+		damage: 230,
+		cost: ["Lightning", "Lightning", "Lightning", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -47,17 +52,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807717,
 				tcgplayer: 615006,
+				cardtrader: 318640,
 			},
 		},
-	],
-
-	retreat: 2
+	]
 }
 
 export default card

@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 140,
 	types: ["Fighting"],
 
+	evolveFrom: {
+		ja: "ペパーのノノクラゲ"
+	},
+
 	description: {
 		ja: "森の奥に 集団で 暮らす コロニーを 作る。 よそ者が 近寄ることを ひどく 嫌う。",
 		'zh-tw': "會在森林深處建造 集體生活用的聚落。 極為厭惡有外來者靠近。",
@@ -26,8 +30,6 @@ const card: Card = {
 	stage: "Stage1",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "ひっぱる",
 			'zh-tw': "拉扯",
@@ -38,23 +40,23 @@ const card: Card = {
 			ja: "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。",
 			'zh-tw': "選擇1隻對手的備戰寶可夢，與戰鬥寶可夢互換。",
 			'zh-cn': "選擇1隻對手的備戰寶可夢，與戰鬥寶可夢互換。"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "とつげき",
 			'zh-tw': "突擊",
 			'zh-cn': "突擊"
 		},
 
-		damage: 120,
-
 		effect: {
 			ja: "このポケモンにも30ダメージ。",
 			'zh-tw': "這隻寶可夢也受到30點傷害。",
 			'zh-cn': "這隻寶可夢也受到30點傷害。"
-		}
+		},
+
+		damage: 120,
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -63,7 +65,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816701,
+				tcgplayer: 623294,
+				cardtrader: 324735,
+			},
+		},
+	]
 }
 
 export default card

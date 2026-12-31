@@ -83,6 +83,7 @@ const card: Card = {
 
 	description: {
 		en: "Its peach-shaped shell serves as storage for a potent poison. It makes poisonous mochi and serves them to people and Pokémon.",
+		fr: "Il conserve du poison dans sa carapace en forme de pêche. Il s'en sert pour préparer des mochis qu'il donne aux êtres humains et aux Pokémon.",
 		de: "In der wie ein Pfirsich geformten Schale speichert es Gift und stellt daraus giftige Mochi her, die es Menschen und Pokémon anbietet."
 	},
 
@@ -91,7 +92,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869754,
-			tcgplayer: 675955
+			tcgplayer: 675955,
+			cardtrader: 370781
 		}
 	},
 	{
@@ -99,7 +101,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870360,
-			tcgplayer: 676964
+			tcgplayer: 676964,
+			cardtrader: 371055
 		}
 	},
 	{
@@ -107,7 +110,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870359,
-			tcgplayer: 677104
+			tcgplayer: 677104,
+			cardtrader: 371196
 		}
 	},
 ],

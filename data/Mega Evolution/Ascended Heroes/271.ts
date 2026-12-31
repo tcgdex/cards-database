@@ -24,12 +24,12 @@ const card: Card = {
 
 	suffix: "ex",
 	illustrator: "DOM",
-	rarity: "Ultra Rare",
+	rarity: "Mega Attack Rare",
 	category: "Pokemon",
 	dexId: [149],
 	hp: 370,
 	types: ["Dragon"],
-	stage: "Stage2",
+	stage: "MEGA",
 
 	abilities: [{
 		type: "Ability",
@@ -89,7 +89,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869882,
-				tcgplayer: 676083
+				tcgplayer: 676083,
+				cardtrader: 370909
 			}
 		}
 	],

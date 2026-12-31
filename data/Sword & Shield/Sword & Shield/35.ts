@@ -92,12 +92,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436329,
+				tcgplayer: 208313,
+				cardtrader: 129093
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436329,
+				tcgplayer: 208313,
+				cardtrader: 129093
+			}
+		}
+	],
 
 	description: {
 		en: "It juggles a pebble with its feet, turning it into a burning soccer ball. Its shots strike opponents hard and leave them scorched.",
@@ -105,11 +117,6 @@ const card: Card = {
 	},
 
 	dexId: [815],
-
-	thirdParty: {
-		cardmarket: 427226,
-		tcgplayer: 208313
-	}
 }
 
 export default card

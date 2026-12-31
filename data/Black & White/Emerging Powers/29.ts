@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Icicle Punch",
 				fr: "Poing Stalactite",
-				de: "Eiswatsche"
+				de: "Eiswatsche",
+				it: "Freddopugno",
+				es: "Puñetazo Gélido"
 			},
 
 			damage: 30,
@@ -59,10 +61,24 @@ const card: Card = {
 		de: "Der Schleim, der stets aus seiner Nase hängt, treibt seine Attacken an. Zieht es ihn hoch, steht ein Angriff bevor."
 	},
 
-	thirdParty: {
-		cardmarket: 279993,
-		tcgplayer: 84524
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279994,
+				tcgplayer: 84524,
+				cardtrader: 118155
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279994,
+				tcgplayer: 84524,
+				cardtrader: 118155
+			}
+		},
+	],
 }
 
 export default card

@@ -3,6 +3,7 @@ import Set from '../XY Black Star Promos'
 
 const card: Card = {
 	name: {
+		de: "Yveltal EX",
 		en: "Yveltal-EX",
 		fr: "Yveltal-EX"
 	},
@@ -14,6 +15,9 @@ const card: Card = {
 	dexId: [
 		717,
 	],
+
+	cameoDexIds: [716],
+
 	hp: 170,
 	types: [
 		"Darkness",

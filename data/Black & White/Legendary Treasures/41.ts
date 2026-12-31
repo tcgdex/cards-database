@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Mebrana",
 		en: "Palpitoad",
 	},
 
@@ -69,10 +70,22 @@ const card: Card = {
 		en: "It lives in the water and on land. It uses its long, sticky tongue to capture prey.",
 	},
 
-	thirdParty: {
-		cardmarket: 281192,
-		tcgplayer: 87926
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281192,
+				tcgplayer: 87926
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281192,
+				tcgplayer: 87926
+			}
+		},
+	],
 }
 
 export default card

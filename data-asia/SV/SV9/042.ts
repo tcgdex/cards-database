@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 70,
 	types: ["Psychic"],
 
+	evolveFrom: {
+		ja: "リーリエのアブリー"
+	},
+
 	description: {
 		ja: "落ちこんでいる 人や ポケモンの 気持ちを 感じ取っては 手作りの 花粉団子で 元気づけたりする。",
 		'zh-tw': "只要感覺到人類或寶可夢 沮喪的情緒，就會送上 自製的花粉團來為其打氣。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Psychic"],
-
 		name: {
 			ja: "マジカルショット",
 			'zh-tw': "魔法射擊",
 			'zh-cn': "魔法射擊"
 		},
 
-		damage: 50
+		damage: 50,
+		cost: ["Psychic"]
 	}],
 
 	weaknesses: [{
@@ -58,18 +61,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 0,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807629,
 				tcgplayer: 614893,
+				cardtrader: 318135,
 			},
 		},
-	],
-
-	retreat: 0,
-	regulationMark: "I"
+	]
 }
 
 export default card

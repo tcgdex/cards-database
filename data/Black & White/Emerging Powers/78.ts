@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Hyper Fang",
 				fr: "Croc de Mort",
-				de: "Hyperzahn"
+				de: "Hyperzahn",
+				it: "Iperzanna",
+				es: "Hipercolmillo"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
@@ -62,10 +64,24 @@ const card: Card = {
 		de: "Hortet in seinen Backentaschen Futter, um tagelang Wache stehen zu können, und gibt Kameraden über seine Rute Signale."
 	},
 
-	thirdParty: {
-		cardmarket: 280043,
-		tcgplayer: 87963
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280043,
+				tcgplayer: 87963,
+				cardtrader: 118255
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280043,
+				tcgplayer: 87963,
+				cardtrader: 118255
+			}
+		},
+	],
 }
 
 export default card

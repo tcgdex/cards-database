@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Rear Guard",
 				fr: "Garde Arrière",
-				de: "Rückendeckung"
+				de: "Rückendeckung",
+				it: "Retrodifesa",
+				es: "Retaguardia"
 			},
 			effect: {
 				en: "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 30 (after applying Weakness and Resistance).",
@@ -53,7 +55,9 @@ const card: Card = {
 			name: {
 				en: "Gust",
 				fr: "Tornade",
-				de: "Windstoß"
+				de: "Windstoß",
+				it: "Raffica",
+				es: "Tornado"
 			},
 
 			damage: 20,
@@ -82,10 +86,24 @@ const card: Card = {
 		de: "Es schlüpft in einen passenden Schädel, um sein Hinterteil zu schützen, und scheucht schwache Pokémon umher."
 	},
 
-	thirdParty: {
-		cardmarket: 280033,
-		tcgplayer: 90429
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280033,
+				tcgplayer: 90429,
+				cardtrader: 118235
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280033,
+				tcgplayer: 90429,
+				cardtrader: 118235
+			}
+		},
+	],
 }
 
 export default card

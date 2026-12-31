@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ゴース",
 		'zh-tw': "鬼斯"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "ガスから 生まれた 生命体。 毒を含んだ ガスの 体に 包まれると だれでも 気絶する。",
 		'zh-tw': "從氣體中誕生的生命體。若被牠那有毒氣體形成的身體裹住，不管是誰都會昏迷。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ぱっときえる",
 			'zh-tw': "憑空消失"
 		},
 
 		effect: {
+			ja: "このポケモンと、ついているすべてのカードを、手札にもどす。",
 			'zh-tw': "將這隻寶可夢與附加的卡，全部放回手牌。"
 		},
 
@@ -43,7 +47,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [92]
 }
 
 export default card

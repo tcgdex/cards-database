@@ -42,21 +42,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "おいつめる",
 			'zh-tw': "窮追不捨",
 			'zh-cn': "窮追不捨"
 		},
 
-		damage: 20,
-
 		effect: {
 			ja: "次の相手の番、このワザを受けたポケモンは、にげられない。",
 			'zh-tw': "在下個對手的回合，受到這個招式的寶可夢無法撤退。",
 			'zh-cn': "在下個對手的回合，受到這個招式的寶可夢無法撤退。"
-		}
+		},
+
+		damage: 20,
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -64,18 +63,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807593,
 				tcgplayer: 614857,
+				cardtrader: 318126,
 			},
 		},
 	],
-
-	retreat: 2,
-	regulationMark: "I",
 }
 
 export default card

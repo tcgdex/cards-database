@@ -53,12 +53,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436469,
+				tcgplayer: 208366,
+				cardtrader: 129154
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436469,
+				tcgplayer: 208366,
+				cardtrader: 129154
+			}
+		}
+	],
 
 	description: {
 		en: "On the dark ocean floor, its only means of communication is its constantly flashing lights.",
@@ -66,11 +78,6 @@ const card: Card = {
 	},
 
 	dexId: [170],
-
-	thirdParty: {
-		cardmarket: 436469,
-		tcgplayer: 208366
-	}
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Muk",
 		fr: "Grotadmorv",
+		es: "Muk",
 		de: "Sleimok"
 	},
 
@@ -90,7 +91,6 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
-			foil: "galaxy",
 			thirdParty: {
 				cardmarket: 273874,
 				tcgplayer: 44422
@@ -99,13 +99,12 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
 				cardmarket: 273874,
 				tcgplayer: 44422
 			}
 		},
-	]
+	],
 }
 
 export default card

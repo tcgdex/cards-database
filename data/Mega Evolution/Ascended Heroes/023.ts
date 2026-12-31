@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "Its lava body can cool and chip away at times, but a magma bath will heal it right up.",
+		fr: "Lorsqu'il se refroidit, son corps constitué de lave peut parfois se fissurer. Il lui suffit alors de s'immerger dans le magma pour se régénérer.",
 		de: "Es kommt vor, dass sein Lavakörper zu bröckeln beginnt, wenn er auskühlt. Badet es in Magma, regeneriert es sich aber wieder."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869634,
-			tcgplayer: 675835
+			tcgplayer: 675835,
+			cardtrader: 370661
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870174,
-			tcgplayer: 676871
+			tcgplayer: 676871,
+			cardtrader: 370961
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870173,
-			tcgplayer: 677011
+			tcgplayer: 677011,
+			cardtrader: 371102
 		}
 	},
 ],

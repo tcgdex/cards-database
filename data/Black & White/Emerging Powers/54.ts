@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Hone Claws",
 				fr: "Aiguisage",
-				de: "Klauenwetzer"
+				de: "Klauenwetzer",
+				it: "Unghiaguzze",
+				es: "Afilagarras"
 			},
 			effect: {
 				en: "During your next turn, each of this Pokémon's attacks does 30 more damage (before applying Weakness and Resistance).",
@@ -52,7 +54,9 @@ const card: Card = {
 			name: {
 				en: "Scratch",
 				fr: "Griffe",
-				de: "Kratzer"
+				de: "Kratzer",
+				it: "Graffio",
+				es: "Arañazo"
 			},
 
 			damage: 10,
@@ -81,10 +85,24 @@ const card: Card = {
 		de: "Es gräbt sich mit 50 km/h durch das Erdreich und kann beinahe schon mit den Autos an der Oberfläche Schritt halten."
 	},
 
-	thirdParty: {
-		cardmarket: 280019,
-		tcgplayer: 84964
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280019,
+				tcgplayer: 84964,
+				cardtrader: 118206
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280019,
+				tcgplayer: 84964,
+				cardtrader: 118206
+			}
+		},
+	],
 }
 
 export default card

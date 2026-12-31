@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Purrloin",
 		fr: "Chacripan",
-		de: "Felilou"
+		de: "Felilou",
+		it: "Purrloin",
+		es: "Purrloin"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Feint Attack",
 				fr: "Feinte",
-				de: "Finte"
+				de: "Finte",
+				it: "Finta",
+				es: "Finta"
 			},
 			effect: {
 				en: "Does 30 damage to 1 of your opponent's Pokémon. This attack's damage isn't affected by Weakness, Resistance, or any other effects on that Pokémon.",
@@ -60,14 +64,16 @@ const card: Card = {
 			name: {
 				en: "Claw Rend",
 				fr: "Déchirure",
-				de: "Reißer"
+				de: "Reißer",
+				it: "Artiglilaceranti",
+				es: "Quebrantar"
 			},
 			effect: {
 				en: "If the Defending Pokémon already has any damage counters on it, this attack does 30 more damage.",
 				fr: "Si le Pokémon Défenseur a déjà des marqueurs de dégâts, cette attaque inflige 30 dégâts supplémentaires.",
 				de: "Wenn auf dem Verteidigenden Pokémon bereits mindestens 1 Schadensmarke liegt, fügt dieser Angriff 30 weitere Schadenspunkte zu."
 			},
-			damage: 50,
+			damage: "50+",
 
 		},
 	],
@@ -93,10 +99,24 @@ const card: Card = {
 		de: "Kommt und geht, wann es will. Sein reizendes Aussehen und Fell ziehen Trainer in Scharen an."
 	},
 
-	thirdParty: {
-		cardmarket: 280030,
-		tcgplayer: 86726
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280030,
+				tcgplayer: 86726,
+				cardtrader: 118229
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280030,
+				tcgplayer: 86726,
+				cardtrader: 118229
+			}
+		},
+	],
 }
 
 export default card

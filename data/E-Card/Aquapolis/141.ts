@@ -13,6 +13,8 @@ const card: Card = {
 	category: "Trainer",
 	set: Set,
 
+	cameoDexIds: [4],
+
 	effect: {
 		en: "Attach this card to 1 of your Pokémon. Discard it at the end of your opponent's next turn. As long as this card is attached, this Pokémon has no Weakness.",
 		fr: "Attachez cette carte à l'un de vos Pokémon. Défaussez-vous en à la fin du prochain tour de votre adversaire.",
@@ -24,14 +26,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 90530,
-				cardmarket: 275217
+				cardmarket: 275217,
+				cardtrader: 110359
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				tcgplayer: 90530,
-				cardmarket: 275217
+				cardmarket: 275217,
+				cardtrader: 110359
 			}
 		},
 		{

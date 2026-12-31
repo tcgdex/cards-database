@@ -73,6 +73,7 @@ const card: Card = {
 
 	description: {
 		en: "It is constantly wracked by a headache. When the headache turns intense, it begins using mysterious powers.",
+		fr: "Ce Pokémon a tout le temps la migraine. Quand la douleur devient trop intense, il se met à utiliser des pouvoirs mystérieux.",
 		de: "Es wird permanent von Kopfschmerzen geplagt. Wird der Schmerz stärker, setzt es geheimnisvolle Kräfte ein."
 	},
 
@@ -81,7 +82,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869650,
-			tcgplayer: 675851
+			tcgplayer: 675851,
+			cardtrader: 370677
 		}
 	},
 	{
@@ -106,7 +108,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870200,
-			tcgplayer: 676884
+			tcgplayer: 676884,
+			cardtrader: 370974
 		}
 	},
 	{
@@ -114,7 +117,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870199,
-			tcgplayer: 677024
+			tcgplayer: 677024,
+			cardtrader: 371115
 		}
 	},
 ],

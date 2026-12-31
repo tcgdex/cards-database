@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Scarf Hold",
 				fr: "Kesa-Gatame",
-				de: "Schalhalter"
+				de: "Schalhalter",
+				it: "Immobilizzazione",
+				es: "Sujetabufanda"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon can't attack during your opponent's next turn.",
@@ -63,10 +65,24 @@ const card: Card = {
 		de: "Zurrt es seinen Gürtel fest, gewinnt es an Kraft. Wilde Exemplare flechten sich ihren Gürtel in Handarbeit aus Ranken."
 	},
 
-	thirdParty: {
-		cardmarket: 280023,
-		tcgplayer: 89900
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280023,
+				tcgplayer: 89900,
+				cardtrader: 118214
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280023,
+				tcgplayer: 89900,
+				cardtrader: 118214
+			}
+		},
+	],
 }
 
 export default card

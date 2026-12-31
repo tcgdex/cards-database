@@ -19,6 +19,7 @@ const card: Card = {
 	variants: [
 		{
 			type: "reverse",
+			foil: "firework",
 			thirdParty: {
 				cardmarket: 274874,
 				tcgplayer: 87668
@@ -28,7 +29,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87668,
-				cardmarket: 274874
+				cardmarket: 274874,
+				cardtrader: 121750
 			}
 		}
 	],

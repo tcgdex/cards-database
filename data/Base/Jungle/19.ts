@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Flareon",
 		fr: "Pyroli",
+		es: "Flareon",
 		it: "Flareon",
 		de: "Flamara"
 	},
@@ -99,7 +100,7 @@ const card: Card = {
 		{
 			type: "normal",
 			thirdParty: {
-				cardmarket: 273800,
+				cardmarket: 273816,
 				tcgplayer: 106981
 			}
 		},
@@ -110,7 +111,7 @@ const card: Card = {
 				cardmarket: 273800,
 				tcgplayer: 106981
 			}
-		}
+		},
 	],
 }
 

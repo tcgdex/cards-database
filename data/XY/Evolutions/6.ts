@@ -101,10 +101,22 @@ const card: Card = {
 		de: "Dieses Pokémon befindet sich in einer Metamorphose und bildet seinen Körper noch. Es kann sich kaum aus freien Stücken bewegen."
 	},
 
-	thirdParty: {
-		cardmarket: 293363,
-		tcgplayer: 124019
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293363,
+				tcgplayer: 124019
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293363,
+				tcgplayer: 124019
+			}
+		},
+	]
 }
 
 export default card

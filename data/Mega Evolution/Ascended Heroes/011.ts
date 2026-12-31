@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "It loves to eat leaves. If it is attacked by a Starly, it will defend itself with its spiked rear.",
+		fr: "Il adore manger des feuilles. Si un Étourmi l'attaque, il riposte avec les piquants de son postérieur.",
 		de: "Es isst am liebsten Blätter. Wird es von einem Staralili angegriffen, verteidigt es sich mit Stacheln."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				cardmarket: 869622,
-				tcgplayer: 675823
+				tcgplayer: 675823,
+				cardtrader: 370650
 			}
 		},
 		{
@@ -65,7 +67,8 @@ const card: Card = {
 			foil: "loveball",
 			thirdParty: {
 				cardmarket: 870152,
-				tcgplayer: 676860
+				tcgplayer: 676860,
+				cardtrader: 370950
 			}
 		},
 		{
@@ -73,7 +76,8 @@ const card: Card = {
 			foil: "energy",
 			thirdParty: {
 				cardmarket: 870151,
-				tcgplayer: 677000
+				tcgplayer: 677000,
+				cardtrader: 371091
 			}
 		},
 	],

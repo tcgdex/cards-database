@@ -81,6 +81,7 @@ const card: Card = {
 
 	description: {
 		en: "A potent anesthetic can be made by diluting Komala’s drool. This anesthetic was used for surgeries in the past.",
+		fr: "Diluée, la salive de Dodoala permet de fabriquer un puissant anesthésiant. On l'utilisait autrefois en chirurgie.",
 		de: "Verdünnt man Koalelus Speichel, so erhält man ein starkes Betäubungsmittel, das früher bei chirurgischen Eingriffen verwendet wurde."
 	},
 
@@ -88,8 +89,9 @@ const card: Card = {
 	{
 		type: "normal",
 		thirdParty: {
-			cardmarket: 870407,
-			tcgplayer: 675987
+			cardmarket: 869786,
+			tcgplayer: 675987,
+			cardtrader: 370813
 		}
 	},
 	{
@@ -97,15 +99,17 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870408,
-			tcgplayer: 676988
+			tcgplayer: 676988,
+			cardtrader: 371079
 		}
 	},
 	{
 		type: "reverse",
 		foil: "energy",
 		thirdParty: {
-			cardmarket: 870408,
-			tcgplayer: 677128
+			cardmarket: 870407,
+			tcgplayer: 677128,
+			cardtrader: 371220
 		}
 	},
 	{

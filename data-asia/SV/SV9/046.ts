@@ -13,10 +13,16 @@ const card: Card = {
 	illustrator: "Nisota Niso",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [473],
 	hp: 340,
 	types: ["Fighting"],
+
+	evolveFrom: {
+		ja: "イノムー"
+	},
+
 	stage: "Stage2",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -35,21 +41,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fighting", "Fighting"],
-
 		name: {
 			ja: "とどろくこうしん",
 			'zh-tw': "雷鳴行進",
 			'zh-cn': "雷鳴行進"
 		},
 
-		damage: "180+",
-
 		effect: {
 			ja: "自分のベンチの2進化ポケモンの数×40ダメージ追加。",
 			'zh-tw': "增加自己的備戰區的【2階進化】寶可夢的數量×40點傷害。",
 			'zh-cn': "增加自己的備戰區的【2階進化】寶可夢的數量×40點傷害。"
-		}
+		},
+
+		damage: "180+",
+		cost: ["Fighting", "Fighting"]
 	}],
 
 	weaknesses: [{
@@ -57,18 +62,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 4,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807633,
 				tcgplayer: 614897,
+				cardtrader: 317092,
 			},
 		},
 	],
-
-	retreat: 4,
-	regulationMark: "I",
 }
 
 export default card

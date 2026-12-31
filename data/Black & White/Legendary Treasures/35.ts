@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Impoleon",
 		en: "Empoleon",
 	},
 
@@ -71,10 +72,22 @@ const card: Card = {
 		en: "If anyone were to hurt its pride, it would slash them with wings that can cleave through an ice floe.",
 	},
 
-	thirdParty: {
-		cardmarket: 281186,
-		tcgplayer: 85204
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281186,
+				tcgplayer: 85204
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281186,
+				tcgplayer: 85204
+			}
+		},
+	],
 }
 
 export default card

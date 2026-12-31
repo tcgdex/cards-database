@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Klink",
 		fr: "Tic",
-		de: "Klikk"
+		de: "Klikk",
+		it: "Klink",
+		es: "Klink"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Metal Sound",
 				fr: "Strido-Son",
-				de: "Metallsound"
+				de: "Metallsound",
+				it: "Ferrostrido",
+				es: "Eco Metálico"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Confused.",
@@ -60,7 +64,9 @@ const card: Card = {
 			name: {
 				en: "Guard Press",
 				fr: "Pression de Garde",
-				de: "Schutzdruck"
+				de: "Schutzdruck",
+				it: "Pressadifesa",
+				es: "Presión de Guardia"
 			},
 			effect: {
 				en: "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance).",
@@ -93,10 +99,24 @@ const card: Card = {
 		de: "Lässt seine Einzelteile rapide rotieren und feuert sie auf Gegner ab. Kehren sie nicht zurück, wird es brenzlig."
 	},
 
-	thirdParty: {
-		cardmarket: 280040,
-		tcgplayer: 86475
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280040,
+				tcgplayer: 86475,
+				cardtrader: 118249
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280040,
+				tcgplayer: 86475,
+				cardtrader: 118249
+			}
+		},
+	],
 }
 
 export default card

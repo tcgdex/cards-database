@@ -71,6 +71,7 @@ const card: Card = {
 
 	description: {
 		en: "The shell is made of crystallized Terastal energy. When struck by a move, this shell absorbs the move’s energy and transfers it to Terapagos.",
+		fr: "Il vivait à Paldea en des temps reculés. On le croyait disparu, emporté par un bouleversement tectonique.",
 		de: "Wird sein Terakristall-Panzer von einer gegnerischen Attacke getroffen, absorbiert es deren Energie und macht sie sich zu eigen."
 	},
 
@@ -79,7 +80,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869789,
-			tcgplayer: 675990
+			tcgplayer: 675990,
+			cardtrader: 370816
 		}
 	},
 	{
@@ -87,7 +89,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870414,
-			tcgplayer: 676991
+			tcgplayer: 676991,
+			cardtrader: 371082
 		}
 	},
 	{
@@ -95,7 +98,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870413,
-			tcgplayer: 677131
+			tcgplayer: 677131,
+			cardtrader: 371223
 		}
 	},
 ],

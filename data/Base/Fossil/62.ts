@@ -12,6 +12,9 @@ const card: Card = {
 	rarity: "Common",
 	category: "Trainer",
 	set: Set,
+
+	cameoDexIds: [138, 141, 142],
+
 	hp: 10,
 
 	effect: {
@@ -24,7 +27,14 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			foil: "galaxy",
+			subtype: "1999-2000-copyright",
+			thirdParty: {
+				cardmarket: 273923,
+				tcgplayer: 44464
+			}
+		},
+		{
+			type: "normal",
 			thirdParty: {
 				cardmarket: 273923,
 				tcgplayer: 44464
@@ -33,17 +43,12 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
 				cardmarket: 273923,
 				tcgplayer: 44464
 			}
 		},
-		{
-			type: "normal",
-			subtype: "1999-2000-copyright"
-		}
-	]
+	],
 }
 
 export default card

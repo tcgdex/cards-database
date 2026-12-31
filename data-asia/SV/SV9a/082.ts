@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Cona Nitanda",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {
@@ -21,7 +21,17 @@ const card: Card = {
 	},
 
 	trainerType: "Supporter",
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816735,
+				tcgplayer: 623330,
+				cardtrader: 325655,
+			},
+		},
+	]
 }
 
 export default card

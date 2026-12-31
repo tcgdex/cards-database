@@ -99,6 +99,7 @@ const card: Card = {
 
 	description: {
 		en: "For the sake of its friends, this brave warrior of the sky will not stop battling, even if injured.",
+		fr: "Un guerrier du ciel, brave et intrépide. Pour les siens, il combat au mépris du danger, sans jamais fléchir.",
 		de: "Ein tapferer Krieger der Lüfte, der für seine Kameraden ohne Rücksicht auf eigene Verletzungen immer weiterkämpft."
 	},
 
@@ -107,7 +108,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869785,
-			tcgplayer: 675986
+			tcgplayer: 675986,
+			cardtrader: 370812
 		}
 	},
 	{
@@ -115,7 +117,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870406,
-			tcgplayer: 676987
+			tcgplayer: 676987,
+			cardtrader: 371078
 		}
 	},
 	{
@@ -123,7 +126,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870405,
-			tcgplayer: 677127
+			tcgplayer: 677127,
+			cardtrader: 371219
 		}
 	},
 ],

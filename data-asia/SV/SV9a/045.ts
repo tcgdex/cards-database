@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Fighting", "Colorless"],
-
 		name: {
 			ja: "つっぱしる",
 			'zh-tw': "奔進",
 			'zh-cn': "奔進"
 		},
 
-		damage: "40×",
-
 		effect: {
 			ja: "ウラが出るまでコインを投げ、オモテの数×40ダメージ。",
 			'zh-tw': "擲硬幣直到出現反面，造成正面出現的次數×40點傷害。",
 			'zh-cn': "擲硬幣直到出現反面，造成正面出現的次數×40點傷害。"
-		}
+		},
+
+		damage: "40×",
+		cost: ["Fighting", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -49,7 +48,17 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816698,
+				tcgplayer: 623291,
+				cardtrader: 324732,
+			},
+		},
+	]
 }
 
 export default card

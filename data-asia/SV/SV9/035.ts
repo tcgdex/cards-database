@@ -26,15 +26,14 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Psychic"],
-
 		name: {
 			ja: "ホロウショット",
 			'zh-tw': "陰森射擊",
 			'zh-cn': "陰森射擊"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Psychic"]
 	}],
 
 	weaknesses: [{
@@ -47,18 +46,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807622,
 				tcgplayer: 614886,
+				cardtrader: 317085,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

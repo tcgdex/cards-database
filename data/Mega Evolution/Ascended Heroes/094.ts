@@ -74,6 +74,7 @@ const card: Card = {
 
 	description: {
 		en: "It can distinguish the faintest of scents. It puts its sensitive sense of smell to use by helping pastry chefs in their work.",
+		fr: "La finesse de son odorat lui permet de distinguer les nuances de parfums les plus subtiles, ce qui en fait un compagnon idéal pour les pâtissiers.",
 		de: "Es verfügt über einen feinen Geruchssinn, mit dem es selbst die schwächsten Gerüche erkennen kann. Es hilft deshalb oft in Konditoreien aus."
 	},
 
@@ -82,7 +83,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869705,
-			tcgplayer: 675906
+			tcgplayer: 675906,
+			cardtrader: 370732
 		}
 	},
 	{
@@ -90,7 +92,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870284,
-			tcgplayer: 676926
+			tcgplayer: 676926,
+			cardtrader: 371017
 		}
 	},
 	{
@@ -98,7 +101,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870283,
-			tcgplayer: 677066
+			tcgplayer: 677066,
+			cardtrader: 371158
 		}
 	},
 ],

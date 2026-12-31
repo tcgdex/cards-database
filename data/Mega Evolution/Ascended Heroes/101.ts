@@ -83,6 +83,7 @@ const card: Card = {
 
 	description: {
 		en: "In battle, it digs through the ground and strikes the unsuspecting foe from an unexpected direction.",
+		fr: "En combat, il s'enfouit sous terre pour pouvoir frapper ses adversaires par surprise depuis n'importe quelle direction.",
 		de: "Im Kampf gräbt es sich ein und attackiert den Gegner plötzlich aus einer unvorhersehbaren Richtung."
 	},
 
@@ -91,7 +92,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869712,
-			tcgplayer: 675913
+			tcgplayer: 675913,
+			cardtrader: 370739
 		}
 	},
 	{
@@ -99,7 +101,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870297,
-			tcgplayer: 677073
+			tcgplayer: 677073,
+			cardtrader: 371165
 		}
 	},
 	{
@@ -107,7 +110,8 @@ const card: Card = {
 		foil: "team-rocket",
 		thirdParty: {
 			cardmarket: 870298,
-			tcgplayer: 676933
+			tcgplayer: 676933,
+			cardtrader: 371024
 		}
 	},
 ],

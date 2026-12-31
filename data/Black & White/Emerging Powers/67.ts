@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Zorua",
 		fr: "Zorua",
-		de: "Zorua"
+		de: "Zorua",
+		it: "Zorua",
+		es: "Zorua"
 	},
 
 	stage: "Stage1",
@@ -42,14 +44,16 @@ const card: Card = {
 			name: {
 				en: "Fury Swipes",
 				fr: "Combo-Griffe",
-				de: "Kratzfurie"
+				de: "Kratzfurie",
+				it: "Sfuriate",
+				es: "Golpes Furia"
 			},
 			effect: {
 				en: "Flip 3 coins. This attack does 20 damage times the number of heads.",
 				fr: "Lancez 3 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf 3 Münzen. Dieser Angriff fügt 20 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 20,
+			damage: "20×",
 
 		},
 		{
@@ -61,7 +65,9 @@ const card: Card = {
 			name: {
 				en: "Night Daze",
 				fr: "Explonuit",
-				de: "Nachtflut"
+				de: "Nachtflut",
+				it: "Urtoscuro",
+				es: "Pulso Noche"
 			},
 
 			damage: 80,
@@ -90,10 +96,24 @@ const card: Card = {
 		de: "Seit jeher beschützt es das Rudel, indem es die Gestalt des Feindes annimmt. Es ist sehr loyal zu seinen Artgenossen."
 	},
 
-	thirdParty: {
-		cardmarket: 280032,
-		tcgplayer: 90750
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 280032,
+				tcgplayer: 90750,
+				cardtrader: 118233
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280032,
+				tcgplayer: 90750,
+				cardtrader: 118233
+			}
+		},
+	],
 }
 
 export default card

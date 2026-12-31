@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 120,
 	types: ["Lightning"],
 
+	evolveFrom: {
+		ja: "ラクライ"
+	},
+
 	description: {
 		ja: "人前には めったに 姿を 見せない。 雷の 落ちた 場所に すみかが あると いう。",
 		'zh-tw': "極少在人們面前現身， 據說牠的住所就在 雷電落下的地方。",
@@ -26,31 +30,29 @@ const card: Card = {
 	stage: "Stage1",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "エレキック",
 			'zh-tw': "電氣踢",
 			'zh-cn': "電氣踢"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Lightning", "Colorless"],
-
 		name: {
 			ja: "フラッシュインパクト",
 			'zh-tw': "閃光衝擊",
 			'zh-cn': "閃光衝擊"
 		},
 
-		damage: 120,
-
 		effect: {
 			ja: "自分のベンチポケモン1匹にも、40ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
 			'zh-tw': "自己的1隻備戰寶可夢也受到40點傷害。[在備戰區不計算弱點・抵抗力。]",
 			'zh-cn': "自己的1隻備戰寶可夢也受到40點傷害。[在備戰區不計算弱點・抵抗力。]"
-		}
+		},
+
+		damage: 120,
+		cost: ["Lightning", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +61,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816691,
+				tcgplayer: 623284,
+				cardtrader: 324731,
+			},
+		},
+	]
 }
 
 export default card

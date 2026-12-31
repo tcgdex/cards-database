@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Victreebel",
 		fr: "Empiflor",
+		es: "Victreebel",
 		it: "Victreebel",
 		de: "Sarzenia"
 	},
@@ -101,7 +102,7 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			stamp: ["1st-edition"],
+			subtype: "missing-expansion-symbol",
 			thirdParty: {
 				cardmarket: 273811,
 				tcgplayer: 45125
@@ -109,8 +110,12 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			subtype: "missing-expansion-symbol",
-		}
+			stamp: ["1st-edition"],
+			thirdParty: {
+				cardmarket: 273811,
+				tcgplayer: 45125
+			}
+		},
 	],
 }
 

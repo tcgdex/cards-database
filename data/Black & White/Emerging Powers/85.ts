@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Minccino",
 		fr: "Chinchidou",
-		de: "Picochilla"
+		de: "Picochilla",
+		it: "Minccino",
+		es: "Minccino"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Captivate",
 				fr: "Séduction",
-				de: "Liebreiz"
+				de: "Liebreiz",
+				it: "Incanto",
+				es: "Seducción"
 			},
 			effect: {
 				en: "Switch the Defending Pokémon with 1 of your opponent's Benched Pokémon.",
@@ -59,7 +63,9 @@ const card: Card = {
 			name: {
 				en: "Fluffy Tail",
 				fr: "Queue Touffue",
-				de: "Schlummerschweif"
+				de: "Schlummerschweif",
+				it: "Codamorbida",
+				es: "Cola Sedosa"
 			},
 			effect: {
 				en: "The Defending Pokémon is now Asleep.",
@@ -85,10 +91,24 @@ const card: Card = {
 		de: "Sein weißer Flaum fühlt sich wunderbar flauschig an und zieht weder Staub noch statische Elektrizität an."
 	},
 
-	thirdParty: {
-		cardmarket: 280050,
-		tcgplayer: 84318
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280050,
+				tcgplayer: 84318,
+				cardtrader: 118270
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280050,
+				tcgplayer: 84318,
+				cardtrader: 118270
+			}
+		},
+	],
 }
 
 export default card

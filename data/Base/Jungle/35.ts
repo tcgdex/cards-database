@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Exeggutor",
 		fr: "Noadkoko",
+		es: "Exeggutor",
 		it: "Exeggutor",
 		de: "Kokowei"
 	},
@@ -105,7 +106,7 @@ const card: Card = {
 				cardmarket: 273832,
 				tcgplayer: 45138
 			}
-		}
+		},
 	],
 }
 

@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Poison Sting",
 				fr: "Dard-Venin",
-				de: "Giftstachel"
+				de: "Giftstachel",
+				it: "Velenospina",
+				es: "Picotazo Veneno"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Poisoned.",
@@ -53,7 +55,9 @@ const card: Card = {
 			name: {
 				en: "Tackle",
 				fr: "Charge",
-				de: "Tackle"
+				de: "Tackle",
+				it: "Azione",
+				es: "Placaje"
 			},
 
 			damage: 20,
@@ -75,10 +79,24 @@ const card: Card = {
 		de: "Mit seinen Ruten und den Fühlern an seinem Kopf tastet es die Umgebung ab. Ein überaus aggressiver Geselle."
 	},
 
-	thirdParty: {
-		cardmarket: 280003,
-		tcgplayer: 90295
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280003,
+				tcgplayer: 90295,
+				cardtrader: 118173
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280003,
+				tcgplayer: 90295,
+				cardtrader: 118173
+			}
+		},
+	],
 }
 
 export default card

@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Collect",
 				fr: "Collecte",
-				de: "Sammeln"
+				de: "Sammeln",
+				it: "Raccolta",
+				es: "Coleccionar"
 			},
 			effect: {
 				en: "Draw a card.",
@@ -53,7 +55,9 @@ const card: Card = {
 			name: {
 				en: "Scratch",
 				fr: "Griffe",
-				de: "Kratzer"
+				de: "Kratzer",
+				it: "Graffio",
+				es: "Arañazo"
 			},
 
 			damage: 20,
@@ -75,10 +79,24 @@ const card: Card = {
 		de: "Es wringt Wasser aus dem Büschel auf seinem Kopf und bespritzt damit Gegner. Kein Pokémon für trockene Gegenden."
 	},
 
-	thirdParty: {
-		cardmarket: 279987,
-		tcgplayer: 87928
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279987,
+				tcgplayer: 87928,
+				cardtrader: 118141
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279987,
+				tcgplayer: 87928,
+				cardtrader: 118141
+			}
+		},
+	],
 }
 
 export default card

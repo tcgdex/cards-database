@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "OKACHEKE",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [54],
 	hp: 70,
@@ -42,15 +42,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Water"],
-
 		name: {
 			ja: "うちみず",
 			'zh-tw': "潑灑清水",
 			'zh-cn': "潑灑清水"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Water"]
 	}],
 
 	weaknesses: [{
@@ -63,7 +62,17 @@ const card: Card = {
 
 	thirdParty: {
 		cardmarket: 821707
-	}
+	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816724,
+				tcgplayer: 623319,
+				cardtrader: 324760,
+			},
+		},
+	]
 }
 
 export default card

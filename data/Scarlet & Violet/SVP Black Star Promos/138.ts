@@ -6,12 +6,9 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		de: "Porygon2",
 		en: "Porygon2",
 		fr: "Porygon2",
-		es: "Porygon2",
-		it: "Porygon2",
-		pt: "Porygon2",
-		de: "Porygon2"
 	},
 
 	rarity: "Promo",
@@ -21,10 +18,6 @@ const card: Card = {
 	evolveFrom: {
 		en: "Porygon",
 		fr: "Porygon",
-		es: "Porygon",
-		it: "Porygon",
-		pt: "Porygon",
-		de: "Porygon"
 	},
 	stage: "Stage1",
 
@@ -34,19 +27,11 @@ const card: Card = {
 		name: {
 			en: "Powered Ball",
 			fr: "Boule Puissante",
-			es: "Bola Cargada",
-			it: "Palla Potenziata",
-			pt: "Bola Energizada",
-			de: "Angetriebener Ball"
 		},
 
 		effect: {
 			en: "Discard an Energy from this Pokémon.",
 			fr: "Défaussez une Énergie de ce Pokémon.",
-			es: "Descarta 1 Energía de este Pokémon.",
-			it: "Scarta un'Energia da questo Pokémon.",
-			pt: "Descarte uma Energia deste Pokémon.",
-			de: "Lege 1 Energie von diesem Pokémon auf deinen Ablagestapel."
 		},
 
 		damage: 50
@@ -63,6 +48,7 @@ const card: Card = {
 	illustrator: "GOSSAN",
 	description: {
 		en: "After artificial intelligence was implemented in Porygon2, the Pokémon began using a strange language that only other Porygon2 understand.",
+		fr: "Depuis qu'on l'a doté d'une intelligence artificielle, il parle un langage mystérieux que seuls ses congénères comprennent.",
 	},
 	variants: [
 		{

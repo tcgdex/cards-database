@@ -71,6 +71,7 @@ const card: Card = {
 
 	description: {
 		en: "It spins on its horn while dealing out elegant kicks. Its horn grows continuously through its lifetime.",
+		fr: "Il assène de gracieux coups de pied tout en tournoyant sur sa corne. Cette dernière continue de pousser tout au long de sa vie.",
 		de: "Es dreht sich auf seinem Horn um die eigene Achse und teilt dabei elegante Tritte aus. Das Horn wächst sein ganzes Leben lang weiter."
 	},
 
@@ -79,7 +80,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869713,
-			tcgplayer: 675914
+			tcgplayer: 675914,
+			cardtrader: 370740
 		}
 	},
 	{
@@ -87,7 +89,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870300,
-			tcgplayer: 676934
+			tcgplayer: 676934,
+			cardtrader: 371025
 		}
 	},
 	{
@@ -95,7 +98,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870299,
-			tcgplayer: 677074
+			tcgplayer: 677074,
+			cardtrader: 371166
 		}
 	},
 ],

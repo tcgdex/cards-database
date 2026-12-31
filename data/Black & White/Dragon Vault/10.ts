@@ -3,6 +3,7 @@ import Set from '../Dragon Vault'
 
 const card: Card = {
 	name: {
+		de: "Latios",
 		en: "Latios",
 		fr: "Latios",
 	},
@@ -70,10 +71,15 @@ const card: Card = {
 		en: "A highly intelligent Pokémon. By folding back its wings in flight, it can overtake jet planes.",
 	},
 
-	thirdParty: {
-		cardmarket: 281010,
-		tcgplayer: 86668
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281010,
+				tcgplayer: 86668
+			}
+		},
+	],
 }
 
 export default card

@@ -96,10 +96,22 @@ const card: Card = {
 		de: "Im Kampf gräbt es sich ein und attackiert den Gegner aus einer unvorhersehbaren Richtung."
 	},
 
-	thirdParty: {
-		cardmarket: 293410,
-		tcgplayer: 124069
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293410,
+				tcgplayer: 124069
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293410,
+				tcgplayer: 124069
+			}
+		},
+	]
 }
 
 export default card

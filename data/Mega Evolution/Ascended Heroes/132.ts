@@ -93,6 +93,7 @@ const card: Card = {
 
 	description: {
 		en: "Its voice is staggering in volume. Obstagoon has a tendency to take on a threatening posture and shout—this move is known as Obstruct.",
+		fr: "Il possède une puissance vocale remarquable. On appelle Blocage sa technique qui consiste à intimider l'ennemi avec son cri guttural.",
 		de: "Es verfügt über eine beeindruckende Stimmkraft. Sein von Schreien begleitetes Drohverhalten nennt man auch „Abblocker“."
 	},
 
@@ -101,7 +102,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869743,
-			tcgplayer: 675944
+			tcgplayer: 675944,
+			cardtrader: 370770
 		}
 	},
 	{
@@ -109,7 +111,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870346,
-			tcgplayer: 676957
+			tcgplayer: 676957,
+			cardtrader: 371048
 		}
 	},
 	{
@@ -117,7 +120,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870345,
-			tcgplayer: 677097
+			tcgplayer: 677097,
+			cardtrader: 371189
 		}
 	},
 ],

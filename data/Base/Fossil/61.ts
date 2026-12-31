@@ -13,6 +13,8 @@ const card: Card = {
 	category: "Trainer",
 	set: Set,
 
+	cameoDexIds: [39],
+
 	effect: {
 		en: "Flip a coin. If heads, put a card in your discard pile on top of your deck.",
 		fr: "Lancez une pièce. Si c'est face, déplacez une carte de votre pile de défausse vers le sommet de votre deck.",
@@ -23,7 +25,14 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			foil: "galaxy",
+			subtype: "1999-2000-copyright",
+			thirdParty: {
+				cardmarket: 273922,
+				tcgplayer: 44463
+			}
+		},
+		{
+			type: "normal",
 			thirdParty: {
 				cardmarket: 273922,
 				tcgplayer: 44463
@@ -32,17 +41,12 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
 				cardmarket: 273922,
 				tcgplayer: 44463
 			}
 		},
-		{
-			type: "normal",
-			subtype: "1999-2000-copyright"
-		}
-	]
+	],
 }
 
 export default card

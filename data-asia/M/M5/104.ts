@@ -7,7 +7,7 @@ const card: Card = {
 		ja: "クラッシュハンマー",
 	},
 
-	illustrator: "Ayako Yoshida",
+	illustrator: "Ayaka Yoshida",
 	category: "Trainer",
 
 	effect: {
@@ -19,6 +19,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 888649,
+				cardtrader: 391510,
+				tcgplayer: 694994,
 			},
 		},
 	],

@@ -69,6 +69,7 @@ const card: Card = {
 
 	description: {
 		en: "It secretes a sticky, drool-like nectar. Though sweet, it smells too repulsive to get very close.",
+		fr: "Il sécrète un nectar gluant, semblable à de la bave. Ce nectar est sucré, mais sent bien trop mauvais pour qu'on puisse s'en approcher.",
 		de: "Es scheidet klebrigen, speichelähnlichen Nektar aus. Obwohl dieser sehr süß ist, stinkt er so schlimm, dass man sich ihm nicht nähern kann."
 	},
 
@@ -77,7 +78,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				cardmarket: 869613,
-				tcgplayer: 675814
+				tcgplayer: 675814,
+				cardtrader: 370641
 			}
 		},
 		{
@@ -85,7 +87,8 @@ const card: Card = {
 			foil: "pokeball",
 			thirdParty: {
 				cardmarket: 870138,
-				tcgplayer: 676853
+				tcgplayer: 676853,
+				cardtrader: 370943
 			}
 		},
 		{
@@ -93,7 +96,8 @@ const card: Card = {
 			foil: "energy",
 			thirdParty: {
 				cardmarket: 870137,
-				tcgplayer: 676993
+				tcgplayer: 676993,
+				cardtrader: 371084
 			}
 		},
 	],

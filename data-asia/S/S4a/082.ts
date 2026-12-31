@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "マホイップ",
 		'zh-tw': "霜奶仙"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "信頼する トレーナーには クリームで デコレーションした 木の実を ふるまって くれるのだ。",
 		'zh-tw': "牠會把自己用鮮奶油裝飾過的樹果送給自己信任的訓練家。"
 	},
 
@@ -21,20 +23,24 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "デコレーション",
 			'zh-tw': "裝飾"
 		},
 
 		effect: {
+			ja: "自分の手札から基本エネルギーを好きなだけ選び、自分のポケモンに好きなようにつける。",
 			'zh-tw': "從自己的手牌選擇任意數量的基本能量卡，以任意方式附於自己的寶可夢身上。"
 		},
 
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ドレインキッス",
 			'zh-tw': "吸取之吻"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「30」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「30」HP。"
 		},
 
@@ -48,7 +54,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [869]
 }
 
 export default card

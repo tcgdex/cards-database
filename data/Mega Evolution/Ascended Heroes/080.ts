@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "The shell seems to be filled with joy. It is said that it will share good luck when treated kindly.",
+		fr: "Sa coquille est remplie de joie. On dit que s'il est bien traité, il porte chance.",
 		de: "Seine Schale ist voll von Freude. Es heißt, wenn man es freundlich und gut behandelt, teile es sein Glück."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869691,
-			tcgplayer: 675892
+			tcgplayer: 675892,
+			cardtrader: 370718
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870260,
-			tcgplayer: 676914
+			tcgplayer: 676914,
+			cardtrader: 371004
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870259,
-			tcgplayer: 677054
+			tcgplayer: 677054,
+			cardtrader: 371145
 		}
 	},
 ],

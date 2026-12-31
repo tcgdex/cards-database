@@ -89,12 +89,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436754,
+				tcgplayer: 208440,
+				cardtrader: 129269
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436754,
+				tcgplayer: 208440,
+				cardtrader: 129269
+			}
+		}
+	],
 
 	description: {
 		en: "It chomps with its gaping mouth. Its huge jaws are actually steel horns that have been transformed.",
@@ -102,11 +114,6 @@ const card: Card = {
 	},
 
 	dexId: [303],
-
-	thirdParty: {
-		cardmarket: 436754,
-		tcgplayer: 208440
-	}
 }
 
 export default card

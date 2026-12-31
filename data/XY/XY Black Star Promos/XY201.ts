@@ -3,6 +3,7 @@ import Set from '../XY Black Star Promos'
 
 const card: Card = {
 	name: {
+		de: "Tohaidos Geistesbund",
 		en: "Sharpedo Spirit Link",
 		fr: "Lien Spirituel Sharpedo"
 	},
@@ -11,7 +12,9 @@ const card: Card = {
 	rarity: "Promo",
 	category: "Trainer",
 	set: Set,
+
 	cameoDexIds: [319],
+
 	trainerType: "Tool",
 
 	effect: {

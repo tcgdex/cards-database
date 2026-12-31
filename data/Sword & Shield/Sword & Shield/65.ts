@@ -75,12 +75,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436459,
+				tcgplayer: 208362,
+				cardtrader: 129150
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436459,
+				tcgplayer: 208362,
+				cardtrader: 129150
+			}
+		}
+	],
 
 	description: {
 		en: "Pikachu that can generate powerful electricity have cheek sacs that are extra soft and super stretchy.",
@@ -88,11 +100,6 @@ const card: Card = {
 	},
 
 	dexId: [25],
-
-	thirdParty: {
-		cardmarket: 436459,
-		tcgplayer: 208362
-	}
 }
 
 export default card

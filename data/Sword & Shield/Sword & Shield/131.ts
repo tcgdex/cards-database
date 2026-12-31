@@ -100,12 +100,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436764,
+				tcgplayer: 208442,
+				cardtrader: 129273
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436764,
+				tcgplayer: 208442,
+				cardtrader: 129273
+			}
+		}
+	],
 
 	description: {
 		en: "This Pokémon scrapes its spikes across rocks, and then uses the tips of its feelers to absorb the nutrients it finds within the stone.",
@@ -113,11 +125,6 @@ const card: Card = {
 	},
 
 	dexId: [598],
-
-	thirdParty: {
-		cardmarket: 436764,
-		tcgplayer: 208442
-	}
 }
 
 export default card

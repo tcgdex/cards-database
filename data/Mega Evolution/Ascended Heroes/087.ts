@@ -77,6 +77,7 @@ const card: Card = {
 
 	description: {
 		en: "The horns on its head provide a strong power that enables it to sense people’s emotions.",
+		fr: "Il perçoit très précisément les émotions humaines grâce aux cornes rouges sur sa tête.",
 		de: "Mit den roten Hörnern auf seinem Kopf kann es die Gefühle der Menschen genau erspüren."
 	},
 
@@ -85,7 +86,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869698,
-			tcgplayer: 675899
+			tcgplayer: 675899,
+			cardtrader: 370725
 		}
 	},
 	{
@@ -93,7 +95,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870272,
-			tcgplayer: 676920
+			tcgplayer: 676920,
+			cardtrader: 371011
 		}
 	},
 	{
@@ -101,7 +104,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870271,
-			tcgplayer: 677060
+			tcgplayer: 677060,
+			cardtrader: 371152
 		}
 	},
 ],

@@ -55,6 +55,7 @@ const card: Card = {
 
 	description: {
 		en: "It loves to feed on feelings like envy and malice. Its upright horn catches the emotions of people.",
+		fr: "Sa corne capte les émotions des êtres humains. Il adore se nourrir de sentiments tels que la jalousie et la rancune.",
 		de: "Es verspeist am liebsten Gefühle wie Neid und Bosheit. Sein aufrechtes Horn fängt die Emotionen der Menschen ein."
 	},
 
@@ -63,7 +64,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869701,
-			tcgplayer: 675902
+			tcgplayer: 675902,
+			cardtrader: 370728
 		}
 	},
 	{
@@ -71,7 +73,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870276,
-			tcgplayer: 676922
+			tcgplayer: 676922,
+			cardtrader: 371013
 		}
 	},
 	{
@@ -79,7 +82,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870275,
-			tcgplayer: 677062
+			tcgplayer: 677062,
+			cardtrader: 371154
 		}
 	},
 ],

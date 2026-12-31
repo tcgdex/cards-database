@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "イシヘンジン",
 		'zh-tw': "巨石丁"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "大草原の 中で たたずみ 陽の 傾きを 眺めて 暮らす。 ダイナミックな 蹴り技が 得意。",
 		'zh-tw': "佇立在大草原上，每天眺望著日升日落。擅長強而有力的踢技。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "メガトンキック",
 			'zh-tw': "百萬噸重踢"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Fighting", "Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "パワープレス",
 			'zh-tw': "力量壓制"
 		},
 
 		effect: {
+			ja: "このワザを使うためのエネルギーより、1個多くエネルギーがついているなら、60ダメージ追加。",
 			'zh-tw': "若身上附有的能量比使用這個招式所需的能量多1個，則增加60點傷害。"
 		},
 
@@ -45,7 +50,9 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [874]
 }
 
 export default card

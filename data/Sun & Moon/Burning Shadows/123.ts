@@ -16,6 +16,8 @@ const card: Card = {
 	category: "Trainer",
 	set: Set,
 
+	cameoDexIds: [25, 101],
+
 	effect: {
 		fr: "Défaussez 2 cartes de votre main. Dans ce cas, piochez 4 cartes.",
 		en: "Discard 2 cards from your hand. If you do, draw 4 cards.",
@@ -27,18 +29,22 @@ const card: Card = {
 
 	trainerType: "Supporter",
 
-	thirdParty: {
-		cardmarket: 299523,
-		tcgplayer: 138618
-	},
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 299523,
+				tcgplayer: 138618
+			}
 		},
 		{
-			type: "reverse"
-		}
-	]
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 299523,
+				tcgplayer: 138618
+			}
+		},
+	],
 }
 
 export default card

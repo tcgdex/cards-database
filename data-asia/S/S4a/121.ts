@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ベロバー",
 		'zh-tw': "搗蛋小妖"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Darkness"],
 
 	description: {
+		ja: "人や ポケモンが 嫌がる ときに 発する マイナスエネルギーを 鼻から 吸いこみ 元気になる。",
 		'zh-tw': "會用鼻子吸收人類或寶可夢情緒糟糕時產生的負能量，來為自己補充活力。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たたく",
 			'zh-tw': "敲擊"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Darkness"]
 	}, {
 		name: {
+			ja: "ふむ",
 			'zh-tw': "踩"
 		},
 
@@ -41,7 +45,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [859]
 }
 
 export default card

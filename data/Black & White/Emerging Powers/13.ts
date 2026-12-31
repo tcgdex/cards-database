@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Stun Spore",
 				fr: "Para-Spore",
-				de: "Stachelspore"
+				de: "Stachelspore",
+				it: "Paralizzante",
+				es: "Paralizador"
 			},
 			effect: {
 				en: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
@@ -53,7 +55,9 @@ const card: Card = {
 			name: {
 				en: "Cut",
 				fr: "Coupe",
-				de: "Zerschneider"
+				de: "Zerschneider",
+				it: "Taglio",
+				es: "Corte"
 			},
 
 			damage: 20,
@@ -82,10 +86,24 @@ const card: Card = {
 		de: "Die Blätter auf seinem Kopf schmecken furchtbar bitter, doch sie helfen ausgezeichnet gegen Erschöpfung."
 	},
 
-	thirdParty: {
-		cardmarket: 279978,
-		tcgplayer: 87991
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279978,
+				tcgplayer: 87991,
+				cardtrader: 118123
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279978,
+				tcgplayer: 87991,
+				cardtrader: 118123
+			}
+		},
+	],
 }
 
 export default card

@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 150,
 	types: ["Fighting"],
 
+	evolveFrom: {
+		ja: "ドロバンコ"
+	},
+
 	description: {
 		ja: "力仕事 だけでなく 陶器の 材料の 上質な 泥を 作り出すため 大事にされてきた。",
 		'zh-tw': "除了能勝任粗重的工作，還能 製造出陶器材料的優質泥土， 所以一直以來都很受到珍視。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fighting", "Fighting", "Colorless"],
-
 		name: {
 			ja: "ヘビーインパクト",
 			'zh-tw': "重磅衝擊",
 			'zh-cn': "重磅衝擊"
 		},
 
-		damage: 130
+		damage: 130,
+		cost: ["Fighting", "Fighting", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +62,17 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816699,
+				tcgplayer: 623292,
+				cardtrader: 324733,
+			},
+		},
+	]
 }
 
 export default card

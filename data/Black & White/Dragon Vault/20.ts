@@ -3,6 +3,7 @@ import Set from '../Dragon Vault'
 
 const card: Card = {
 	name: {
+		de: "Superangel",
 		en: "Super Rod",
 		fr: "Méga Canne",
 	},
@@ -19,10 +20,15 @@ const card: Card = {
 
 	trainerType: "Item",
 
-	thirdParty: {
-		cardmarket: 281020,
-		tcgplayer: 89632
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281020,
+				tcgplayer: 89632
+			}
+		},
+	],
 }
 
 export default card

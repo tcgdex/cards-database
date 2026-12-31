@@ -14,6 +14,8 @@ const card: Card = {
 	trainerType: "Supporter",
 	set: Set,
 
+	cameoDexIds: [58, 67, 172, 238],
+
 	effect: {
 		en: "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your deck for up to 2 Baby Pokémon and/or Basic Pokémon cards and put them onto your bench. Shuffle your deck afterward.",
 		fr: "Cherchez dans votre deck jusqu'à deux cartes Bébé Pokémon et/ou Pokémon de base et placez-les sur votre Banc. Mélangez ensuite votre deck.",
@@ -25,14 +27,16 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				cardmarket: 275206,
-				tcgplayer: 88225
+				tcgplayer: 88225,
+				cardtrader: 110337
 			}
 		},
 		{
 			type: "reverse",
 			thirdParty: {
 				cardmarket: 275206,
-				tcgplayer: 88225
+				tcgplayer: 88225,
+				cardtrader: 110337
 			}
 		},
 		{

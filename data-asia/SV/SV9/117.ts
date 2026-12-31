@@ -9,12 +9,18 @@ const card: Card = {
 	},
 
 	illustrator: "takuyoa",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [571],
 	hp: 280,
 	types: ["Darkness"],
+
+	evolveFrom: {
+		ja: "Nのゾロア"
+	},
+
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -29,15 +35,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Darkness", "Darkness"],
-
 		name: {
 			ja: "ナイトジョーカー"
 		},
 
 		effect: {
 			ja: "自分のベンチの「Nのポケモン」が持つワザを1つ選び、このワザとして使う。"
-		}
+		},
+		cost: ["Darkness", "Darkness"]
 	}],
 
 	weaknesses: [{
@@ -45,17 +50,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807704,
 				tcgplayer: 614993,
+				cardtrader: 318630,
 			},
 		},
-	],
-
-	retreat: 2
+	]
 }
 
 export default card

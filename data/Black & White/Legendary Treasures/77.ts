@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Skelabra",
 		en: "Chandelure-EX",
 	},
 
@@ -62,9 +63,15 @@ const card: Card = {
 
 	retreat: 2,
 
-	thirdParty: {
-		cardmarket: 281228
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281228,
+				tcgplayer: 84168
+			}
+		},
+	],
 }
 
 export default card

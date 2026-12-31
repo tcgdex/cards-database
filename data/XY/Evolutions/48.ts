@@ -107,10 +107,22 @@ const card: Card = {
 		de: "Falls du im Dunkeln das Gefühl hast, beobachtet zu werden und niemand ist zu sehen, ist es bestimmt Alpollo."
 	},
 
-	thirdParty: {
-		cardmarket: 293403,
-		tcgplayer: 124060
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293403,
+				tcgplayer: 124060
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293403,
+				tcgplayer: 124060
+			}
+		},
+	]
 }
 
 export default card

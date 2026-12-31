@@ -67,6 +67,7 @@ const card: Card = {
 
 	description: {
 		en: "According to myth, if people ignore truth and let themselves become consumed by greed, Reshiram will arrive to burn their kingdoms down.",
+		fr: "Selon un mythe, lorsque les gens ne font aucun cas de la Réalité et s'abandonnent à la cupidité, Reshiram rase le pays entier avec ses flammes.",
 		de: "Alte Mythen warnen, dass es alle Welt in Brand setzen wird, wenn die Menschen die Wirklichkeit missachten und der Gier verfallen."
 	},
 
@@ -75,7 +76,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869765,
-			tcgplayer: 675966
+			tcgplayer: 675966,
+			cardtrader: 370792
 		}
 	},
 	{
@@ -83,7 +85,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870376,
-			tcgplayer: 676972
+			tcgplayer: 676972,
+			cardtrader: 371063
 		}
 	},
 	{
@@ -91,7 +94,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870375,
-			tcgplayer: 677112
+			tcgplayer: 677112,
+			cardtrader: 371204
 		}
 	},
 ],

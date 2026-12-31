@@ -81,11 +81,24 @@ const card: Card = {
 	description: {
 		en: "Shaped like ancient writing, it is a huge mystery whether language or Unown came first.",
 	},
-
-	thirdParty: {
-		cardmarket: 284211,
-		tcgplayer: 101451
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284211,
+				tcgplayer: 101451,
+				cardtrader: 109901
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284211,
+				tcgplayer: 101451,
+				cardtrader: 109901
+			}
+		}
+	],
 }
 
 export default card

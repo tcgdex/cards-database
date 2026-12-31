@@ -109,10 +109,22 @@ const card: Card = {
 		de: "Dieses Pokémon kann mit seinen Flügeln eine Höhe von bis zu 1 400 m erreichen. Es spuckt sehr heißes Feuer."
 	},
 
-	thirdParty: {
-		cardmarket: 293368,
-		tcgplayer: 124026
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 293368,
+				tcgplayer: 124026
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293368,
+				tcgplayer: 124026
+			}
+		},
+	]
 }
 
 export default card

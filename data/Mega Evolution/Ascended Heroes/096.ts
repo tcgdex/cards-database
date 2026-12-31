@@ -99,6 +99,7 @@ const card: Card = {
 
 	description: {
 		en: "Using its roots as a nervous system, it controls the trees in the forest. It’s kind to the Pokémon that reside in its body.",
+		fr: "Ses racines sont un véritable système nerveux qui lui permet de contrôler les arbres de la forêt. Il est très gentil avec les Pokémon vivant sur lui.",
 		de: "Es nutzt seine Wurzeln als Nervensystem und kontrolliert so die Bäume des Waldes. Zu den Pokémon, die in ihm hausen, ist es stets nett."
 	},
 
@@ -107,7 +108,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869707,
-			tcgplayer: 675908
+			tcgplayer: 675908,
+			cardtrader: 370734
 		}
 	},
 	{
@@ -115,7 +117,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870288,
-			tcgplayer: 676928
+			tcgplayer: 676928,
+			cardtrader: 371019
 		}
 	},
 	{
@@ -123,7 +126,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870287,
-			tcgplayer: 677068
+			tcgplayer: 677068,
+			cardtrader: 371160
 		}
 	},
 ],

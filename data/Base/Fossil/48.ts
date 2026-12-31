@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Grimer",
 		fr: "Tadmorv",
+		es: "Grimer",
 		de: "Sleima"
 	},
 
@@ -80,7 +81,14 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			foil: "galaxy",
+			subtype: "1999-2000-copyright",
+			thirdParty: {
+				cardmarket: 273909,
+				tcgplayer: 44450
+			}
+		},
+		{
+			type: "normal",
 			thirdParty: {
 				cardmarket: 273909,
 				tcgplayer: 44450
@@ -89,17 +97,12 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
 				cardmarket: 273909,
 				tcgplayer: 44450
 			}
 		},
-		{
-			type: "normal",
-			subtype: "1999-2000-copyright"
-		}
-	]
+	],
 }
 
 export default card

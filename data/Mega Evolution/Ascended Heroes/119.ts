@@ -83,6 +83,7 @@ const card: Card = {
 
 	description: {
 		en: "Due to the coal tar created inside it, the heap of coal on Carkol’s back never falls apart, even when the Pokémon rolls around at high speeds.",
+		fr: "Grâce au goudron qu'il produit dans son tas de charbon, il peut avancer très rapidement sans que ce dernier s'affaisse.",
 		de: "Der Kohlehaufen auf seinem Rücken zerfällt selbst bei sehr schneller Fortbewegung nicht, was an dem Teer liegt, den es darin produziert."
 	},
 
@@ -91,7 +92,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869730,
-			tcgplayer: 675931
+			tcgplayer: 675931,
+			cardtrader: 370757
 		}
 	},
 	{
@@ -99,7 +101,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870324,
-			tcgplayer: 676946
+			tcgplayer: 676946,
+			cardtrader: 371037
 		}
 	},
 	{
@@ -107,7 +110,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870323,
-			tcgplayer: 677086
+			tcgplayer: 677086,
+			cardtrader: 371178
 		}
 	},
 ],

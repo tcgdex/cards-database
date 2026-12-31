@@ -81,11 +81,24 @@ const card: Card = {
 	description: {
 		en: "It dwells in the darkness of caves. It uses its sharp claws to dig up gems to nourish itself.",
 	},
-
-	thirdParty: {
-		cardmarket: 284225,
-		tcgplayer: 101464
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284225,
+				tcgplayer: 101464,
+				cardtrader: 109925
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284225,
+				tcgplayer: 101464,
+				cardtrader: 109925
+			}
+		}
+	],
 }
 
 export default card

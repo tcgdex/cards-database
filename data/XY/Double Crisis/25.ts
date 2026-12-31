@@ -3,6 +3,7 @@ import Set from '../Double Crisis'
 
 const card: Card = {
 	name: {
+		de: "Team Aqua Verwaltung",
 		en: "Team Aqua Admin",
 		fr: "Admin Team Aqua",
 		pt: "Admin. da Equipe Aqua",
@@ -12,6 +13,8 @@ const card: Card = {
 	rarity: "Uncommon",
 	category: "Trainer",
 	set: Set,
+
+	cameoDexIds: [319],
 
 	effect: {
 		fr: "Attachez une carte Énergie de base de votre pile de défausse à votre Pokémon Actif de la Team Aqua.",

@@ -92,12 +92,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436779,
+				tcgplayer: 208445,
+				cardtrader: 129279
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436779,
+				tcgplayer: 208445,
+				cardtrader: 129279
+			}
+		}
+	],
 
 	description: {
 		en: "Violent conflicts erupt between Bisharp and Fraxure over places where sharpening stones can be found.",
@@ -105,11 +117,6 @@ const card: Card = {
 	},
 
 	dexId: [625],
-
-	thirdParty: {
-		cardmarket: 436779,
-		tcgplayer: 208445
-	}
 }
 
 export default card

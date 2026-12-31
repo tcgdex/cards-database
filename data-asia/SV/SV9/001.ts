@@ -26,15 +26,14 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Grass"],
-
 		name: {
 			ja: "むしくい",
 			'zh-tw': "蟲咬",
 			'zh-cn': "蟲咬"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Grass"]
 	}],
 
 	weaknesses: [{
@@ -42,18 +41,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807588,
 				tcgplayer: 614852,
+				cardtrader: 318121,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

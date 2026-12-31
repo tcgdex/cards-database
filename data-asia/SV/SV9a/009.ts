@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Grass"],
-
 		name: {
 			ja: "プチドレイン",
 			'zh-tw': "小吸取",
 			'zh-cn': "小吸取"
 		},
 
-		damage: 10,
-
 		effect: {
 			ja: "このポケモンのHPを「10」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「10」HP。",
 			'zh-cn': "將這隻寶可夢恢復「10」HP。"
-		}
+		},
+
+		damage: 10,
+		cost: ["Grass"]
 	}],
 
 	weaknesses: [{
@@ -49,7 +48,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816662,
+				tcgplayer: 623255,
+				cardtrader: 324263,
+			},
+		},
+	]
 }
 
 export default card

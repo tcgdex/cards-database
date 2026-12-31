@@ -81,6 +81,7 @@ const card: Card = {
 
 	description: {
 		en: "This troublemaker sends anything and everything to faraway places using its loop, which can warp space.",
+		fr: "Ce fauteur de troubles est doté d'anneaux qui déforment l'espace et lui permettent d'expédier au loin n'importe quel objet.",
 		de: "Mittels seiner Ringe, die Raumkrümmungen verursachen, verfrachtet dieser Unruhestifter alles und jeden an die entlegensten Orte."
 	},
 
@@ -89,7 +90,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869752,
-			tcgplayer: 675953
+			tcgplayer: 675953,
+			cardtrader: 370779
 		}
 	},
 	{
@@ -97,7 +99,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870358,
-			tcgplayer: 676963
+			tcgplayer: 676963,
+			cardtrader: 371054
 		}
 	},
 	{
@@ -105,7 +108,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870357,
-			tcgplayer: 677103
+			tcgplayer: 677103,
+			cardtrader: 371195
 		}
 	},
 ],

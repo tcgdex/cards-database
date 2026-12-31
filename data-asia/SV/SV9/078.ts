@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "いれかわる",
 			'zh-tw': "交替",
@@ -38,17 +36,17 @@ const card: Card = {
 			ja: "このポケモンをベンチポケモンと入れ替える。",
 			'zh-tw': "將這隻寶可夢與備戰寶可夢互換。",
 			'zh-cn': "將這隻寶可夢與備戰寶可夢互換。"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "ぶつかる",
 			'zh-tw': "衝撞",
 			'zh-cn': "衝撞"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -56,18 +54,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807665,
 				tcgplayer: 614929,
+				cardtrader: 317138,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

@@ -89,12 +89,24 @@ const card: Card = {
 	retreat: 4,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436609,
+				tcgplayer: 208407,
+				cardtrader: 129211
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436609,
+				tcgplayer: 208407,
+				cardtrader: 129211
+			}
+		}
+	],
 
 	description: {
 		en: "Protected by an armor-like hide, it is capable of living in molten lava of 3,600 degrees Fahrenheit.",
@@ -102,11 +114,6 @@ const card: Card = {
 	},
 
 	dexId: [112],
-
-	thirdParty: {
-		cardmarket: 436609,
-		tcgplayer: 208407
-	}
 }
 
 export default card

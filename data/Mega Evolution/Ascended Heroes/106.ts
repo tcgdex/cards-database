@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "Solar energy is the source of its power, so it is strong during the daytime. When it spins, its body shines.",
+		fr: "Tirant sa force de l'énergie solaire, il est particulièrement puissant pendant la journée. Il s'illumine quand il tourne.",
 		de: "Da es seine Energie aus Sonnenlicht gewinnt, ist es tagsüber am stärksten. Wenn es sich dreht, leuchtet es."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869717,
-			tcgplayer: 675918
+			tcgplayer: 675918,
+			cardtrader: 370744
 		}
 	},
 	{
@@ -75,7 +77,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870308,
-			tcgplayer: 676938
+			tcgplayer: 676938,
+			cardtrader: 371029
 		}
 	},
 	{
@@ -83,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870307,
-			tcgplayer: 677078
+			tcgplayer: 677078,
+			cardtrader: 371170
 		}
 	},
 ],

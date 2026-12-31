@@ -65,6 +65,7 @@ const card: Card = {
 
 	description: {
 		en: "According to old tales, these Pokémon are stumps possessed by the spirits of children who died while lost in the forest.",
+		fr: "Cette espèce de Pokémon aurait vu le jour après que des âmes d'enfants perdus dans la forêt auraient élu domicile dans des souches d'arbres.",
 		de: "Bei diesen Pokémon soll es sich um die Seelen von Kindern handeln, die sich im Wald verliefen und ums Leben kamen und nun in Baumstümpfen hausen."
 	},
 
@@ -73,7 +74,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869706,
-			tcgplayer: 675907
+			tcgplayer: 675907,
+			cardtrader: 370733
 		}
 	},
 	{
@@ -81,7 +83,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870286,
-			tcgplayer: 676927
+			tcgplayer: 676927,
+			cardtrader: 371018
 		}
 	},
 	{
@@ -89,7 +92,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870285,
-			tcgplayer: 677067
+			tcgplayer: 677067,
+			cardtrader: 371159
 		}
 	},
 ],

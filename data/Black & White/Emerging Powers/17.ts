@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Giga Drain",
 				fr: "Giga-Sangsue",
-				de: "Gigasauger"
+				de: "Gigasauger",
+				it: "Gigassorbimento",
+				es: "Gigadrenado"
 			},
 			effect: {
 				en: "Heal from this Pokémon the same amount of damage you did to the Defending Pokémon.",
@@ -56,7 +58,9 @@ const card: Card = {
 			name: {
 				en: "Sacred Sword",
 				fr: "Lame Sainte",
-				de: "Sanctoklinge"
+				de: "Sanctoklinge",
+				it: "Spadasolenne",
+				es: "Espadasanta"
 			},
 			effect: {
 				en: "This Pokémon can't use Sacred Sword during your next turn.",
@@ -89,10 +93,24 @@ const card: Card = {
 		de: "Es kämpfte einst gegen die Menschen, um seine Freunde zu beschützen. Nun erzählt man sich Legenden von ihm."
 	},
 
-	thirdParty: {
-		cardmarket: 279982,
-		tcgplayer: 90387
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 279982,
+				tcgplayer: 90387,
+				cardtrader: 118131
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279982,
+				tcgplayer: 90387,
+				cardtrader: 118131
+			}
+		},
+	],
 }
 
 export default card

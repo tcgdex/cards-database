@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Fighting"],
-
 		name: {
 			ja: "いわとばし",
 			'zh-tw': "岩石投擲",
 			'zh-cn': "岩石投擲"
 		},
 
-		damage: 20,
-
 		effect: {
 			ja: "このワザのダメージは抵抗力を計算しない。",
 			'zh-tw': "這個招式的傷害不計算抵抗力。",
 			'zh-cn': "這個招式的傷害不計算抵抗力。"
-		}
+		},
+
+		damage: 20,
+		cost: ["Fighting"]
 	}],
 
 	weaknesses: [{
@@ -49,7 +48,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816695,
+				tcgplayer: 623288,
+				cardtrader: 322062,
+			},
+		},
+	]
 }
 
 export default card

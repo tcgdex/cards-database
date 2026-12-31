@@ -73,6 +73,7 @@ const card: Card = {
 
 	description: {
 		en: "Okidogi is a ruffian with a short temper. It can pulverize anything by swinging around the chain on its neck.",
+		fr: "Ce Pokémon violent a le sang qui lui monte facilement à la tête. Il détruit tout sur son passage en faisant tourner la chaîne autour de son cou.",
 		de: "Diesem ungehobelten Pokémon steigt das Blut schnell zu Kopf. Es schwingt die Kette an seinem Hals, um alles zu zerstören."
 	},
 
@@ -81,7 +82,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869733,
-			tcgplayer: 675934
+			tcgplayer: 675934,
+			cardtrader: 370760
 		}
 	},
 	{
@@ -89,7 +91,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870328,
-			tcgplayer: 676948
+			tcgplayer: 676948,
+			cardtrader: 371039
 		}
 	},
 	{
@@ -97,7 +100,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870327,
-			tcgplayer: 677088
+			tcgplayer: 677088,
+			cardtrader: 371180
 		}
 	},
 ],

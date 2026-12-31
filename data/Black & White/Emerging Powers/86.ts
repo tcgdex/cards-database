@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Peck",
 				fr: "Picpic",
-				de: "Schnabel"
+				de: "Schnabel",
+				it: "Beccata",
+				es: "Picotazo"
 			},
 
 			damage: 10,
@@ -50,7 +52,9 @@ const card: Card = {
 			name: {
 				en: "Slash",
 				fr: "Tranche",
-				de: "Schlitzer"
+				de: "Schlitzer",
+				it: "Lacerazione",
+				es: "Cuchillada"
 			},
 
 			damage: 20,
@@ -79,10 +83,24 @@ const card: Card = {
 		de: "Es zettelt willkürlich Kämpfe an, egal wie stark der Gegner auch ist. Es gewinnt an Stärke, indem es seine Fehler analysiert."
 	},
 
-	thirdParty: {
-		cardmarket: 280051,
-		tcgplayer: 88841
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280051,
+				tcgplayer: 88841,
+				cardtrader: 118272
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280051,
+				tcgplayer: 88841,
+				cardtrader: 118272
+			}
+		},
+	],
 }
 
 export default card

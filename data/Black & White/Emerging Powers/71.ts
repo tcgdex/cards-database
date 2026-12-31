@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Pierce",
 				fr: "Transpercement",
-				de: "Durchbohren"
+				de: "Durchbohren",
+				it: "Perforare",
+				es: "Perforar"
 			},
 
 			damage: 20,
@@ -66,10 +68,24 @@ const card: Card = {
 		de: "Fühlt es sich bedroht, wehrt es sich, indem es eine großzügige Salve Dornen abfeuert."
 	},
 
-	thirdParty: {
-		cardmarket: 280035,
-		tcgplayer: 85426
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280036,
+				tcgplayer: 85426,
+				cardtrader: 118241
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280036,
+				tcgplayer: 85426,
+				cardtrader: 118241
+			}
+		},
+	],
 }
 
 export default card

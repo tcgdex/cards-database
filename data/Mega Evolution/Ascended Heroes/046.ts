@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "In some snowy lands, certain folklore says a house will prosper if a Snorunt lives there.",
+		fr: "D'après une légende des régions enneigées, il apporte la prospérité aux habitants des demeures dans lesquelles il s'installe.",
 		de: "In schneereichen Gebieten erzählt man sich, dass Reichtum in Häuser einziehe, in denen sich Schneppke niederlassen."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869657,
-			tcgplayer: 675858
+			tcgplayer: 675858,
+			cardtrader: 370684
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870212,
-			tcgplayer: 676890
+			tcgplayer: 676890,
+			cardtrader: 370980
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870211,
-			tcgplayer: 677030
+			tcgplayer: 677030,
+			cardtrader: 371121
 		}
 	},
 ],

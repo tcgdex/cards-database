@@ -83,12 +83,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436274,
+				tcgplayer: 208300,
+				cardtrader: 129067
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436274,
+				tcgplayer: 208300,
+				cardtrader: 129067
+			}
+		}
+	],
 
 	description: {
 		en: "The cotton on the head of this Pokémon can be spun into a glossy, gorgeous yarn—a Galar regional specialty.",
@@ -96,11 +108,6 @@ const card: Card = {
 	},
 
 	dexId: [830],
-
-	thirdParty: {
-		cardmarket: 436274,
-		tcgplayer: 208300
-	}
 }
 
 export default card

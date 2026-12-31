@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Knock Off",
 				fr: "Sabotage",
-				de: "Abschlag"
+				de: "Abschlag",
+				it: "Privazione",
+				es: "Desarme"
 			},
 			effect: {
 				en: "Flip a coin. If heads, discard a random card from your opponent's hand.",
@@ -70,10 +72,24 @@ const card: Card = {
 		de: "Es stibitzt den Leuten spaßeshalber ihr Hab und Gut, doch dank seiner reizenden Natur kann ihm niemand lang böse sein."
 	},
 
-	thirdParty: {
-		cardmarket: 280029,
-		tcgplayer: 88458
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280029,
+				tcgplayer: 88458,
+				cardtrader: 118227
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280029,
+				tcgplayer: 88458,
+				cardtrader: 118227
+			}
+		},
+	],
 }
 
 export default card

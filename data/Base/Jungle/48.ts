@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Weepinbell",
 		fr: "Boustiflor",
+		es: "Weepinbell",
 		it: "Weepinbell",
 		de: "Ultrigaria"
 	},
@@ -104,7 +105,7 @@ const card: Card = {
 				cardmarket: 273845,
 				tcgplayer: 45151
 			}
-		}
+		},
 	],
 }
 

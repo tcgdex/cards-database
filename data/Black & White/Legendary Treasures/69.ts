@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Mollimorba",
 		en: "Gothita",
 	},
 
@@ -65,10 +66,22 @@ const card: Card = {
 		en: "Their ribbonlike feelers increase their psychic power. They are always staring at something.",
 	},
 
-	thirdParty: {
-		cardmarket: 281220,
-		tcgplayer: 85849
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281220,
+				tcgplayer: 85849
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281220,
+				tcgplayer: 85849
+			}
+		},
+	],
 }
 
 export default card

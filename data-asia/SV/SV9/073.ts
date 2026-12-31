@@ -26,32 +26,33 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "りゅうのたけり",
 			'zh-tw': "龍之猛暴",
 			'zh-cn': "龍之猛暴"
 		},
 
-		damage: 20,
-
 		effect: {
-			ja: "自分のトラッシュから「基本エネルギー」を1枚選び、自分のポケモンにつける。",
+			ja: "自分のトラッシュから「基本{R}エネルギー」を1枚選び、自分の{N}ポケモンにつける。",
 			'zh-tw': "從自己的棄牌區選擇1張「基本【火】能量」卡，附於自己的【龍】寶可夢身上。",
 			'zh-cn': "從自己的棄牌區選擇1張「基本【火】能量」卡，附於自己的【龍】寶可夢身上。"
-		}
-	}, {
-		cost: ["Fire", "Water", "Colorless"],
+		},
 
+		damage: 20,
+		cost: ["Colorless"]
+	}, {
 		name: {
 			ja: "スラッシュクロー",
 			'zh-tw': "利爪揮砍",
 			'zh-cn': "利爪揮砍"
 		},
 
-		damage: 120
+		damage: 120,
+		cost: ["Fire", "Water", "Colorless"]
 	}],
+
+	retreat: 2,
+	regulationMark: "I",
 
 	variants: [
 		{
@@ -59,12 +60,10 @@ const card: Card = {
 			thirdParty: {
 				cardmarket: 807660,
 				tcgplayer: 614924,
+				cardtrader: 318151,
 			},
 		},
 	],
-
-	retreat: 2,
-	regulationMark: "I",
 }
 
 export default card

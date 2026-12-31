@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Pottrott",
 		en: "Shuckle",
 	},
 
@@ -67,10 +68,22 @@ const card: Card = {
 		en: "The berries stored in its vaselike shell eventually become a thick, pulpy juice.",
 	},
 
-	thirdParty: {
-		cardmarket: 281154,
-		tcgplayer: 89194
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281154,
+				tcgplayer: 89194
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281154,
+				tcgplayer: 89194
+			}
+		},
+	],
 }
 
 export default card

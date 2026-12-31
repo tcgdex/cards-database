@@ -3,6 +3,7 @@ import Set from '../XY Black Star Promos'
 
 const card: Card = {
 	name: {
+		de: "Flunkifers Geistesbund",
 		en: "Mawile Spirit Link",
 		fr: "Lien Spirituel Mysdibule",
 	},
@@ -11,6 +12,7 @@ const card: Card = {
 	rarity: "Promo",
 	category: "Trainer",
 	set: Set,
+
 	cameoDexIds: [303],
 
 	effect: {

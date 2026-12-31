@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Bite",
 				fr: "Morsure",
-				de: "Biss"
+				de: "Biss",
+				it: "Morso",
+				es: "Mordisco"
 			},
 
 			damage: 20,
@@ -59,10 +61,24 @@ const card: Card = {
 		de: "Es lebt im Wüstensand. Der durch die Sonne erhitzte Sand gewährleistet, dass es immer schön warm eingepackt ist."
 	},
 
-	thirdParty: {
-		cardmarket: 280025,
-		tcgplayer: 88914
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280025,
+				tcgplayer: 88914,
+				cardtrader: 118218
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280025,
+				tcgplayer: 88914,
+				cardtrader: 118218
+			}
+		},
+	],
 }
 
 export default card

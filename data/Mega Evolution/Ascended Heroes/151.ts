@@ -77,6 +77,7 @@ const card: Card = {
 
 	description: {
 		en: "Its crystalline orbs appear to give this Pokémon the power to freely control the weather.",
+		fr: "Ses orbes cristallins renfermeraient un pouvoir lui permettant de contrôler la météo.",
 		de: "Die kristallenen Bälle an seinem Schweif scheinen es ihm zu ermöglichen, das Wetter nach Belieben zu beeinflussen."
 	},
 
@@ -85,7 +86,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869762,
-			tcgplayer: 675963
+			tcgplayer: 675963,
+			cardtrader: 370789
 		}
 	},
 	{
@@ -93,7 +95,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870372,
-			tcgplayer: 676970
+			tcgplayer: 676970,
+			cardtrader: 371061
 		}
 	},
 	{
@@ -101,7 +104,15 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870371,
-			tcgplayer: 677110
+			tcgplayer: 677110,
+			cardtrader: 371202
+		}
+	},
+	{
+		type: "normal",
+		stamp: ["player-rewards-program"],
+		thirdParty: {
+			tcgplayer: 704412
 		}
 	},
 ],

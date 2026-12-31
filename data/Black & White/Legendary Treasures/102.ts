@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Lugia-EX",
 		en: "Lugia-EX",
 	},
 
@@ -70,9 +71,15 @@ const card: Card = {
 
 	retreat: 2,
 
-	thirdParty: {
-		cardmarket: 281253
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281253,
+				tcgplayer: 86915
+			}
+		},
+	],
 }
 
 export default card

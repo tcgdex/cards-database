@@ -79,6 +79,7 @@ const card: Card = {
 
 	description: {
 		en: "They maintain huge flocks, although fierce scuffles break out between various flocks.",
+		fr: "Il a coutume de vivre en larges volées. Les combats qui éclatent entre elles sont très violents.",
 		de: "Es neigt dazu, sich in großen Schwärmen zu bewegen. Zwischen diesen kommt es zu heftigen Kämpfen."
 	},
 
@@ -87,7 +88,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869780,
-			tcgplayer: 675981
+			tcgplayer: 675981,
+			cardtrader: 370807
 		}
 	},
 	{
@@ -95,7 +97,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870398,
-			tcgplayer: 676983
+			tcgplayer: 676983,
+			cardtrader: 371074
 		}
 	},
 	{
@@ -103,7 +106,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870397,
-			tcgplayer: 677123
+			tcgplayer: 677123,
+			cardtrader: 371215
 		}
 	},
 ],

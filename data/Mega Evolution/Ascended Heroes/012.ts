@@ -83,6 +83,7 @@ const card: Card = {
 
 	description: {
 		en: "It wraps silk around the branches of a tree. It drinks rainwater on its silk while awaiting evolution.",
+		fr: "Il attend d'évoluer dans son cocon de soie accroché aux branches et se nourrit d'eau de pluie.",
 		de: "Es bindet sich mit Seide an Äste und trinkt Regenwasser, während es starr auf seine Entwicklung wartet."
 	},
 
@@ -91,7 +92,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				cardmarket: 869623,
-				tcgplayer: 675824
+				tcgplayer: 675824,
+				cardtrader: 370651
 			}
 		},
 		{
@@ -99,7 +101,8 @@ const card: Card = {
 			foil: "loveball",
 			thirdParty: {
 				cardmarket: 870154,
-				tcgplayer: 676861
+				tcgplayer: 676861,
+				cardtrader: 370951
 			}
 		},
 		{
@@ -107,7 +110,8 @@ const card: Card = {
 			foil: "energy",
 			thirdParty: {
 				cardmarket: 870153,
-				tcgplayer: 677001
+				tcgplayer: 677001,
+				cardtrader: 371092
 			}
 		},
 	],

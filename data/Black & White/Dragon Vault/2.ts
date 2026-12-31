@@ -3,6 +3,7 @@ import Set from '../Dragon Vault'
 
 const card: Card = {
 	name: {
+		de: "Dratini",
 		en: "Dratini",
 		fr: "Minidraco",
 	},
@@ -66,10 +67,15 @@ const card: Card = {
 		en: "It is called the \"Mirage Pokémon\" because so few have seen it. Its shed skin has been found.",
 	},
 
-	thirdParty: {
-		cardmarket: 281001,
-		tcgplayer: 84938
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281002,
+				tcgplayer: 84938
+			}
+		},
+	],
 }
 
 export default card

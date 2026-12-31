@@ -103,11 +103,24 @@ const card: Card = {
 	description: {
 		en: "Rarely seen in the wild. Huge and vicious, it is capable of destroying entire cities in a rage.",
 	},
-
-	thirdParty: {
-		cardmarket: 284201,
-		tcgplayer: 101441
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284201,
+				tcgplayer: 101441,
+				cardtrader: 109884
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284201,
+				tcgplayer: 101441,
+				cardtrader: 109884
+			}
+		}
+	],
 }
 
 export default card

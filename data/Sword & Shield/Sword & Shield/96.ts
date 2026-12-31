@@ -69,12 +69,24 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436599,
+				tcgplayer: 208405,
+				cardtrader: 129207
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436599,
+				tcgplayer: 208405,
+				cardtrader: 129207
+			}
+		}
+	],
 
 	description: {
 		en: "It can remember only one thing at a time. Once it starts rushing, it forgets why it started.",
@@ -82,11 +94,6 @@ const card: Card = {
 	},
 
 	dexId: [111],
-
-	thirdParty: {
-		cardmarket: 436599,
-		tcgplayer: 208405
-	}
 }
 
 export default card

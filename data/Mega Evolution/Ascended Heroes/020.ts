@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "The flame on its tail indicates Charmander’s life force. If it is healthy, the flame burns brightly.",
+		fr: "La flamme sur la queue de Salamèche représente son énergie vitale. Elle brûle plus fort quand ce dernier est en pleine forme.",
 		de: "Die Flamme auf seiner Schwanzspitze ist ein Zeichen seiner Lebensenergie. Ist es gesund, lodert sie kräftig."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869631,
-			tcgplayer: 675832
+			tcgplayer: 675832,
+			cardtrader: 370659
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870170,
-			tcgplayer: 676869
+			tcgplayer: 676869,
+			cardtrader: 370959
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870169,
-			tcgplayer: 677009
+			tcgplayer: 677009,
+			cardtrader: 371100
 		}
 	},
 	{

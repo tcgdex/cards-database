@@ -93,6 +93,7 @@ const card: Card = {
 
 	description: {
 		en: "This Pokémon’s power level rises along with the temperature of its fire, which can reach 2,500 degrees Fahrenheit.",
+		fr: "Sa puissance augmente à mesure que la flamme de son corps s'intensifie. La température de celle-ci peut parfois dépasser les 1 400 °C.",
 		de: "Je heißer das Feuer in ihm brennt, desto mehr Kraft steht ihm zur Verfügung. Seine innere Temperatur erreicht mitunter mehr als 1 400 ºC."
 	},
 
@@ -101,7 +102,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869644,
-			tcgplayer: 675845
+			tcgplayer: 675845,
+			cardtrader: 370671
 		}
 	},
 	{
@@ -109,7 +111,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870190,
-			tcgplayer: 676879
+			tcgplayer: 676879,
+			cardtrader: 370969
 		}
 	},
 	{
@@ -117,7 +120,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870189,
-			tcgplayer: 677019
+			tcgplayer: 677019,
+			cardtrader: 371110
 		}
 	},
 ],

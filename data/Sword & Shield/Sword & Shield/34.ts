@@ -92,12 +92,31 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			thirdParty: {
+				tcgplayer: 475990
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 427226,
+				tcgplayer: 208312,
+				cardtrader: 129091
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 427226,
+				tcgplayer: 208312,
+				cardtrader: 129091
+			}
+		}
+	],
 
 	description: {
 		en: "It's skilled at both offense and defense, and it gets pumped up when cheered on. But if it starts showboating, it could put itself in a tough spot.",
@@ -105,11 +124,6 @@ const card: Card = {
 	},
 
 	dexId: [815],
-
-	thirdParty: {
-		cardmarket: 427226,
-		tcgplayer: 208312
-	}
 }
 
 export default card

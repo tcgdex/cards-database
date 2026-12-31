@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Water"],
-
 		name: {
 			ja: "バブルこうせん",
 			'zh-tw': "泡沫光線",
 			'zh-cn': "泡沫光線"
 		},
 
-		damage: 20,
-
 		effect: {
 			ja: "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
 			'zh-tw': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【麻痺】。",
 			'zh-cn': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【麻痺】。"
-		}
+		},
+
+		damage: 20,
+		cost: ["Water"]
 	}],
 
 	weaknesses: [{
@@ -49,7 +48,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816676,
+				tcgplayer: 623269,
+				cardtrader: 324268,
+			},
+		},
+	]
 }
 
 export default card

@@ -26,31 +26,29 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Grass"],
-
 		name: {
 			ja: "はさむ",
 			'zh-tw': "夾住",
 			'zh-cn': "夾住"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Grass"]
 	}, {
-		cost: ["Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "いっぽんがえし",
 			'zh-tw': "一力反攻",
 			'zh-cn': "一力反攻"
 		},
 
-		damage: "70+",
-
 		effect: {
 			ja: "前の相手の番に、ワザのダメージで、自分の「ヒビキのポケモン」がきぜつしていたなら、100ダメージ追加。",
 			'zh-tw': "在上個對手的回合，若自己的「阿響的寶可夢」因招式的傷害而【昏厥】了，則增加100點傷害。",
 			'zh-cn': "在上個對手的回合，若自己的「阿響的寶可夢」因招式的傷害而【昏厥】了，則增加100點傷害。"
-		}
+		},
+
+		damage: "70+",
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +57,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816654,
+				tcgplayer: 623247,
+				cardtrader: 322784,
+			},
+		},
+	]
 }
 
 export default card

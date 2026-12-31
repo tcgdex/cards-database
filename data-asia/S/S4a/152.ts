@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ウールー",
 		'zh-tw': "毛辮羊"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "毛が 伸びすぎると 動けない。 ウールーの 体毛で 織られた 布は 驚くほど 丈夫。",
 		'zh-tw': "捲捲的體毛彈性十足。就算從懸崖上掉下去，也不會受傷。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ふくらむ",
 			'zh-tw': "膨脹"
 		},
 
 		effect: {
+			ja: "次の相手の番、このポケモンが受けるワザのダメージは「-10」される。",
 			'zh-tw': "在下個對手的回合，這隻寶可夢受到招式的傷害「-10」點。"
 		},
 
@@ -38,7 +42,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [831]
 }
 
 export default card

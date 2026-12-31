@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Primeape",
 		fr: "Colossinge",
+		es: "Primeape",
 		it: "Primeape",
 		de: "Rasaff"
 	},
@@ -109,7 +110,7 @@ const card: Card = {
 				cardmarket: 273840,
 				tcgplayer: 45146
 			}
-		}
+		},
 	],
 }
 

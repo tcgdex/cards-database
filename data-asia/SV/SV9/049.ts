@@ -42,21 +42,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fighting", "Fighting", "Fighting"],
-
 		name: {
 			ja: "バスターラリアット",
 			'zh-tw': "毀壞者金勾臂",
 			'zh-cn': "毀壞者金勾臂"
 		},
 
-		damage: 120,
-
 		effect: {
 			ja: "このワザのダメージは抵抗力を計算しない。",
 			'zh-tw': "這個招式的傷害不計算抵抗力。",
 			'zh-cn': "這個招式的傷害不計算抵抗力。"
-		}
+		},
+
+		damage: 120,
+		cost: ["Fighting", "Fighting", "Fighting"]
 	}],
 
 	weaknesses: [{
@@ -64,18 +63,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 3,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807636,
 				tcgplayer: 614900,
+				cardtrader: 318136,
 			},
 		},
 	],
-
-	retreat: 3,
-	regulationMark: "I",
 }
 
 export default card

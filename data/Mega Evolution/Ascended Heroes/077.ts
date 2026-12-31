@@ -65,6 +65,7 @@ const card: Card = {
 
 	description: {
 		en: "Using telepathy only fellow Exeggcute can pick up on, they always form a cluster of six.",
+		fr: "En utilisant un pouvoir télépathique que seuls les Noeunoeuf perçoivent, ses six têtes peuvent rester groupées en toutes circonstances.",
 		de: "Die Köpfe nutzen untereinander Telepathie, die nur sie wahrnehmen können, um stets eine Gruppe von sechs Exemplaren zu bilden."
 	},
 
@@ -73,7 +74,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869688,
-			tcgplayer: 675889
+			tcgplayer: 675889,
+			cardtrader: 370715
 		}
 	},
 	{
@@ -81,7 +83,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870255,
-			tcgplayer: 677052
+			tcgplayer: 677052,
+			cardtrader: 371143
 		}
 	},
 	{
@@ -89,7 +92,8 @@ const card: Card = {
 		foil: "team-rocket",
 		thirdParty: {
 			cardmarket: 870256,
-			tcgplayer: 676912
+			tcgplayer: 676912,
+			cardtrader: 371002
 		}
 	},
 ],

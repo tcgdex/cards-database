@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Haunter",
 		fr: "Spectrum",
+		es: "Haunter",
 		de: "Alpollo"
 	},
 
@@ -85,26 +86,28 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			foil: "galaxy",
+			subtype: "1999-2000-copyright",
 			thirdParty: {
-				cardmarket: 273867,
+				cardmarket: 273882,
+				tcgplayer: 44429
+			}
+		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 273882,
 				tcgplayer: 44429
 			}
 		},
 		{
 			type: "normal",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
-				cardmarket: 273867,
+				cardmarket: 273882,
 				tcgplayer: 44429
 			}
 		},
-		{
-			type: "normal",
-			subtype: "1999-2000-copyright"
-		}
-	]
+	],
 }
 
 export default card

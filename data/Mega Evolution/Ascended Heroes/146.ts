@@ -65,6 +65,7 @@ const card: Card = {
 
 	description: {
 		en: "Any chips in its blades would prove fatal for it. After each battle, it diligently maintains its blades using its favorite sharpening stone.",
+		fr: "Toute brèche sur ses lames lui serait fatale. Après chaque combat, il les entretient scrupuleusement en utilisant sa pierre à aiguiser préférée.",
 		de: "Nach jedem Kampf pflegt es seine Klingen sorgfältig mit seinem Lieblingswetzstein. Schartige Klingen könnten seinen Tod bedeuten."
 	},
 
@@ -73,7 +74,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869757,
-			tcgplayer: 675958
+			tcgplayer: 675958,
+			cardtrader: 370784
 		}
 	},
 	{
@@ -81,7 +83,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870364,
-			tcgplayer: 676966
+			tcgplayer: 676966,
+			cardtrader: 371057
 		}
 	},
 	{
@@ -89,7 +92,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870363,
-			tcgplayer: 677106
+			tcgplayer: 677106,
+			cardtrader: 371198
 		}
 	},
 ],

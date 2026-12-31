@@ -48,7 +48,7 @@ const card: Card = {
 
 		effect: {
 			en: "Once during your turn, you may search your deck for a Basic {P} Energy card, a Basic {M} Energy card, or 1 of each and attach them to your {P} Pokémon and {M} Pokémon in any way you like. Then, shuffle your deck.",
-			fr: "Une fois pendant votre tour, vous pouvez chercher dans votre deck une carte Énergie {P} de base, une carte Énergie {M} de base, ou une de chaque et les attacher à vos Pokémon {P} et Pokémon {M} comme il vous plaît. Mélangez ensuite votre deck.",
+			fr: "Une fois pendant votre tour, vous pouvez chercher dans votre deck une carte Énergie {P} de base, une carte Énergie {M} de base, ou une de chaque et les attacher à vos Pokémon {P} et Pokémon {M} comme il vous plaît. Mélangez ensuite votre deck.",
 			es: "Una vez durante tu turno, puedes buscar en tu baraja 1 carta de Energía {P} Básica, 1 carta de Energía {M} Básica o 1 de cada una y unirlas a tus Pokémon {P} y Pokémon {M} de la manera que desees. Después, baraja las cartas de tu baraja.",
 			'es-mx': "Una vez durante tu turno, puedes buscar en tu mazo 1 carta de Energía {P} Básica, 1 carta de Energía {M} Básica o 1 de cada una y unirlas a tus Pokémon {P} y Pokémon {M} de la manera que quieras. Después, baraja las cartas de tu mazo.",
 			de: "Einmal während deines Zuges kannst du dein Deck nach 1 Basis-{P}-Energiekarte, 1 Basis-{M}-Energiekarte oder 1 von beiden durchsuchen und sie beliebig an deine {P}-Pokémon und {M}-Pokémon anlegen. Mische anschließend dein Deck.",
@@ -93,7 +93,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869900,
-				tcgplayer: 676101
+				tcgplayer: 676101,
+				cardtrader: 370926
 			}
 		}
 	],

@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Gnaw",
 				fr: "Ronge",
-				de: "Nagen"
+				de: "Nagen",
+				it: "Rosicchiamento",
+				es: "Roer"
 			},
 
 			damage: 10,
@@ -50,7 +52,9 @@ const card: Card = {
 			name: {
 				en: "Razor Leaf",
 				fr: "Tranch'Herbe",
-				de: "Rasierblatt"
+				de: "Rasierblatt",
+				it: "Foglielama",
+				es: "Hoja Afilada"
 			},
 
 			damage: 20,
@@ -72,10 +76,24 @@ const card: Card = {
 		de: "Schneidert sich ein Kleid, indem es sich Blätter zurechtbeißt und sie mit Klebefäden aus seinem Mund zusammennäht."
 	},
 
-	thirdParty: {
-		cardmarket: 279968,
-		tcgplayer: 89090
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279969,
+				tcgplayer: 89090,
+				cardtrader: 118104
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279969,
+				tcgplayer: 89090,
+				cardtrader: 118104
+			}
+		},
+	],
 }
 
 export default card

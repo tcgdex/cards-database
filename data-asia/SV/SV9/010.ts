@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "ふみまくる",
 			'zh-tw': "狂踩",
 			'zh-cn': "狂踩"
 		},
 
-		damage: "10×",
-
 		effect: {
 			ja: "コインを3回投げ、オモテの数×10ダメージ。",
 			'zh-tw': "擲3次硬幣，造成正面出現的次數×10點傷害。",
 			'zh-cn': "擲3次硬幣，造成正面出現的次數×10點傷害。"
-		}
+		},
+
+		damage: "10×",
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -48,18 +47,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807597,
 				tcgplayer: 614861,
+				cardtrader: 317071,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card

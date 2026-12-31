@@ -63,6 +63,7 @@ const card: Card = {
 
 	description: {
 		en: "This Pokémon lives in dark places untouched by sunlight. When it appears before humans, it hides itself under a cloth that resembles a Pikachu.",
+		fr: "Il vit dans les lieux sombres, à l'abri du soleil. Lorsqu'il se montre, il dissimule tout son corps sous un déguisement qui rappelle Pikachu.",
 		de: "Es lebt an dunklen Orten ohne Sonnenlicht. Menschen zeigt es sich nur, wenn es mit einem Lumpen bedeckt ist, der aussieht wie ein Pikachu."
 	},
 
@@ -71,7 +72,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869708,
-			tcgplayer: 675909
+			tcgplayer: 675909,
+			cardtrader: 370735
 		}
 	},
 	{
@@ -79,7 +81,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870289,
-			tcgplayer: 677069
+			tcgplayer: 677069,
+			cardtrader: 371161
 		}
 	},
 	{
@@ -87,7 +90,8 @@ const card: Card = {
 		foil: "team-rocket",
 		thirdParty: {
 			cardmarket: 870290,
-			tcgplayer: 676929
+			tcgplayer: 676929,
+			cardtrader: 371020
 		}
 	},
 ],

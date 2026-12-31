@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "MINAMINAMI Take",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [831],
 	hp: 70,
@@ -22,13 +22,12 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "けとばす"
 		},
 
-		damage: 50
+		damage: 50,
+		cost: ["Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -36,17 +35,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807699,
 				tcgplayer: 614988,
+				cardtrader: 318156,
 			},
 		},
-	],
-
-	retreat: 1
+	]
 }
 
 export default card

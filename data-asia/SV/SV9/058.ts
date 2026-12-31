@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 190,
 	types: ["Darkness"],
 
+	evolveFrom: {
+		ja: "サナギラス"
+	},
+
 	description: {
 		ja: "あたりの 地形を 変えるぐらい 朝飯前の 力持ち。 まわりを 気にしない ふてぶてしさ。",
 		'zh-tw': "即便是改變周圍的地形 也是小事一樁的大力士。 個性狂妄，不顧周遭的感受。",
@@ -42,21 +46,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Darkness", "Colorless"],
-
 		name: {
 			ja: "クラックストンプ",
 			'zh-tw': "斷裂頓足",
 			'zh-cn': "斷裂頓足"
 		},
 
-		damage: 150,
-
 		effect: {
 			ja: "相手の山札を上から2枚トラッシュする。",
 			'zh-tw': "將對手的牌庫上方2張卡丟棄。",
 			'zh-cn': "將對手的牌庫上方2張卡丟棄。"
-		}
+		},
+
+		damage: 150,
+		cost: ["Darkness", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -64,18 +67,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 3,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807645,
 				tcgplayer: 614909,
+				cardtrader: 317097,
 			},
 		},
 	],
-
-	retreat: 3,
-	regulationMark: "I",
 }
 
 export default card

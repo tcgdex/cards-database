@@ -84,12 +84,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436259,
+				tcgplayer: 208297,
+				cardtrader: 129061
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436259,
+				tcgplayer: 208297,
+				cardtrader: 129061
+			}
+		}
+	],
 
 	description: {
 		en: "As it grows inside its shell, it uses its psychic abilities to monitor the outside world and prepare for evolution.",
@@ -97,11 +109,6 @@ const card: Card = {
 	},
 
 	dexId: [825],
-
-	thirdParty: {
-		cardmarket: 436259,
-		tcgplayer: 208297
-	}
 }
 
 export default card

@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Meloetta",
 		en: "Meloetta-EX",
 	},
 	illustrator: "Eske Yoshinob",
@@ -60,13 +61,14 @@ const card: Card = {
 	],
 	retreat: 1,
 
-
-
-	thirdParty: {
-		cardmarket: 281149
-	}
-
-
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281149
+			}
+		},
+	],
 }
 
 export default card

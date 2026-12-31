@@ -38,7 +38,7 @@ const card: Card = {
 
 		effect: {
 			en: "Attach up to 2 Basic {W} Energy cards from your discard pile to this Pokémon.",
-			fr: "Attachez jusqu'à 2 cartes Énergie {W} de base de votre pile de défausse à ce Pokémon.",
+			fr: "Attachez jusqu’à 2 cartes Énergie {W} de base de votre pile de défausse à ce Pokémon.",
 			es: "Une hasta 2 cartas de Energía {W} Básica de tu pila de descartes a este Pokémon.",
 			'es-mx': "Une hasta 2 cartas de Energía {W} Básica de tu pila de descartes a este Pokémon.",
 			de: "Lege bis zu 2 Basis-{W}-Energiekarten aus deinem Ablagestapel an dieses Pokémon an.",
@@ -85,7 +85,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869659,
-				tcgplayer: 675860
+				tcgplayer: 675860,
+				cardtrader: 370686
 			}
 		}
 	],

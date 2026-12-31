@@ -89,12 +89,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436769,
+				tcgplayer: 208443,
+				cardtrader: 129275
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436769,
+				tcgplayer: 208443,
+				cardtrader: 129275
+			}
+		}
+	],
 
 	description: {
 		en: "Living in mud with a high iron content has given it a strong steel body.",
@@ -102,11 +114,6 @@ const card: Card = {
 	},
 
 	dexId: [618],
-
-	thirdParty: {
-		cardmarket: 436769,
-		tcgplayer: 208443
-	}
 }
 
 export default card

@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 130,
 	types: ["Grass"],
 
+	evolveFrom: {
+		ja: "シロナのロゼリア"
+	},
+
 	description: {
 		ja: "右手の 毒は 即効性。 左手の 毒は 遅効性。 どちらも 命に かかわるぞ。",
 		'zh-tw': "右手的毒是速效的， 左手的毒則是慢性的。 無論哪邊的毒性都能致命。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Grass", "Colorless", "Colorless"],
-
 		name: {
 			ja: "リーフステップ",
 			'zh-tw': "綠葉舞步",
 			'zh-cn': "綠葉舞步"
 		},
 
-		damage: 80
+		damage: 80,
+		cost: ["Grass", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +62,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816658,
+				tcgplayer: 623251,
+				cardtrader: 322051,
+			},
+		},
+	]
 }
 
 export default card

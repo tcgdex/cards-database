@@ -67,6 +67,7 @@ const card: Card = {
 
 	description: {
 		en: "It lives in the ozone layer far above the clouds and cannot be seen from the ground.",
+		fr: "Il vit dans la couche d'ozone, au-dessus des nuages. Il est invisible depuis le sol.",
 		de: "Es lebt in der Ozonschicht hoch über den Wolken und kann daher vom Boden aus nicht gesehen werden."
 	},
 
@@ -75,7 +76,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869764,
-			tcgplayer: 675965
+			tcgplayer: 675965,
+			cardtrader: 370791
 		}
 	},
 	{
@@ -83,7 +85,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870374,
-			tcgplayer: 676971
+			tcgplayer: 676971,
+			cardtrader: 371062
 		}
 	},
 	{
@@ -91,7 +94,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870373,
-			tcgplayer: 677111
+			tcgplayer: 677111,
+			cardtrader: 371203
 		}
 	},
 ],

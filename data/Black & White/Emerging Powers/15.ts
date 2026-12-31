@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Tackle",
 				fr: "Charge",
-				de: "Tackle"
+				de: "Tackle",
+				it: "Azione",
+				es: "Placaje"
 			},
 
 			damage: 10,
@@ -50,7 +52,9 @@ const card: Card = {
 			name: {
 				en: "Wild Kick",
 				fr: "Coup Déchaîné",
-				de: "Stürmischer Kick"
+				de: "Stürmischer Kick",
+				it: "Calcio Selvaggio",
+				es: "Patada Salvaje"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
@@ -83,10 +87,24 @@ const card: Card = {
 		de: "Sein Fell und sein Geruch ändern sich mit dem Wechsel der Jahreszeiten. Es ist der Bote des Saisonwechsels."
 	},
 
-	thirdParty: {
-		cardmarket: 279980,
-		tcgplayer: 84725
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279980,
+				tcgplayer: 84725,
+				cardtrader: 118127
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279980,
+				tcgplayer: 84725,
+				cardtrader: 118127
+			}
+		},
+	],
 }
 
 export default card

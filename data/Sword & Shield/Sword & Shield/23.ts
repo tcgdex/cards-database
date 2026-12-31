@@ -90,22 +90,29 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436284,
+				tcgplayer: 208302,
+				cardtrader: 129071
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436284,
+				tcgplayer: 208302,
+				cardtrader: 129071
+			}
+		}
+	],
 
 	description: {
 		en: "It is said to live 1,000 years, and each of its tails is loaded with supernatural powers.",
 		de: "Man sagt, es lebe 1 000 Jahre und jedem seiner Schweife wohnen übernatürliche Kräfte inne."
 	},
-
-	thirdParty: {
-		cardmarket: 436284,
-		tcgplayer: 208302
-	}
 }
 
 export default card

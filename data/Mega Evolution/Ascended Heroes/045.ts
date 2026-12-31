@@ -83,6 +83,7 @@ const card: Card = {
 
 	description: {
 		en: "They travel in groups of four or five, leaving signs for one another on trees and rocks. They bring down their prey with coordinated attacks.",
+		fr: "Ils voyagent en groupes de quatre ou cinq. Lors de la chasse, ils laissent des marques sur les arbres ou les rochers pour coordonner leurs attaques.",
 		de: "Sie sind immer zu viert oder fünft unterwegs. Bei der Jagd arbeiten sie zusammen, indem sie Zeichen in Felsen und Bäume ritzen."
 	},
 
@@ -91,7 +92,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869656,
-			tcgplayer: 675857
+			tcgplayer: 675857,
+			cardtrader: 370683
 		}
 	},
 	{
@@ -99,7 +101,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870210,
-			tcgplayer: 676889
+			tcgplayer: 676889,
+			cardtrader: 370979
 		}
 	},
 	{
@@ -107,7 +110,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870209,
-			tcgplayer: 677029
+			tcgplayer: 677029,
+			cardtrader: 371120
 		}
 	},
 ],

@@ -3,6 +3,7 @@ import Set from '../Dragon Vault'
 
 const card: Card = {
 	name: {
+		de: "EPTeiler",
 		en: "Exp. Share",
 		fr: "Multi Exp",
 	},
@@ -19,10 +20,15 @@ const card: Card = {
 
 	trainerType: "Tool",
 
-	thirdParty: {
-		cardmarket: 281018,
-		tcgplayer: 85366
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281018,
+				tcgplayer: 85366
+			}
+		},
+	],
 }
 
 export default card

@@ -76,11 +76,24 @@ const card: Card = {
 	description: {
 		en: "It moves by spinning on its foot. It is a rare Pokémon that was discovered in ancient ruins.",
 	},
-
-	thirdParty: {
-		cardmarket: 284212,
-		tcgplayer: 101452
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284212,
+				tcgplayer: 101452,
+				cardtrader: 109903
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284212,
+				tcgplayer: 101452,
+				cardtrader: 109903
+			}
+		}
+	],
 }
 
 export default card

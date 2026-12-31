@@ -93,6 +93,7 @@ const card: Card = {
 
 	description: {
 		en: "A nocturnal Pokémon. Drawn by streetlights, they messily eat the leaves of trees lining boulevards.",
+		fr: "Ce Pokémon nocturne est attiré par les lueurs de la ville et aime les feuilles des arbres urbains.",
 		de: "Nachtaktives Pokémon, das vom Licht der Stadt angezogen wird und dort die Blätter der Bäume frisst."
 	},
 
@@ -101,7 +102,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869831,
-				tcgplayer: 676032
+				tcgplayer: 676032,
+				cardtrader: 370858
 			}
 		}
 	],

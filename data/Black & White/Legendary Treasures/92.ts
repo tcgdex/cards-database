@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Altaria",
 		en: "Altaria",
 	},
 
@@ -70,10 +71,22 @@ const card: Card = {
 		en: "On sunny days, it flies freely through the sky and blends into the clouds. It sings in a beautiful soprano.",
 	},
 
-	thirdParty: {
-		cardmarket: 281243,
-		tcgplayer: 83522
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281243,
+				tcgplayer: 83522
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281243,
+				tcgplayer: 83522
+			}
+		},
+	],
 }
 
 export default card

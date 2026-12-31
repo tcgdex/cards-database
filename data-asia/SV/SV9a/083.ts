@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "kantaro",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {
@@ -21,7 +21,17 @@ const card: Card = {
 	},
 
 	trainerType: "Supporter",
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816736,
+				tcgplayer: 623331,
+				cardtrader: 325656,
+			},
+		},
+	]
 }
 
 export default card

@@ -100,11 +100,23 @@ const card: Card = {
 		en: "Even though it is encased in a sturdy shell, the body inside is tender. It can't withstand a harsh attack.",
 		de: "In seiner harten Schale ist ein weicher Körper. Einem brutalen Angriff hat es nichts entgegenzusetzen."
 	},
-
-	thirdParty: {
-		cardmarket: 293361,
-		tcgplayer: 124017
-	}
+	
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293361,
+				tcgplayer: 124017
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293361,
+				tcgplayer: 124017
+			}
+		},
+	]
 }
 
 export default card

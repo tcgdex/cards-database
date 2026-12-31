@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Victreebel",
 		fr: "Empiflor",
+		es: "Victreebel",
 		it: "Victreebel",
 		de: "Sarzenia"
 	},
@@ -95,7 +96,7 @@ const card: Card = {
 		{
 			type: "normal",
 			thirdParty: {
-				cardmarket: 273811,
+				cardmarket: 273827,
 				tcgplayer: 106992
 			}
 		},
@@ -106,7 +107,7 @@ const card: Card = {
 				cardmarket: 273811,
 				tcgplayer: 106992
 			}
-		}
+		},
 	],
 }
 

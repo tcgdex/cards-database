@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Floink",
 		en: "Tepig",
 	},
 
@@ -53,10 +54,22 @@ const card: Card = {
 		en: "It can deftly dodge its foe's attacks while shooting fireballs from its nose. It roasts berries before it eats them.",
 	},
 
-	thirdParty: {
-		cardmarket: 281176,
-		tcgplayer: 89885
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281176,
+				tcgplayer: 89885
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281176,
+				tcgplayer: 89885
+			}
+		},
+	],
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Oddish",
 		fr: "Mystherbe",
+		es: "Oddish",
 		it: "Oddish",
 		de: "Myrapla"
 	},
@@ -99,7 +100,7 @@ const card: Card = {
 				cardmarket: 273855,
 				tcgplayer: 45161
 			}
-		}
+		},
 	],
 }
 

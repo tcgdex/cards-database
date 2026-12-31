@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 170,
 	types: ["Psychic"],
 
+	evolveFrom: {
+		ja: "メタング"
+	},
+
 	description: {
 		ja: "４本脚を 折りたたんで 飛ぶ。 ４つの 脳は スーパーコンピュータ よりも 優れていると いわれる。",
 		'zh-tw': "會收起４隻腳飛行。 據說４個大腦比 超級電腦更優秀。",
@@ -26,31 +30,29 @@ const card: Card = {
 	stage: "Stage2",
 
 	attacks: [{
-		cost: ["Psychic"],
-
 		name: {
 			ja: "たたきつぶす",
 			'zh-tw': "砸碎",
 			'zh-cn': "砸碎"
 		},
 
-		damage: 60
+		damage: 60,
+		cost: ["Psychic"]
 	}, {
-		cost: ["Psychic", "Psychic"],
-
 		name: {
 			ja: "ジョイントビーム",
 			'zh-tw': "結合光束",
 			'zh-cn': "結合光束"
 		},
 
-		damage: "130+",
-
 		effect: {
 			ja: "自分のベンチに「ダンバル」「メタング」がいるなら、150ダメージ追加。",
 			'zh-tw': "若自己的備戰區有「鐵啞鈴」「金屬怪」，則增加150點傷害。",
 			'zh-cn': "若自己的備戰區有「鐵啞鈴」「金屬怪」，則增加150點傷害。"
-		}
+		},
+
+		damage: "130+",
+		cost: ["Psychic", "Psychic"]
 	}],
 
 	weaknesses: [{
@@ -63,18 +65,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 3,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807626,
 				tcgplayer: 614890,
+				cardtrader: 317089,
 			},
 		},
 	],
-
-	retreat: 3,
-	regulationMark: "I",
 }
 
 export default card

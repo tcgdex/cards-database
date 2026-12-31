@@ -6,12 +6,9 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		de: "Pamo",
 		en: "Pawmi",
 		fr: "Pohm",
-		es: "Pawmi",
-		it: "Pawmi",
-		pt: "Pawmi",
-		de: "Pamo"
 	},
 
 	rarity: "Promo",
@@ -26,19 +23,11 @@ const card: Card = {
 		name: {
 			en: "Static Slap",
 			fr: "Gifle Statique",
-			es: "Bofetada Estática",
-			it: "Sberla Statica",
-			pt: "Tapa Estático",
-			de: "Statischer Stoß"
 		},
 
 		effect: {
 			en: "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon.",
 			fr: "Lancez une pièce. Si c'est face, défaussez une Énergie du Pokémon Actif de votre adversaire.",
-			es: "Lanza 1 moneda. Si sale cara, descarta 1 Energía del Pokémon Activo de tu rival.",
-			it: "Lancia una moneta. Se esce testa, scarta un'Energia dal Pokémon attivo del tuo avversario.",
-			pt: "Jogue uma moeda. Se sair cara, descarte uma Energia do Pokémon Ativo do seu oponente.",
-			de: "Wirf 1 Münze. Lege bei Kopf 1 Energie vom Aktiven Pokémon deines Gegners auf seinen Ablagestapel."
 		},
 
 		damage: 20
@@ -55,11 +44,13 @@ const card: Card = {
 	illustrator: "Ryuta Fuse",
 	description: {
 		en: "It has underdeveloped electric sacs on its cheeks. These sacs can produce electricity only if Pawmi rubs them furiously with the pads on its forepaws.",
+		fr: "Les poches sur ses joues sont peu développées. Elles ne produisent de l'électricité que lorsqu'il les frotte avec ses coussinets.",
 	},
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
+				cardmarket: 715755,
 				tcgplayer: 512043
 			},
 		},

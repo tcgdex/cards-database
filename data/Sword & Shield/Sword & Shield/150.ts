@@ -76,12 +76,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436844,
+				tcgplayer: 208471,
+				cardtrader: 129307
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436844,
+				tcgplayer: 208471,
+				cardtrader: 129307
+			}
+		}
+	],
 
 	description: {
 		en: "It will bravely challenge any opponent, no matter how powerful. This Pokémon benefits from every battle—even a defeat increases its strength a bit.",
@@ -89,11 +101,6 @@ const card: Card = {
 	},
 
 	dexId: [821],
-
-	thirdParty: {
-		cardmarket: 436844,
-		tcgplayer: 208471
-	}
 }
 
 export default card

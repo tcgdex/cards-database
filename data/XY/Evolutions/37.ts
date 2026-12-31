@@ -98,10 +98,22 @@ const card: Card = {
 		de: "Es bewegt sich schwebend. Seine Magnete an den Seiten entladen eine Donnerwelle nach der nächsten."
 	},
 
-	thirdParty: {
-		cardmarket: 293393,
-		tcgplayer: 124050
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293393,
+				tcgplayer: 124050
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293393,
+				tcgplayer: 124050
+			}
+		},
+	]
 }
 
 export default card

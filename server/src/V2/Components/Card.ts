@@ -22,6 +22,7 @@ import zhtw from '../../../generated/zh-tw/cards.json'
 import { getCardMarketPrice } from '../../libs/providers/cardmarket'
 import { getTCGPlayerPrice } from '../../libs/providers/tcgplayer'
 import { executeQuery, type Query } from '../../libs/QueryEngine/filter'
+import { traceCall } from '../../libs/decorators'
 
 // any is CompiledCard that is currently not mapped correctly
 const list: Record<`${string | any}${SupportedLanguages | string}`, any> = {}
@@ -84,7 +85,7 @@ type MappedCard = SDKCard // (typeof en)[number]
 export type Card = SDKCard
 
 export async function getAllCards(lang: SupportedLanguages): Promise<Array<SDKCard>> {
-	return Promise.all((cards[lang] as Array<MappedCard>).map((it) => loadCard(lang, it.id))) as Promise<Array<SDKCard>>
+	return traceCall('getAllCards', () => Promise.all((cards[lang] as Array<MappedCard>).map((it) => loadCard(lang, it.id))) as Promise<Array<SDKCard>>)
 }
 
 export function getCompiledCard(lang: SupportedLanguages, id: string): any {
@@ -162,19 +163,21 @@ async function loadCard(lang: SupportedLanguages, id: string): Promise<SDKCard |
 }
 
 export async function getCardById(lang: SupportedLanguages, id: string) {
-	return loadCard(lang, id)
+	return traceCall('getCardById', () => loadCard(lang, id))
 }
 
 export async function findCards(lang: SupportedLanguages, query: Query<SDKCard>) {
-	return executeQuery(await getAllCards(lang), query).data
+	return traceCall('findCards', async () => executeQuery(await getAllCards(lang), query).data)
 }
 
 export async function findOneCard(lang: SupportedLanguages, query: Query<SDKCard>) {
-	const res = await findCards(lang, query)
-	if (res.length === 0) {
-		return undefined
-	}
-	return res[0]
+	return traceCall('findOneCard', async () => {
+		const res = await findCards(lang, query)
+		if (res.length === 0) {
+			return undefined
+		}
+		return res[0]
+	})
 }
 
 export function toBrief(card: SDKCard): CardResume {

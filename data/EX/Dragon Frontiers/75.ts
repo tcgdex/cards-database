@@ -27,7 +27,12 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 277280,
+				tcgplayer: 86148,
+				cardtrader: 115684
+			}
 		},
 		{
 			type: "normal",
@@ -48,6 +53,14 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["akira-miyazaki"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277280,
+				tcgplayer: 86148,
+				cardtrader: 115684
+			}
 		}
 	]
 }

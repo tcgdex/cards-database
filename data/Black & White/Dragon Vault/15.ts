@@ -3,6 +3,7 @@ import Set from '../Dragon Vault'
 
 const card: Card = {
 	name: {
+		de: "Sharfax",
 		en: "Fraxure",
 		fr: "Incisache",
 	},
@@ -72,10 +73,15 @@ const card: Card = {
 		en: "Their tusks can shatter rocks. Territory battles between Fraxure can be intensely violent.",
 	},
 
-	thirdParty: {
-		cardmarket: 281014,
-		tcgplayer: 85560
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281015,
+				tcgplayer: 85560
+			}
+		},
+	],
 }
 
 export default card

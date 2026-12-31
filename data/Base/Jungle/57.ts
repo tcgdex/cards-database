@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Nidoran♀",
 		fr: "Nidoran ♀",
+		es: "Nidoran♀",
 		it: "Nidoran♀",
 		de: "Nidoran W"
 	},
@@ -86,11 +87,18 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			thirdParty: {
+				cardmarket: 273854,
+				tcgplayer: 45160
+			}
 		},
 		{
 			type: "normal",
-			stamp: ["1st-edition"]
-		}
+			stamp: ["1st-edition"],
+			thirdParty: {
+				tcgplayer: 45160
+			}
+		},
 	],
 }
 

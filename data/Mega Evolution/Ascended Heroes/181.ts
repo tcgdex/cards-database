@@ -19,13 +19,13 @@ const card: Card = {
 	category: "Trainer",
 
 	effect: {
-		en: "The Retreat Cost of the Pokémon this card is attached to is {C}{C} less.",
-		fr: "Le Coût de Retraite du Pokémon auquel cette carte est attachée est diminué de {C}{C}.",
-		es: "El Coste de Retirada del Pokémon al que esté unida esta carta es de {C}{C} menos.",
+		en: "The Retreat Cost of the Pokémon this card is attached to is ColorlessColorless less.",
+		fr: "Le Coût de Retraite du Pokémon auquel cette carte est attachée est diminué de ColorlessColorless.",
+		es: "El Coste de Retirada del Pokémon al que esté unida esta carta es de ColorlessColorless menos.",
 		'es-mx': "El Costo de Retirada del Pokémon al que esté unida esta carta es de {C}{C} menos.",
-		de: "Die Rückzugskosten des Pokémon, an das diese Karte angelegt ist, verringern sich um {C} {C}. Du kannst während deines Zuges beliebig viele Pokémon-Ausrüstungen an deine Pokémon anlegen. Du kannst an jedes Pokémon nur 1 Pokémon-Ausrüstung anlegen, und sie bleibt angelegt.",
-		it: "Il costo di ritirata del Pokémon a cui è assegnata questa carta è ridotto di {C}{C}.",
-		pt: "O Custo de Recuo do Pokémon ao qual esta carta está ligada é {C}{C} a menos."
+		de: "Die Rückzugskosten des Pokémon, an das diese Karte angelegt ist, verringern sich um ColorlessColorless.",
+		it: "Il costo di ritirata del Pokémon a cui è assegnata questa carta è ridotto di ColorlessColorless.",
+		pt: "O Custo de Recuo do Pokémon ao qual esta carta está ligada é ColorlessColorless a menos."
 	},
 
 	trainerType: "Tool",
@@ -36,14 +36,16 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869792,
-			tcgplayer: 675993
+			tcgplayer: 675993,
+			cardtrader: 370819
 		}
 	},
 	{
 		type: "reverse",
 		thirdParty: {
 			cardmarket: 869792,
-			tcgplayer: 675993
+			tcgplayer: 675993,
+			cardtrader: 370819
 		}
 	},
 ],

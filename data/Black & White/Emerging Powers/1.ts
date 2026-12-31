@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Collect",
 				fr: "Collecte",
-				de: "Sammeln"
+				de: "Sammeln",
+				it: "Raccolta",
+				es: "Coleccionar"
 			},
 			effect: {
 				en: "Draw a card.",
@@ -53,7 +55,9 @@ const card: Card = {
 			name: {
 				en: "Scratch",
 				fr: "Griffe",
-				de: "Kratzer"
+				de: "Kratzer",
+				it: "Graffio",
+				es: "Arañazo"
 			},
 
 			damage: 20,
@@ -82,10 +86,24 @@ const card: Card = {
 		de: "Es lebt tief im Wald. Beißt man in die Kräuter auf seinem Kopf, fühlt man sich auf wundersame Weise erfrischt."
 	},
 
-	thirdParty: {
-		cardmarket: 279966,
-		tcgplayer: 87933
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279966,
+				tcgplayer: 87933,
+				cardtrader: 118098
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279966,
+				tcgplayer: 87933,
+				cardtrader: 118098
+			}
+		},
+	],
 }
 
 export default card

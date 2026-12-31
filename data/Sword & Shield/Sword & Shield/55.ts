@@ -69,12 +69,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 427166,
+				tcgplayer: 208352,
+				cardtrader: 129130
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 427166,
+				tcgplayer: 208352,
+				cardtrader: 129130
+			}
+		}
+	],
 
 	description: {
 		en: "When scared, this Pokémon cries. Its tears pack the chemical punch of 100 onions, and attackers won't be able to resist weeping.",
@@ -82,11 +94,6 @@ const card: Card = {
 	},
 
 	dexId: [816],
-
-	thirdParty: {
-		cardmarket: 436414,
-		tcgplayer: 208352
-	}
 }
 
 export default card

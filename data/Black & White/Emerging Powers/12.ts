@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Cottonee",
 		fr: "Doudouvet",
-		de: "Waumboll"
+		de: "Waumboll",
+		it: "Cottonee",
+		es: "Cottonee"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Encore",
 				fr: "Encore",
-				de: "Zugabe"
+				de: "Zugabe",
+				it: "Ripeti",
+				es: "Otra Vez"
 			},
 			effect: {
 				en: "Choose 1 of the Defending Pokémon's attacks. During your opponent's next turn, that Pokémon can use only that attack.",
@@ -60,7 +64,9 @@ const card: Card = {
 			name: {
 				en: "U-turn",
 				fr: "Demi-Tour",
-				de: "Kehrtwende"
+				de: "Kehrtwende",
+				it: "Retromarcia",
+				es: "Ida y Vuelta"
 			},
 			effect: {
 				en: "Switch this Pokémon with 1 of your Benched Pokémon.",
@@ -93,10 +99,24 @@ const card: Card = {
 		de: "Es kommt auf Sturmböen geritten und dringt durch kleine Spalten in Häuser ein, um dort Schabernack zu treiben."
 	},
 
-	thirdParty: {
-		cardmarket: 279976,
-		tcgplayer: 90568
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279977,
+				tcgplayer: 90568,
+				cardtrader: 118121
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279977,
+				tcgplayer: 90568,
+				cardtrader: 118121
+			}
+		},
+	],
 }
 
 export default card

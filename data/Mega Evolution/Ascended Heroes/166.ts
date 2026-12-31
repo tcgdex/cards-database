@@ -83,6 +83,7 @@ const card: Card = {
 
 	description: {
 		en: "It dislikes dirty places. It often searches for a comfortable place in which to groom itself.",
+		fr: "Il déteste la saleté et passe son temps à entretenir sa fourrure, confortablement installé.",
 		de: "Hasst schmutzige Orte. Behagt ihm ein Platz, fängt es sofort an, sein glänzendes Fell zu pflegen."
 	},
 
@@ -91,7 +92,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869777,
-			tcgplayer: 675978
+			tcgplayer: 675978,
+			cardtrader: 370804
 		}
 	},
 	{
@@ -99,7 +101,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870394,
-			tcgplayer: 676981
+			tcgplayer: 676981,
+			cardtrader: 371072
 		}
 	},
 	{
@@ -107,7 +110,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870393,
-			tcgplayer: 677121
+			tcgplayer: 677121,
+			cardtrader: 371213
 		}
 	},
 ],

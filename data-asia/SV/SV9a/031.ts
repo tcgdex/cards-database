@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 120,
 	types: ["Water"],
 
+	evolveFrom: {
+		ja: "ブイゼル"
+	},
+
 	description: {
 		ja: "浮き袋を ふくらませると 人を 背中に 乗せることが できる。 浮き袋を しぼませて 潜る。",
 		'zh-tw': "膨脹起浮囊後就能 讓人坐在自己背上。 排出浮囊的氣來潛水。",
@@ -26,37 +30,35 @@ const card: Card = {
 	stage: "Stage1",
 
 	attacks: [{
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "うずしお",
 			'zh-tw': "潮旋",
 			'zh-cn': "潮旋"
 		},
 
-		damage: 30,
-
 		effect: {
 			ja: "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
 			'zh-tw': "選擇1個對手的戰鬥寶可夢身上附加的能量，將其丟棄。",
 			'zh-cn': "選擇1個對手的戰鬥寶可夢身上附加的能量，將其丟棄。"
-		}
-	}, {
-		cost: ["Water", "Colorless", "Colorless"],
+		},
 
+		damage: 30,
+		cost: ["Colorless", "Colorless"]
+	}, {
 		name: {
 			ja: "アクアスラッシュ",
 			'zh-tw': "水流斬",
 			'zh-cn': "水流斬"
 		},
 
-		damage: 140,
-
 		effect: {
 			ja: "次の自分の番、このポケモンはワザが使えない。",
 			'zh-tw': "在下個自己的回合，這隻寶可夢無法使用招式。",
 			'zh-cn': "在下個自己的回合，這隻寶可夢無法使用招式。"
-		}
+		},
+
+		damage: 140,
+		cost: ["Water", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -65,7 +67,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816684,
+				tcgplayer: 623277,
+				cardtrader: 324726,
+			},
+		},
+	]
 }
 
 export default card

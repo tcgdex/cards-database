@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Spearow",
 		fr: "Piafabec",
+		es: "Spearow",
 		it: "Spearow",
 		de: "Habitak"
 	},
@@ -100,7 +101,7 @@ const card: Card = {
 				cardmarket: 273859,
 				tcgplayer: 45165
 			}
-		}
+		},
 	],
 }
 

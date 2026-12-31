@@ -91,6 +91,7 @@ const card: Card = {
 
 	description: {
 		en: "When two Salazzle meet, they will use their pheromone gas to fight over the males in each other’s group.",
+		fr: "Lorsque deux spécimens se rencontrent, ils tentent de séduire les mâles du groupe opposé en utilisant leur gaz de phéromones.",
 		de: "Wenn sich zwei Amfira begegnen, kämpfen sie mit Pheromongas um die Männchen in ihren Gruppen."
 	},
 
@@ -99,7 +100,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869646,
-			tcgplayer: 675847
+			tcgplayer: 675847,
+			cardtrader: 370673
 		}
 	},
 	{
@@ -107,7 +109,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870194,
-			tcgplayer: 676881
+			tcgplayer: 676881,
+			cardtrader: 370971
 		}
 	},
 	{
@@ -115,7 +118,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870193,
-			tcgplayer: 677021
+			tcgplayer: 677021,
+			cardtrader: 371112
 		}
 	},
 ],

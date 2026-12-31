@@ -27,7 +27,11 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				tcgplayer: 88989,
+				cardtrader: 115711
+			}
 		},
 		{
 			type: "normal",
@@ -44,6 +48,13 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["dylan-lefavour"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				tcgplayer: 88989,
+				cardtrader: 115711
+			}
 		}
 	]
 }

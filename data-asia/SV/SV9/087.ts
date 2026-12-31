@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "きまぐれスピット",
 			'zh-tw': "浮躁噴吐",
 			'zh-cn': "浮躁噴吐"
 		},
 
-		damage: 120,
-
 		effect: {
 			ja: "相手のサイドの残り枚数が4枚・3枚でないなら、このワザは失敗。",
 			'zh-tw': "若對手剩餘獎賞卡的張數不是4張・3張，則這個招式失敗。",
 			'zh-cn': "若對手剩餘獎賞卡的張數不是4張・3張，則這個招式失敗。"
-		}
+		},
+
+		damage: 120,
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -53,18 +52,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807674,
 				tcgplayer: 614938,
+				cardtrader: 317144,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card

@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "Its restlessness has it constantly running around. If it sees another Pokémon, it will purposely run into them in order to start a fight.",
+		fr: "Il court partout sans s'arrêter. Quand il rencontre un autre Pokémon, il fait exprès de lui rentrer dedans pour le provoquer.",
 		de: "Es tollt rastlos umher. Begegnet es einem anderen Pokémon, rempelt es dieses absichtlich an, um einen Streit anzuzetteln."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869741,
-			tcgplayer: 675942
+			tcgplayer: 675942,
+			cardtrader: 370768
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870342,
-			tcgplayer: 676955
+			tcgplayer: 676955,
+			cardtrader: 371046
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870341,
-			tcgplayer: 677095
+			tcgplayer: 677095,
+			cardtrader: 371187
 		}
 	},
 ],

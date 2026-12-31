@@ -89,11 +89,24 @@ const card: Card = {
 	description: {
 		en: "A rare Pokémon discovered during a deep-sea exploration. It has not changed in over 100 million years.",
 	},
-
-	thirdParty: {
-		cardmarket: 284204,
-		tcgplayer: 101444
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284204,
+				tcgplayer: 101444,
+				cardtrader: 109890
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284204,
+				tcgplayer: 101444,
+				cardtrader: 109890
+			}
+		}
+	],
 }
 
 export default card

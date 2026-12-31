@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Electrode",
 		fr: "Électrode",
+		es: "Electrode",
 		it: "Electrode",
 		de: "Lektrobal"
 	},
@@ -99,7 +100,7 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			stamp: ["1st-edition"],
+			subtype: "missing-expansion-symbol",
 			thirdParty: {
 				cardmarket: 273799,
 				tcgplayer: 45128
@@ -107,8 +108,12 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			subtype: "missing-expansion-symbol",
-		}
+			stamp: ["1st-edition"],
+			thirdParty: {
+				cardmarket: 273799,
+				tcgplayer: 45128
+			}
+		},
 	],
 }
 

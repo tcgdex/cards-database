@@ -13,10 +13,16 @@ const card: Card = {
 	illustrator: "takuyoa",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [571],
 	hp: 280,
 	types: ["Darkness"],
+
+	evolveFrom: {
+		ja: "Nのゾロア"
+	},
+
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -35,8 +41,6 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Darkness", "Darkness"],
-
 		name: {
 			ja: "ナイトジョーカー",
 			'zh-tw': "暗黑底牌",
@@ -47,7 +51,8 @@ const card: Card = {
 			ja: "自分のベンチの「Nのポケモン」が持つワザを1つ選び、このワザとして使う。",
 			'zh-tw': "選擇1個自己的備戰區的「N的寶可夢」持有的招式，作為這個招式使用。",
 			'zh-cn': "選擇1個自己的備戰區的「N的寶可夢」持有的招式，作為這個招式使用。"
-		}
+		},
+		cost: ["Darkness", "Darkness"]
 	}],
 
 	weaknesses: [{
@@ -55,18 +60,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807648,
 				tcgplayer: 614912,
+				cardtrader: 314954,
 			},
 		},
-	],
-
-	retreat: 2,
-	regulationMark: "I"
+	]
 }
 
 export default card

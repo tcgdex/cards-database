@@ -83,6 +83,7 @@ const card: Card = {
 
 	description: {
 		en: "They cool down the surrounding air and create ice particles, which they use to freeze their foes.",
+		fr: "Ce Pokémon refroidit l'air ambiant et crée ainsi des petites particules de glace dont il se sert pour geler ses ennemis.",
 		de: "Es produziert Eiskörner, indem es die Luft um sich herum abkühlt, und friert mit diesen seine Gegner ein."
 	},
 
@@ -91,7 +92,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869661,
-			tcgplayer: 675862
+			tcgplayer: 675862,
+			cardtrader: 370688
 		}
 	},
 	{
@@ -99,7 +101,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870216,
-			tcgplayer: 676892
+			tcgplayer: 676892,
+			cardtrader: 370982
 		}
 	},
 	{
@@ -107,7 +110,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870215,
-			tcgplayer: 677032
+			tcgplayer: 677032,
+			cardtrader: 371123
 		}
 	},
 ],

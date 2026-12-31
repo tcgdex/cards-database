@@ -93,6 +93,7 @@ const card: Card = {
 
 	description: {
 		en: "The volcanoes on its back have a major eruption every 10 years--or whenever it becomes really angry.",
+		fr: "Les volcans sur son dos entrent en éruption tous les dix ans ou chaque fois qu'il se met en colère.",
 		de: "Alle zehn Jahre kommt es zu einer großen Eruption der Vulkanhöcker auf seinem Rücken. Sie brechen auch aus, wenn es sehr wütend ist."
 	},
 
@@ -101,7 +102,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869639,
-			tcgplayer: 675840
+			tcgplayer: 675840,
+			cardtrader: 370666
 		}
 	},
 	{
@@ -109,7 +111,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870182,
-			tcgplayer: 676875
+			tcgplayer: 676875,
+			cardtrader: 370965
 		}
 	},
 	{
@@ -117,7 +120,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870181,
-			tcgplayer: 677015
+			tcgplayer: 677015,
+			cardtrader: 371106
 		}
 	},
 ],

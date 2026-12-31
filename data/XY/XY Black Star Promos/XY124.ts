@@ -3,6 +3,7 @@ import Set from '../XY Black Star Promos'
 
 const card: Card = {
 	name: {
+		de: "Pikachu",
 		en: "Pikachu EX",
 		fr: "Pikachu EX",
 	},
@@ -15,6 +16,10 @@ const card: Card = {
 	dexId: [
 		25,
 	],
+
+
+
+	cameoDexIds: [125, 135],
 
 	hp: 130,
 

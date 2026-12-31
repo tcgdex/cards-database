@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "While its durable shell protects it from attacks, Charjabug strikes at enemies with jolts of electricity discharged from the tips of its jaws.",
+		fr: "Il est bien protégé par sa robuste carapace, et se défend en générant un courant électrique au bout de ses mandibules.",
 		de: "Es schützt sich mithilfe seines robusten Panzers. Durch die Spitzen an seinem Kiefer leitet es Strom, mit dem es sich gegen Angreifer wehrt."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869676,
-			tcgplayer: 675877
+			tcgplayer: 675877,
+			cardtrader: 370703
 		}
 	},
 	{
@@ -75,7 +77,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870240,
-			tcgplayer: 676904
+			tcgplayer: 676904,
+			cardtrader: 370994
 		}
 	},
 	{
@@ -83,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870239,
-			tcgplayer: 677044
+			tcgplayer: 677044,
+			cardtrader: 371135
 		}
 	},
 ],

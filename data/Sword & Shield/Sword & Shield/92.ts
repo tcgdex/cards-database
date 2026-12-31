@@ -52,12 +52,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436579,
+				tcgplayer: 208401,
+				cardtrader: 129199
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436579,
+				tcgplayer: 208401,
+				cardtrader: 129199
+			}
+		}
+	],
 
 	description: {
 		en: "If a Diglett digs through a field, it leaves the soil perfectly tilled and ideal for planting crops.",
@@ -65,11 +77,6 @@ const card: Card = {
 	},
 
 	dexId: [50],
-
-	thirdParty: {
-		cardmarket: 436579,
-		tcgplayer: 208401
-	}
 }
 
 export default card

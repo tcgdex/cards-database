@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 240,
 	types: ["Water"],
 
+	evolveFrom: {
+		ja: "ホエルコ"
+	},
+
 	description: {
 		ja: "とにかく どでかいので 人気。 ホエルオーウォッチングは 各地で 人気の 観光プラン なのだ。",
 		'zh-tw': "因為無比巨大而受歡迎。 觀看吼鯨王的生態在各地都是 非常受歡迎的遊覽項目。",
@@ -26,21 +30,20 @@ const card: Card = {
 	stage: "Stage1",
 
 	attacks: [{
-		cost: ["Colorless", "Colorless", "Colorless", "Colorless"],
-
 		name: {
 			ja: "ハイドロポンプ",
 			'zh-tw': "水炮",
 			'zh-cn': "水炮"
 		},
 
-		damage: "10+",
-
 		effect: {
-			ja: "このポケモンについているエネルギーの数×50ダメージ追加。",
+			ja: "このポケモンについている{W}エネルギーの数×50ダメージ追加。",
 			'zh-tw': "增加這隻寶可夢身上附加的【水】能量的數量×50點傷害。",
 			'zh-cn': "增加這隻寶可夢身上附加的【水】能量的數量×50點傷害。"
-		}
+		},
+
+		damage: "10+",
+		cost: ["Colorless", "Colorless", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -48,18 +51,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 4,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807612,
 				tcgplayer: 614876,
+				cardtrader: 317081,
 			},
 		},
 	],
-
-	retreat: 4,
-	regulationMark: "I",
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ダイオウドウ",
 		'zh-tw': "大王銅象"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "緑の皮膚は 水にも 強い。 昔 ほかの土地から やってきて 人と いっしょに 働いた。",
 		'zh-tw': "綠色的皮膚非常耐水。在很久以前從其他地區過來，之後便一直與人類一起工作。"
 	},
 
@@ -23,20 +25,24 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "こうきんスキン",
 			'zh-tw': "抗菌皮膚"
 		},
 
 		effect: {
+			ja: "このポケモンは特殊状態にならない。",
 			'zh-tw': "這隻寶可夢不會陷入特殊狀態。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "リベンジスタンプ",
 			'zh-tw': "復仇踩踏"
 		},
 
 		effect: {
+			ja: "自分のベンチポケモンにダメカンがのっているなら、120ダメージ追加。",
 			'zh-tw': "若自己的備戰寶可夢身上放置有傷害指示物，則增加120點傷害。"
 		},
 
@@ -55,7 +61,9 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [879]
 }
 
 export default card

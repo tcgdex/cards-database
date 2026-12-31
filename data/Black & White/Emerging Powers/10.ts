@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Cotton Guard",
 				fr: "Cotogarde",
-				de: "Watteschild"
+				de: "Watteschild",
+				it: "Cotonscudo",
+				es: "Rizo Algodón"
 			},
 			effect: {
 				en: "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 10 (after applying Weakness and Resistance).",
@@ -69,10 +71,24 @@ const card: Card = {
 		de: "Wird es angegriffen, verstreut es zur Täuschung Watte. Es flieht, während der Gegner nach dem wahren Waumboll sucht."
 	},
 
-	thirdParty: {
-		cardmarket: 279974,
-		tcgplayer: 84446
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279975,
+				tcgplayer: 84446,
+				cardtrader: 118117
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279975,
+				tcgplayer: 84446,
+				cardtrader: 118117
+			}
+		},
+	],
 }
 
 export default card

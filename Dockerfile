@@ -28,7 +28,7 @@ RUN cd server && \
 # remove dev dependencies (bun do not yet support "prune")
 RUN cd server && \
 	rm -rf node_modules && \
-	bun install --frozen-install --production
+	bun install --frozen-lockfile --production
 
 # go to another VM
 FROM docker.io/oven/bun:1-alpine AS prod
@@ -53,4 +53,4 @@ COPY --chown=bun:bun --from=build /usr/src/app/server/package.json ./package.jso
 EXPOSE 3000
 
 # run it !
-CMD ["bun", "run", "start"]
+CMD ["bun", "--preload=./node_modules/@opentelemetry/auto-instrumentations-node/dist/register.cjs", "run", "start"]

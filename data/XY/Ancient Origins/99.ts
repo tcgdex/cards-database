@@ -8,7 +8,7 @@ const card: Card = {
 		es: "Recuperación de Energía",
 		it: "Recupero di Energia",
 		pt: "Recuperação de Energia",
-		de: "EnergieZugewinn"
+		de: "Energie-Zugewinn"
 	},
 
 	illustrator: "5ban Graphics",
@@ -26,11 +26,16 @@ const card: Card = {
 	},
 
 	trainerType: "Item",
-
-	thirdParty: {
-		cardmarket: 284280,
-		tcgplayer: 101521
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284280,
+				tcgplayer: 101521,
+				cardtrader: 110018
+			}
+		}
+	],
 }
 
 export default card

@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Lithomith",
 		en: "Dwebble",
 	},
 
@@ -51,10 +52,22 @@ const card: Card = {
 		en: "When it finds a stone of a suitable size, it secretes a liquid from its mouth to open up a hole to crawl into.",
 	},
 
-	thirdParty: {
-		cardmarket: 281164,
-		tcgplayer: 85064
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281164,
+				tcgplayer: 85064
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281164,
+				tcgplayer: 85064
+			}
+		},
+	],
 }
 
 export default card

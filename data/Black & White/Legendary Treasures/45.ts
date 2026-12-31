@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Keldeo-EX",
 		en: "Keldeo-EX",
 	},
 
@@ -62,9 +63,15 @@ const card: Card = {
 
 	retreat: 2,
 
-	thirdParty: {
-		cardmarket: 281196
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281196,
+				tcgplayer: 86438
+			}
+		},
+	],
 }
 
 export default card

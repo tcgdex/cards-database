@@ -42,15 +42,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "けとばす",
 			'zh-tw': "踢飛",
 			'zh-cn': "踢飛"
 		},
 
-		damage: 30
+		damage: 30,
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +58,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816659,
+				tcgplayer: 623252,
+				cardtrader: 324260,
+			},
+		},
+	]
 }
 
 export default card

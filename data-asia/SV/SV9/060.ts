@@ -26,15 +26,14 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Darkness"],
-
 		name: {
 			ja: "ひっかく",
 			'zh-tw': "抓",
 			'zh-cn': "抓"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Darkness"]
 	}],
 
 	weaknesses: [{
@@ -42,18 +41,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807647,
 				tcgplayer: 614911,
+				cardtrader: 314967,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card

@@ -63,6 +63,7 @@ const card: Card = {
 
 	description: {
 		en: "This popular symbol of good fortune will never fall over in its sleep, no matter how it’s pushed or pulled.",
+		fr: "On a beau le pousser ou le tirer, quand il dort, rien ne le fait vaciller. Cette qualité lui a valu de devenir un emblème pour les porte-bonheurs.",
 		de: "Während es schläft, lässt es sich nicht mal mit Gewalt umstoßen. Aus diesem Grund ist es ein beliebtes Motiv für Glücksbringer."
 	},
 
@@ -71,7 +72,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869643,
-			tcgplayer: 675844
+			tcgplayer: 675844,
+			cardtrader: 370670
 		}
 	},
 	{
@@ -79,7 +81,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870188,
-			tcgplayer: 676878
+			tcgplayer: 676878,
+			cardtrader: 370968
 		}
 	},
 	{
@@ -87,7 +90,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870187,
-			tcgplayer: 677018
+			tcgplayer: 677018,
+			cardtrader: 371109
 		}
 	},
 ],

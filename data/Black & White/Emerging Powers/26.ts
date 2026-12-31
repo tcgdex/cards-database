@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Roost",
 				fr: "Atterrissage",
-				de: "Ruheort"
+				de: "Ruheort",
+				it: "Trespolo",
+				es: "Respiro"
 			},
 			effect: {
 				en: "Heal 40 damage from this Pokémon. This Pokémon can't retreat during your next turn.",
@@ -53,7 +55,9 @@ const card: Card = {
 			name: {
 				en: "Rain Splash",
 				fr: "Pluie Éclaboussante",
-				de: "Regenplatscher"
+				de: "Regenplatscher",
+				it: "Spruzzapioggia",
+				es: "Golpe de Lluvia"
 			},
 
 			damage: 20,
@@ -82,10 +86,24 @@ const card: Card = {
 		de: "Gerät es in Gefahr, versprüht es Wasser aus seinem Federkleid und nutzt den Sprühregen, um Reißaus zu nehmen."
 	},
 
-	thirdParty: {
-		cardmarket: 279991,
-		tcgplayer: 84991
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279991,
+				tcgplayer: 84991,
+				cardtrader: 118149
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279991,
+				tcgplayer: 84991,
+				cardtrader: 118149
+			}
+		},
+	],
 }
 
 export default card

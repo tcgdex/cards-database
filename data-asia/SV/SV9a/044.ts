@@ -13,43 +13,47 @@ const card: Card = {
 	illustrator: "5ban Graphics",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [445],
 	hp: 330,
 	types: ["Fighting"],
+
+	evolveFrom: {
+		ja: "シロナのガバイト"
+	},
+
 	stage: "Stage2",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
-		cost: ["Fighting"],
-
 		name: {
 			ja: "スクリューダイブ",
 			'zh-tw': "螺旋俯衝",
 			'zh-cn': "螺旋俯衝"
 		},
 
-		damage: 100,
-
 		effect: {
 			ja: "のぞむなら、自分の手札が6枚になるように、山札を引く。",
 			'zh-tw': "若希望，從牌庫抽卡直到自己的手牌滿6張為止。",
 			'zh-cn': "若希望，從牌庫抽卡直到自己的手牌滿6張為止。"
-		}
-	}, {
-		cost: ["Fighting", "Fighting"],
+		},
 
+		damage: 100,
+		cost: ["Fighting"]
+	}, {
 		name: {
 			ja: "リューノバスター",
 			'zh-tw': "龍之爆發",
 			'zh-cn': "龍之爆發"
 		},
 
-		damage: 260,
-
 		effect: {
 			ja: "このポケモンについているエネルギーを、すべてトラッシュする。",
 			'zh-tw': "將這隻寶可夢身上附加的能量卡全部丟棄。",
 			'zh-cn': "將這隻寶可夢身上附加的能量卡全部丟棄。"
-		}
+		},
+
+		damage: 260,
+		cost: ["Fighting", "Fighting"]
 	}],
 
 	weaknesses: [{
@@ -58,7 +62,17 @@ const card: Card = {
 	}],
 
 	retreat: 0,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816697,
+				tcgplayer: 623290,
+				cardtrader: 322064,
+			},
+		},
+	]
 }
 
 export default card

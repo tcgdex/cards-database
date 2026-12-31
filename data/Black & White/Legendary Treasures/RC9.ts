@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Kirlia",
 		en: "Kirlia",
 	},
 
@@ -69,9 +70,22 @@ const card: Card = {
 		en: "If its Trainer becomes happy, it overflows with energy, dancing joyously while spinning about.",
 	},
 
-	thirdParty: {
-		cardmarket: 281144
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281144,
+				tcgplayer: 86471
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281144,
+				tcgplayer: 86471
+			}
+		},
+	],
 }
 
 export default card

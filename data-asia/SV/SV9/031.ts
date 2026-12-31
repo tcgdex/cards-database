@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Lightning"],
-
 		name: {
 			ja: "でんこうせっか",
 			'zh-tw': "電光一閃",
 			'zh-cn': "電光一閃"
 		},
 
-		damage: "10+",
-
 		effect: {
 			ja: "コインを1回投げオモテなら、20ダメージ追加。",
 			'zh-tw': "擲1次硬幣若為正面，則增加20點傷害。",
 			'zh-cn': "擲1次硬幣若為正面，則增加20點傷害。"
-		}
+		},
+
+		damage: "10+",
+		cost: ["Lightning"]
 	}],
 
 	weaknesses: [{
@@ -53,18 +52,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807618,
 				tcgplayer: 614882,
+				cardtrader: 314958,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card

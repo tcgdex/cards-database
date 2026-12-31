@@ -87,6 +87,7 @@ const card: Card = {
 
 	description: {
 		en: "It has a psychic power that enables it to distort the space around it and see into the future.",
+		fr: "Grâce à ses pouvoirs psychiques, il peut distordre l'espace-temps et ainsi voir l'avenir.",
 		de: "Seine Psycho-Kräfte erlauben es ihm, den Raum um sich selbst zu verformen und so in die Zukunft zu sehen."
 	},
 
@@ -95,7 +96,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869699,
-			tcgplayer: 675900
+			tcgplayer: 675900,
+			cardtrader: 370726
 		}
 	},
 	{
@@ -103,7 +105,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870274,
-			tcgplayer: 676921
+			tcgplayer: 676921,
+			cardtrader: 371012
 		}
 	},
 	{
@@ -111,7 +114,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870273,
-			tcgplayer: 677061
+			tcgplayer: 677061,
+			cardtrader: 371153
 		}
 	},
 ],

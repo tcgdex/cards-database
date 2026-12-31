@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Mr. Mime",
 		fr: "M. Mime",
+		es: "Mr. Mime",
 		it: "Mr. Mime",
 		de: "Pantimos"
 	},
@@ -101,7 +102,7 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			stamp: ["1st-edition"],
+			subtype: "missing-expansion-symbol",
 			thirdParty: {
 				cardmarket: 273803,
 				tcgplayer: 45132
@@ -109,8 +110,12 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			subtype: "missing-expansion-symbol",
-		}
+			stamp: ["1st-edition"],
+			thirdParty: {
+				cardmarket: 273803,
+				tcgplayer: 45132
+			}
+		},
 	],
 }
 

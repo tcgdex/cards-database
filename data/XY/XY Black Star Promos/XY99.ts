@@ -3,6 +3,7 @@ import Set from '../XY Black Star Promos'
 
 const card: Card = {
 	name: {
+		de: "Aerodactyls Geistesbund",
 		en: "Aerodactyl Spirit Link",
 		fr: "Lien Spirituel Ptéra",
 	},
@@ -11,6 +12,7 @@ const card: Card = {
 	rarity: "Promo",
 	category: "Trainer",
 	set: Set,
+
 	cameoDexIds: [142],
 
 	effect: {

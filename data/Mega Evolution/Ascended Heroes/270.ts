@@ -25,12 +25,12 @@ const card: Card = {
 
 	suffix: "ex",
 	illustrator: "Taiga Kasai",
-	rarity: "Ultra Rare",
+	rarity: "Mega Attack Rare",
 	category: "Pokemon",
 	dexId: [560],
 	hp: 330,
 	types: ["Darkness"],
-	stage: "Stage1",
+	stage: "MEGA",
 
 	abilities: [{
 		type: "Ability",
@@ -96,7 +96,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869881,
-				tcgplayer: 676082
+				tcgplayer: 676082,
+				cardtrader: 370908
 			}
 		}
 	],

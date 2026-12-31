@@ -30,7 +30,7 @@ const card: Card = {
 	dexId: [500],
 	hp: 380,
 	types: ["Fire"],
-	stage: "Stage2",
+	stage: "MEGA",
 
 	attacks: [{
 		cost: ["Fire", "Fire", "Colorless"],
@@ -72,7 +72,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869884,
-				tcgplayer: 676085
+				tcgplayer: 676085,
+				cardtrader: 370911
 			}
 		}
 	],

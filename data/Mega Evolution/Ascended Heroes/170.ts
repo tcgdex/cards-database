@@ -99,6 +99,7 @@ const card: Card = {
 
 	description: {
 		en: "It never stops attacking even if it is injured. It fusses over the shape of its comb.",
+		fr: "Même blessé, ce Pokémon combattra sans relâche. Il se soucie beaucoup de la forme de sa huppe.",
 		de: "Selbst mit einer Verletzung greift es immer weiter an. Es legt großen Wert auf das Aussehen seines Kamms."
 	},
 
@@ -107,7 +108,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869781,
-			tcgplayer: 675982
+			tcgplayer: 675982,
+			cardtrader: 370808
 		}
 	},
 	{
@@ -115,7 +117,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870400,
-			tcgplayer: 676984
+			tcgplayer: 676984,
+			cardtrader: 371075
 		}
 	},
 	{
@@ -123,7 +126,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870399,
-			tcgplayer: 677124
+			tcgplayer: 677124,
+			cardtrader: 371216
 		}
 	},
 ],

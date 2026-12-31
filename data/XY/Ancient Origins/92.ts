@@ -5,7 +5,7 @@ const card: Card = {
 	name: {
 		en: "M Tyranitar EX",
 		fr: "M-Tyranocif EX",
-		es: "M-Tyranitar EX",
+		es: "M Tyranitar EX",
 		it: "M Tyranitar EX",
 		pt: "M-Tyranitar EX",
 		de: "M-Despotar EX"
@@ -39,12 +39,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			cost: [
-				"Darkness",
-				"Darkness",
-				"Colorless",
-				"Colorless",
-			],
+			cost: ["Darkness", "Darkness", "Darkness", "Darkness", "Colorless", "Colorless", "Colorless", "Colorless"],
 			name: {
 				en: "Destroyer King",
 				fr: "Roi Destructeur",
@@ -104,11 +99,16 @@ const card: Card = {
 			de: "{title}: An dieses Pokémon können bis zu 2 Pokémon-Ausrüstungen angelegt sein."
 		}
 	}],
-
-	thirdParty: {
-		cardmarket: 284273,
-		tcgplayer: 101514
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284273,
+				tcgplayer: 101514,
+				cardtrader: 110011
+			}
+		}
+	],
 }
 
 export default card

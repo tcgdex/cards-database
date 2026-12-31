@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Kangaskhan",
 		fr: "Kangourex",
+		es: "Kangaskhan",
 		it: "Kangaskhan",
 		de: "Kangama"
 	},
@@ -97,7 +98,7 @@ const card: Card = {
 		{
 			type: "normal",
 			thirdParty: {
-				cardmarket: 273802,
+				cardmarket: 273818,
 				tcgplayer: 106983
 			}
 		},
@@ -108,7 +109,7 @@ const card: Card = {
 				cardmarket: 273802,
 				tcgplayer: 106983
 			}
-		}
+		},
 	],
 }
 

@@ -71,6 +71,7 @@ const card: Card = {
 
 	description: {
 		en: "The temperature of their breath is -58 degrees Fahrenheit. They create snow crystals and make snow fall in the areas around them.",
+		fr: "Ce Pokémon fait tomber la neige autour de lui en créant des cristaux de glace. La température de son souffle descend à -50 °C.",
 		de: "Die Temperatur seines Odems liegt bei −50 °C. Es erzeugt Eiskristalle und lässt es in seiner Umgebung schneien."
 	},
 
@@ -79,7 +80,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869660,
-			tcgplayer: 675861
+			tcgplayer: 675861,
+			cardtrader: 370687
 		}
 	},
 	{
@@ -87,7 +89,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870214,
-			tcgplayer: 676891
+			tcgplayer: 676891,
+			cardtrader: 370981
 		}
 	},
 	{
@@ -95,7 +98,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870213,
-			tcgplayer: 677031
+			tcgplayer: 677031,
+			cardtrader: 371122
 		}
 	},
 ],

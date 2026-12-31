@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "バチンキー",
 		'zh-tw': "啪咚猴"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "２本の スティックで 激しい ビートを 刻める バチンキーほど 仲間たちの 尊敬を 集める。",
 		'zh-tw': "越是能用２根木棒敲奏出激烈節拍的啪咚猴，越是能獲得夥伴們的尊敬。"
 	},
 
@@ -23,16 +25,19 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "とちかん",
 			'zh-tw': "地方達人"
 		},
 
 		effect: {
+			ja: "場に自分のスタジアムが出ているなら、このポケモンのにげるためのエネルギーは、すべてなくなる。",
 			'zh-tw': "若場上有自己的競技場卡，則這隻寶可夢【撤退】所需的能量全部消除。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "えだづき",
 			'zh-tw': "木枝突刺"
 		},
 
@@ -46,7 +51,9 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [811]
 }
 
 export default card

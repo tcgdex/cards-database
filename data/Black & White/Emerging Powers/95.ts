@@ -5,7 +5,7 @@ const card: Card = {
 	name: {
 		en: "Pokémon Catcher",
 		fr: "Attrape-Pokémon",
-		es: "CapturaPokémon",
+		es: "Capturapokémon",
 		it: "Acchiappa-Pokémon",
 		pt: "Pegador de Pokémon",
 		de: "Pokémon-Fänger"
@@ -27,9 +27,31 @@ const card: Card = {
 
 	trainerType: "Item",
 
-	thirdParty: {
-		cardmarket: 280060
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280060,
+				tcgplayer: 88209,
+				cardtrader: 118290
+			}
+		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			thirdParty: {
+				cardmarket: 450093
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280060,
+				tcgplayer: 88209,
+				cardtrader: 118290
+			}
+		},
+	],
 }
 
 export default card

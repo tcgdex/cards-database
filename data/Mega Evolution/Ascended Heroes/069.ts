@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "Tadbulb shakes its tail to generate electricity. If it senses danger, it will make its head blink on and off to alert its allies.",
+		fr: "Ce Pokémon produit de l'électricité en agitant sa queue. Lorsqu'il perçoit un danger, sa tête clignote pour avertir ses congénères.",
 		de: "Es erzeugt Strom, indem es mit seinem Schwanz wedelt. Bei Gefahr warnt es seine Artgenossen, indem es seinen Kopf aufblinken lässt."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869680,
-			tcgplayer: 675881
+			tcgplayer: 675881,
+			cardtrader: 370707
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870246,
-			tcgplayer: 676907
+			tcgplayer: 676907,
+			cardtrader: 370997
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870245,
-			tcgplayer: 677047
+			tcgplayer: 677047,
+			cardtrader: 371138
 		}
 	},
 ],

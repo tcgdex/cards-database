@@ -42,15 +42,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Water"],
-
 		name: {
 			ja: "はねる",
 			'zh-tw': "躍起",
 			'zh-cn': "躍起"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Water"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +58,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816678,
+				tcgplayer: 623271,
+				cardtrader: 322059,
+			},
+		},
+	]
 }
 
 export default card

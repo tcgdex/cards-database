@@ -3,6 +3,9 @@ import Set from '../SM Black Star Promos'
 
 const card: Card = {
 	dexId: [133],
+
+	cameoDexIds: [111, 236, 441],
+
 	set: Set,
 
 	name: {
@@ -53,6 +56,7 @@ const card: Card = {
 
 	description: {
 		en: "The question of why only Eevee has such unstable genes has still not been solved.",
+		de: "Evoli ist das einzige Pokémon mit einem höchst instabilen Erbmaterial. Die Ursache dafür ist nach wie vor unklar."
 	},
 
 	variants: [

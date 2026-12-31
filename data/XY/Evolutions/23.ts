@@ -61,11 +61,23 @@ const card: Card = {
 		en: "Its slick black skin is thin and damp. A part of its internal organs can be seen through the skin as a spiral pattern.",
 		de: "Seine glatte, schwarze Haut ist dünn und feucht. Teilweise sind seine Innereien als spiralförmige Muster sichtbar."
 	},
-
-	thirdParty: {
-		cardmarket: 293379,
-		tcgplayer: 124036
-	}
+	
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293379,
+				tcgplayer: 124036
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293379,
+				tcgplayer: 124036
+			}
+		},
+	]
 }
 
 export default card

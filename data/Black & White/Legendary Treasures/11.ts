@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Folikon",
 		en: "Swadloon",
 	},
 
@@ -68,10 +69,22 @@ const card: Card = {
 		en: "Forests where Swadloon live have superb foliage because the nutrients they make from fallen leaves nourish the plant life.",
 	},
 
-	thirdParty: {
-		cardmarket: 281162,
-		tcgplayer: 89669
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281162,
+				tcgplayer: 89669
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281162,
+				tcgplayer: 89669
+			}
+		},
+	],
 }
 
 export default card

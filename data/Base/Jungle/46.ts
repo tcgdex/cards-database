@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Seaking",
 		fr: "Poissoroy",
+		es: "Seaking",
 		it: "Seaking",
 		de: "Golking"
 	},
@@ -97,7 +98,7 @@ const card: Card = {
 				cardmarket: 273843,
 				tcgplayer: 45149
 			}
-		}
+		},
 	],
 }
 

@@ -97,6 +97,7 @@ const card: Card = {
 
 	description: {
 		en: "It is said that on rare occasions, one of its heads will drop off and continue on as an Exeggcute.",
+		fr: "On raconte qu'en de très rares occasions, une de ses têtes tombe au sol et devient un Noeunoeuf.",
 		de: "Es heißt, in sehr seltenen Fällen falle einer seiner Köpfe zu Boden und lebe als Owei weiter."
 	},
 
@@ -105,7 +106,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869689,
-			tcgplayer: 675890
+			tcgplayer: 675890,
+			cardtrader: 370716
 		}
 	},
 	{
@@ -113,7 +115,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870257,
-			tcgplayer: 677053
+			tcgplayer: 677053,
+			cardtrader: 371144
 		}
 	},
 	{
@@ -121,7 +124,8 @@ const card: Card = {
 		foil: "team-rocket",
 		thirdParty: {
 			cardmarket: 870258,
-			tcgplayer: 676913
+			tcgplayer: 676913,
+			cardtrader: 371003
 		}
 	},
 ],

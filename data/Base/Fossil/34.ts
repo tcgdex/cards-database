@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Golbat",
 		fr: "Nosferalto",
+		es: "Golbat",
 		de: "Golbat"
 	},
 
@@ -92,7 +93,14 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			foil: "galaxy",
+			subtype: "1999-2000-copyright",
+			thirdParty: {
+				cardmarket: 273895,
+				tcgplayer: 44436
+			}
+		},
+		{
+			type: "normal",
 			thirdParty: {
 				cardmarket: 273895,
 				tcgplayer: 44436
@@ -101,17 +109,12 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
 				cardmarket: 273895,
 				tcgplayer: 44436
 			}
 		},
-		{
-			type: "normal",
-			subtype: "1999-2000-copyright"
-		}
-	]
+	],
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Persian",
 		fr: "Persian",
+		es: "Persian",
 		it: "Persian",
 		de: "Snobilikat"
 	},
@@ -109,7 +110,7 @@ const card: Card = {
 				cardmarket: 273839,
 				tcgplayer: 45145
 			}
-		}
+		},
 	],
 }
 

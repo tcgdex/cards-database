@@ -65,6 +65,7 @@ const card: Card = {
 
 	description: {
 		en: "With its sharp claws, this Pokémon pierces its prey, and then it pecks at them. Although it also consumes berries, it’s a carnivore at heart.",
+		fr: "Il agrippe ses proies avec ses serres effilées et les picore. Il lui arrive de manger des Baies, mais au fond c'est un carnivore.",
 		de: "Mit seinen scharfen Fängen packt es seine Beute und pickt danach. Generell ist es ein Fleischfresser, es isst aber auch Beeren."
 	},
 
@@ -73,7 +74,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869784,
-			tcgplayer: 675985
+			tcgplayer: 675985,
+			cardtrader: 370811
 		}
 	},
 	{
@@ -81,7 +83,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870404,
-			tcgplayer: 676986
+			tcgplayer: 676986,
+			cardtrader: 371077
 		}
 	},
 	{
@@ -89,7 +92,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870403,
-			tcgplayer: 677126
+			tcgplayer: 677126,
+			cardtrader: 371218
 		}
 	},
 ],

@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Psychic"],
-
 		name: {
 			ja: "じっとする",
 			'zh-tw': "紋絲不動",
@@ -38,7 +36,8 @@ const card: Card = {
 			ja: "このポケモンのHPを「10」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「10」HP。",
 			'zh-cn': "將這隻寶可夢恢復「10」HP。"
-		}
+		},
+		cost: ["Psychic"]
 	}],
 
 	weaknesses: [{
@@ -46,18 +45,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 0,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807628,
 				tcgplayer: 614892,
+				cardtrader: 318134,
 			},
 		},
-	],
-
-	retreat: 0,
-	regulationMark: "I"
+	]
 }
 
 export default card

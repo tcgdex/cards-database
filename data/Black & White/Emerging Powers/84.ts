@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Last Resort",
 				fr: "Dernierecour",
-				de: "Zuflucht"
+				de: "Zuflucht",
+				it: "Ultimascelta",
+				es: "Última Baza"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
@@ -62,10 +64,24 @@ const card: Card = {
 		de: "Ein Pokémon mit Putzfimmel. Es benutzt seinen Schweif als Staubwedel und fegt seinen Bau, bis alles picobello ist."
 	},
 
-	thirdParty: {
-		cardmarket: 280049,
-		tcgplayer: 87474
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280049,
+				tcgplayer: 87474,
+				cardtrader: 118268
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280049,
+				tcgplayer: 87474,
+				cardtrader: 118268
+			}
+		},
+	],
 }
 
 export default card

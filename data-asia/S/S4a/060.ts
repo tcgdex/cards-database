@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ストリンダーVMAX",
 		'zh-tw': "顫弦蠑螈VMAX"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "キョダイライオット",
 			'zh-tw': "超極巨引暴全場"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンがどくなら、80ダメージ追加。",
 			'zh-tw': "若對手的戰鬥寶可夢【中毒】，則增加80點傷害。"
 		},
 
@@ -33,7 +36,9 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "Triple Rare",
+	dexId: [849]
 }
 
 export default card

@@ -102,11 +102,27 @@ const card: Card = {
 	description: {
 		en: "It attacks with retractable horns. It throws a punch that's the equivalent of the force of a hundred pro boxers.",
 	},
-
-	thirdParty: {
-		cardmarket: 284241,
-		tcgplayer: 101482
-	}
+	variants: [
+		{
+			type: "normal"
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284241,
+				tcgplayer: 101482,
+				cardtrader: 109956
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284241,
+				tcgplayer: 101482,
+				cardtrader: 109956
+			}
+		}
+	],
 }
 
 export default card

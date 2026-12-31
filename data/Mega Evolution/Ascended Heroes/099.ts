@@ -36,8 +36,8 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "Once during your turn, if this Pokémon has any {D} Energy attached, you may move up to 3 damage counters from 1 of your Pokémon to 1 of your opponent's Pokémon.",
-			fr: "Une fois pendant votre tour, si ce Pokémon a au moins une Énergie {D} attachée, vous pouvez déplacer jusqu'à 3 marqueurs de dégâts de l'un de vos Pokémon vers l'un des Pokémon de votre adversaire.",
+			en: "Once during your turn, if this Pokémon has any {D} Energy attached, you may move up to 3 damage counters from 1 of your Pokémon to 1 of your opponent’s Pokémon.",
+			fr: "Une fois pendant votre tour, si ce Pokémon a au moins une Énergie {D} attachée, vous pouvez déplacer jusqu’à 3 marqueurs de dégâts de l’un de vos Pokémon vers l’un des Pokémon de votre adversaire.",
 			es: "Una vez durante tu turno, si este Pokémon tiene alguna Energía {D} unida, puedes mover hasta 3 contadores de daño de uno de tus Pokémon a uno de los Pokémon de tu rival.",
 			'es-mx': "Una vez durante tu turno, si este Pokémon tiene alguna Energía {D} unida, puedes mover hasta 3 contadores de daño de 1 de tus Pokémon a 1 de los Pokémon de tu rival.",
 			de: "Einmal während deines Zuges, wenn an dieses Pokémon mindestens 1 {D}-Energie angelegt ist, kannst du bis zu 3 Schadensmarken von 1 deiner Pokémon auf 1 Pokémon deines Gegners verschieben.",
@@ -89,6 +89,7 @@ const card: Card = {
 
 	description: {
 		en: "Munkidori keeps itself somewhere safe while it toys with its foes, using psychokinesis to induce intense dizziness.",
+		fr: "Il se met en lieu sûr et il joue avec ses adversaires en provoquant chez eux de terribles vertiges grâce à ses pouvoirs psychiques.",
 		de: "Es spielt mit seinen Feinden, indem es von einem sicheren Ort aus telekinetische Energie ausstrahlt, die starken Schwindel verursacht."
 	},
 
@@ -97,7 +98,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869710,
-			tcgplayer: 675911
+			tcgplayer: 675911,
+			cardtrader: 370737
 		}
 	},
 	{
@@ -105,7 +107,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870294,
-			tcgplayer: 676931
+			tcgplayer: 676931,
+			cardtrader: 371022
 		}
 	},
 	{
@@ -113,7 +116,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870293,
-			tcgplayer: 677071
+			tcgplayer: 677071,
+			cardtrader: 371163
 		}
 	},
 ],

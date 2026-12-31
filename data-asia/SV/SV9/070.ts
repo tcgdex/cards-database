@@ -26,32 +26,33 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "かみつく",
 			'zh-tw': "咬住",
 			'zh-cn': "咬住"
 		},
 
-		damage: 10
+		damage: 10,
+		cost: ["Colorless"]
 	}, {
-		cost: ["Fire", "Water"],
-
 		name: {
 			ja: "とつげき",
 			'zh-tw': "突擊",
 			'zh-cn': "突擊"
 		},
 
-		damage: 50,
-
 		effect: {
 			ja: "このポケモンにも10ダメージ。",
 			'zh-tw': "這隻寶可夢也受到10點傷害。",
 			'zh-cn': "這隻寶可夢也受到10點傷害。"
-		}
+		},
+
+		damage: 50,
+		cost: ["Fire", "Water"]
 	}],
+
+	retreat: 2,
+	regulationMark: "I",
 
 	variants: [
 		{
@@ -59,12 +60,10 @@ const card: Card = {
 			thirdParty: {
 				cardmarket: 807657,
 				tcgplayer: 614921,
+				cardtrader: 318148,
 			},
 		},
 	],
-
-	retreat: 2,
-	regulationMark: "I",
 }
 
 export default card

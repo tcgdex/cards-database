@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Blissey",
 		fr: "Leuphorie",
+		es: "Blissey",
 		de: "Heiteira"
 	},
 
@@ -83,7 +84,7 @@ const card: Card = {
 		},
 		{
 			type: "normal",
-			stamp: ['ross-cawthorn'],
+			stamp: ['ross-cawthon'],
 			thirdParty: {
 				cardmarket: 868165,
 				tcgplayer: 480357,

@@ -69,6 +69,7 @@ const card: Card = {
 
 	description: {
 		en: "If it loses a fang, a new one grows back in its place. There are always 48 fangs lining its mouth.",
+		fr: "Quand il perd un croc, un autre repousse aussitôt. Sa mâchoire en comporte donc 48 en permanence.",
 		de: "Verliert es einen seiner Zähne, wächst prompt ein neuer nach. Es hat immer 48 Zähne in seinem Maul."
 	},
 
@@ -77,7 +78,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869653,
-			tcgplayer: 675854
+			tcgplayer: 675854,
+			cardtrader: 370680
 		}
 	},
 	{
@@ -85,7 +87,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870206,
-			tcgplayer: 676887
+			tcgplayer: 676887,
+			cardtrader: 370977
 		}
 	},
 	{
@@ -93,7 +96,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870205,
-			tcgplayer: 677027
+			tcgplayer: 677027,
+			cardtrader: 371118
 		}
 	},
 ],

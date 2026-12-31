@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "Its constant mischief and misdeeds resulted in it being bound to an Odd Keystone by a mysterious spell.",
+		fr: "Son mauvais comportement lui a valu d'être enchaîné à une Clé de Voûte par un mystérieux sortilège.",
 		de: "Aufgrund seiner ständigen Untaten wurde es mit mysteriösen Künsten an einen Spiritkern gebunden."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869744,
-			tcgplayer: 675945
+			tcgplayer: 675945,
+			cardtrader: 370771
 		}
 	},
 	{
@@ -75,7 +77,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870348,
-			tcgplayer: 676958
+			tcgplayer: 676958,
+			cardtrader: 371049
 		}
 	},
 	{
@@ -83,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870347,
-			tcgplayer: 677098
+			tcgplayer: 677098,
+			cardtrader: 371190
 		}
 	},
 ],

@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Klang",
 		fr: "Clic",
-		de: "Kliklak"
+		de: "Kliklak",
+		it: "Klang",
+		es: "Klang"
 	},
 
 	stage: "Stage2",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Charge Beam",
 				fr: "Rayon Chargé",
-				de: "Ladestrahl"
+				de: "Ladestrahl",
+				it: "Raggioscossa",
+				es: "Rayo Carga"
 			},
 			effect: {
 				en: "Attach an Energy card from your discard pile to this Pokémon.",
@@ -61,7 +65,9 @@ const card: Card = {
 			name: {
 				en: "Zap Cannon",
 				fr: "Élecanon",
-				de: "Blitzkanone"
+				de: "Blitzkanone",
+				it: "Falcecannone",
+				es: "Electrocañón"
 			},
 			effect: {
 				en: "Flip a coin. If tails, this Pokémon can't use Zap Cannon during your next turn.",
@@ -94,10 +100,24 @@ const card: Card = {
 		de: "Indem es das Rad mit dem roten Zentrum mit hohem Tempo zum Rotieren bringt, kann es eine Turboladung durchführen."
 	},
 
-	thirdParty: {
-		cardmarket: 280041,
-		tcgplayer: 86486
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280041,
+				tcgplayer: 86486,
+				cardtrader: 118251
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280041,
+				tcgplayer: 86486,
+				cardtrader: 118251
+			}
+		},
+	],
 }
 
 export default card

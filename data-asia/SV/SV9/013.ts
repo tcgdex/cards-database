@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Fire", "Colorless"],
-
 		name: {
 			ja: "やきこがす",
 			'zh-tw': "灼燒",
 			'zh-cn': "灼燒"
 		},
 
-		damage: 30,
-
 		effect: {
 			ja: "コインを1回投げオモテなら、相手のバトルポケモンをやけどにする。",
 			'zh-tw': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【灼傷】。",
 			'zh-cn': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【灼傷】。"
-		}
+		},
+
+		damage: 30,
+		cost: ["Fire", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -48,18 +47,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807600,
 				tcgplayer: 614864,
+				cardtrader: 317074,
 			},
 		},
 	],
-
-	retreat: 2,
-	regulationMark: "I",
 }
 
 export default card

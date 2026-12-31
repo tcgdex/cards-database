@@ -68,10 +68,22 @@ const card: Card = {
 		de: "Es ist nutzlos, was Kraft und Geschwindigkeit angeht. Dieses ist das schwächste und erbärmlichste Pokémon der Welt."
 	},
 
-	thirdParty: {
-		cardmarket: 293390,
-		tcgplayer: 124046
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293390,
+				tcgplayer: 124046
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293390,
+				tcgplayer: 124046
+			}
+		},
+	]
 }
 
 export default card

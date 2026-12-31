@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Parasect",
 		fr: "Parasect",
+		es: "Parasect",
 		it: "Parasect",
 		de: "Parasek"
 	},
@@ -103,7 +104,7 @@ const card: Card = {
 				cardmarket: 273838,
 				tcgplayer: 45144
 			}
-		}
+		},
 	],
 }
 

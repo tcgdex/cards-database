@@ -71,6 +71,7 @@ const card: Card = {
 
 	description: {
 		en: "The oil-filled tail functions as a buoy, so it’s fine even in rivers with strong currents.",
+		fr: "Sa queue à l'extrémité remplie d'huile fait office de flotteur et lui permet de nager dans les rapides sans problème.",
 		de: "Sein ölgefüllter Schweif dient ihm als Rettungsboje, die es vor der Strömung reißender Flüsse schützt."
 	},
 
@@ -79,7 +80,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869694,
-			tcgplayer: 675895
+			tcgplayer: 675895,
+			cardtrader: 370721
 		}
 	},
 	{
@@ -87,7 +89,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870266,
-			tcgplayer: 676917
+			tcgplayer: 676917,
+			cardtrader: 371007
 		}
 	},
 	{
@@ -95,7 +98,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870265,
-			tcgplayer: 677057
+			tcgplayer: 677057,
+			cardtrader: 371148
 		}
 	},
 ],

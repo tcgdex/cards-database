@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Exeggcute",
 		fr: "Nœufnœuf",
+		es: "Exeggcute",
 		it: "Exeggcute",
 		de: "Owei"
 	},
@@ -99,7 +100,7 @@ const card: Card = {
 				cardmarket: 273849,
 				tcgplayer: 45155
 			}
-		}
+		},
 	],
 }
 

@@ -33,7 +33,7 @@ const card: Card = {
 	],
 	retreat: 1,
 	regulationMark: "E",
-	illustrator: "Misa Tsutsui",
+	illustrator: "sui",
 
 	description: {
 		en: "They diligently serve people and Pokémon so they can gather feelings of gratitude. The females are particularly good at babysitting.",

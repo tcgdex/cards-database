@@ -92,10 +92,26 @@ const card: Card = {
 		de: "Der genetische Code dieses Pokémon wurde wiederholt aus Forschungsgründen umstrukturiert. Daher ist es so bösartig."
 	},
 
-	thirdParty: {
-		cardmarket: 293405,
-		tcgplayer: 124064
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293405,
+				tcgplayer: 124064
+			}
+		},
+		{
+			type: 'holo',
+			foil: 'cracked-ice'
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293405,
+				tcgplayer: 124064
+			}
+		},
+	]
 }
 
 export default card

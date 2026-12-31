@@ -71,6 +71,7 @@ const card: Card = {
 
 	description: {
 		en: "A sweet aroma gently wafts from the leaf on its head. It is docile and loves to soak up sun rays.",
+		fr: "Ce Pokémon est très docile et adore prendre des bains de soleil. Un parfum légèrement sucré émane de la feuille sur sa tête.",
 		de: "Ein leicht süßlicher Duft geht von dem Blatt auf seinem Kopf aus. Es ist sanftmütig und badet gern in der Sonne."
 	},
 
@@ -79,7 +80,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				cardmarket: 869619,
-				tcgplayer: 675820
+				tcgplayer: 675820,
+				cardtrader: 370647
 			}
 		},
 		{
@@ -87,7 +89,8 @@ const card: Card = {
 			foil: "friendball",
 			thirdParty: {
 				cardmarket: 870148,
-				tcgplayer: 676858
+				tcgplayer: 676858,
+				cardtrader: 370948
 			}
 		},
 		{
@@ -95,7 +98,8 @@ const card: Card = {
 			foil: "energy",
 			thirdParty: {
 				cardmarket: 870147,
-				tcgplayer: 676998
+				tcgplayer: 676998,
+				cardtrader: 371089
 			}
 		},
 		{

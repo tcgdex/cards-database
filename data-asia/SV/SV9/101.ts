@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Ounishi",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [556],
 	hp: 110,
@@ -34,17 +34,16 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "おいつめる"
 		},
 
-		damage: 20,
-
 		effect: {
 			ja: "次の相手の番、このワザを受けたポケモンは、にげられない。"
-		}
+		},
+
+		damage: 20,
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -52,17 +51,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807688,
 				tcgplayer: 614977,
+				cardtrader: 318620,
 			},
 		},
 	],
-
-	retreat: 2,
 }
 
 export default card

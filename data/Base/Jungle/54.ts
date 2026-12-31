@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Jigglypuff",
 		fr: "Rondoudou",
+		es: "Jigglypuff",
 		it: "Jigglypuff",
 		de: "Pummeluff"
 	},
@@ -101,7 +102,7 @@ const card: Card = {
 				cardmarket: 273851,
 				tcgplayer: 45157
 			}
-		}
+		},
 	],
 }
 

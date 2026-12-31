@@ -49,6 +49,7 @@ const card: Card = {
 
 	description: {
 		en: "It wraps its opponent in its gas-like body, slowly weakening its prey by poisoning it through the skin.",
+		fr: "Il enveloppe ses proies dans le nuage de gaz que forme son corps et les empoisonne à travers leur peau afin de les affaiblir petit à petit.",
 		de: "Es hüllt seine Beute in seinen Gaskörper ein und schwächt sie, indem es sie nach und nach über die Haut vergiftet."
 	},
 
@@ -57,7 +58,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869734,
-			tcgplayer: 675935
+			tcgplayer: 675935,
+			cardtrader: 370761
 		}
 	},
 	{
@@ -65,7 +67,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870330,
-			tcgplayer: 676949
+			tcgplayer: 676949,
+			cardtrader: 371040
 		}
 	},
 	{
@@ -73,7 +76,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870329,
-			tcgplayer: 677089
+			tcgplayer: 677089,
+			cardtrader: 371181
 		}
 	},
 	{

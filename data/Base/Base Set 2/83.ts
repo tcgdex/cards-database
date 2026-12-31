@@ -32,6 +32,7 @@ const card: Card = {
 			effect: {
 				en: "Flip a coin. If tails, this attack does nothing.",
 			},
+			damage: 30,
 
 		},
 	],
@@ -53,10 +54,11 @@ const card: Card = {
 		{
 			type: "normal",
 			thirdParty: {
-				cardmarket: 274006
+				cardmarket: 274006,
+				tcgplayer: 42534
 			}
-		}
-	]
+		},
+	],
 }
 
 export default card

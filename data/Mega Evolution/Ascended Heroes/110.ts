@@ -83,6 +83,7 @@ const card: Card = {
 
 	description: {
 		en: "In rare cases, it molts and sheds its scales. Medicine containing its scales as an ingredient will make a weary body feel invigorated.",
+		fr: "Lorsqu'il mue, il perd parfois ses écailles. Les remèdes concoctés à partir de celles-ci sont de puissants toniques.",
 		de: "Ab und zu häutet es sich und verliert Schuppen. Medizin, die solche Schuppen enthält, macht müde Körper munter."
 	},
 
@@ -91,7 +92,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869721,
-			tcgplayer: 675922
+			tcgplayer: 675922,
+			cardtrader: 370748
 		}
 	},
 	{
@@ -99,7 +101,8 @@ const card: Card = {
 		foil: "pokeball",
 		thirdParty: {
 			cardmarket: 870314,
-			tcgplayer: 676941
+			tcgplayer: 676941,
+			cardtrader: 371032
 		}
 	},
 	{
@@ -107,7 +110,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870313,
-			tcgplayer: 677081
+			tcgplayer: 677081,
+			cardtrader: 371173
 		}
 	},
 ],

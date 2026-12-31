@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Gloom",
 		fr: "Ortide",
+		es: "Gloom",
 		it: "Gloom",
 		de: "Duflor"
 	},
@@ -106,7 +107,7 @@ const card: Card = {
 				cardmarket: 273834,
 				tcgplayer: 45140
 			}
-		}
+		},
 	],
 }
 

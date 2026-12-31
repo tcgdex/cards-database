@@ -3,6 +3,7 @@ import Set from '../XY Black Star Promos'
 
 const card: Card = {
 	name: {
+		de: "Melanie",
 		en: "Karen",
 		fr: "Marion"
 	},
@@ -11,6 +12,9 @@ const card: Card = {
 	rarity: "Promo",
 	category: "Trainer",
 	set: Set,
+
+	cameoDexIds: [197],
+
 	trainerType: "Supporter",
 
 	effect: {

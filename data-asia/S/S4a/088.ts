@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ドラパルトV",
 		'zh-tw': "多龍巴魯托V"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "かみつく",
 			'zh-tw': "咬住"
 		},
 
@@ -24,10 +26,12 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "アサルトジェット",
 			'zh-tw': "進擊噴射"
 		},
 
 		effect: {
+			ja: "この番、このポケモンがベンチからバトル場に出ていたなら、80ダメージ追加。",
 			'zh-tw': "在這個回合，若從備戰區將這隻寶可夢放置於戰鬥場，則增加80點傷害。"
 		},
 
@@ -46,7 +50,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "Double rare",
+	dexId: [887]
 }
 
 export default card

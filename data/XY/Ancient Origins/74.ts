@@ -26,11 +26,24 @@ const card: Card = {
 	},
 
 	trainerType: "Stadium",
-
-	thirdParty: {
-		cardmarket: 284255,
-		tcgplayer: 101496
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284255,
+				tcgplayer: 101496,
+				cardtrader: 109983
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284255,
+				tcgplayer: 101496,
+				cardtrader: 109983
+			}
+		}
+	],
 }
 
 export default card

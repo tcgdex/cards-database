@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Shaymin-EX",
 		en: "Shaymin-EX",
 	},
 	illustrator: "Kanako Eo",
@@ -63,12 +64,14 @@ const card: Card = {
 	],
 	retreat: 1,
 
-
-	thirdParty: {
-		cardmarket: 281131
-	}
-
-
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281131
+			}
+		},
+	],
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Geodude",
 		fr: "Racaillou",
+		es: "Geodude",
 		de: "Kleinstein"
 	},
 
@@ -65,7 +66,14 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			foil: "galaxy",
+			subtype: "1999-2000-copyright",
+			thirdParty: {
+				cardmarket: 273908,
+				tcgplayer: 44449
+			}
+		},
+		{
+			type: "normal",
 			thirdParty: {
 				cardmarket: 273908,
 				tcgplayer: 44449
@@ -74,17 +82,12 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
 				cardmarket: 273908,
 				tcgplayer: 44449
 			}
 		},
-		{
-			type: "normal",
-			subtype: "1999-2000-copyright"
-		}
-	]
+	],
 }
 
 export default card

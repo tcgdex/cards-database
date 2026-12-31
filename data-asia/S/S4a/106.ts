@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "イトマル",
 		'zh-tw': "圓絲蛛"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Darkness"],
 
 	description: {
+		ja: "キバの 毒は さほど 強くないが 巣に かかって 動けない 獲物を 弱らせるには 充分。",
 		'zh-tw': "總是一心一意地等待，直到愛吃的萌虻落入巢中。實在是很有耐心的寶可夢。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ぶらさがる",
 			'zh-tw': "垂吊"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Darkness"]
 	}, {
 		name: {
+			ja: "チクチクさす",
 			'zh-tw': "刺刺痛痛"
 		},
 
@@ -41,7 +45,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [167]
 }
 
 export default card

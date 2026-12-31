@@ -16,6 +16,8 @@ const card: Card = {
 	category: "Trainer",
 	set: Set,
 
+	cameoDexIds: [506],
+
 	effect: {
 		fr: "Ajoute 20 PV à chacun des Pokémon Colorless en jeu (les vôtres et ceux de votre adversaire).",
 		en: "Each Colorless Pokémon in play (both yours and your opponent’s) gets +20 HP.",
@@ -27,10 +29,22 @@ const card: Card = {
 
 	trainerType: "Stadium",
 
-	thirdParty: {
-		cardmarket: 280714,
-		tcgplayer: 83658
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280714,
+				tcgplayer: 83658
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280714,
+				tcgplayer: 83658
+			}
+		},
+	],
 }
 
 export default card

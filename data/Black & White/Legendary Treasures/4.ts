@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Kikugi",
 		en: "Cherubi",
 	},
 
@@ -59,10 +60,22 @@ const card: Card = {
 		en: "The small ball is not only filled with nutrients, it is also tasty. Starly try to peck it off.",
 	},
 
-	thirdParty: {
-		cardmarket: 281155,
-		tcgplayer: 84266
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281155,
+				tcgplayer: 84266
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281155,
+				tcgplayer: 84266
+			}
+		},
+	],
 }
 
 export default card

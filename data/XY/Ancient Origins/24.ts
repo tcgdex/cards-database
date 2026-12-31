@@ -92,11 +92,24 @@ const card: Card = {
 	description: {
 		en: "Its body is made of ice from the ice age. It controls frigid air of -328 degrees Fahrenheit.",
 	},
-
-	thirdParty: {
-		cardmarket: 284205,
-		tcgplayer: 101445
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284205,
+				tcgplayer: 101445,
+				cardtrader: 109892
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284205,
+				tcgplayer: 101445,
+				cardtrader: 109892
+			}
+		}
+	],
 }
 
 export default card

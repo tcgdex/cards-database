@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Psychic"],
-
 		name: {
 			ja: "ものまね",
 			'zh-tw': "模仿",
@@ -38,23 +36,23 @@ const card: Card = {
 			ja: "自分の手札をすべて山札にもどして切る。その後、相手の手札の枚数ぶん、自分の山札を引く。",
 			'zh-tw': "將自己的手牌全部放回牌庫並重洗。然後，從自己的牌庫抽出與對手的手牌張數相同數量的卡。",
 			'zh-cn': "將自己的手牌全部放回牌庫並重洗。然後，從自己的牌庫抽出與對手的手牌張數相同數量的卡。"
-		}
+		},
+		cost: ["Psychic"]
 	}, {
-		cost: ["Psychic", "Colorless"],
-
 		name: {
 			ja: "ねんりき",
 			'zh-tw': "念力",
 			'zh-cn': "念力"
 		},
 
-		damage: 40,
-
 		effect: {
 			ja: "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
 			'zh-tw': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【麻痺】。",
 			'zh-cn': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【麻痺】。"
-		}
+		},
+
+		damage: 40,
+		cost: ["Psychic", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -67,18 +65,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807621,
 				tcgplayer: 614885,
+				cardtrader: 318133,
 			},
 		},
 	],
-
-	retreat: 1,
-	regulationMark: "I",
 }
 
 export default card

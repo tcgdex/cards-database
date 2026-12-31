@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Panpour",
 		fr: "Flotajou",
-		de: "Sodamak"
+		de: "Sodamak",
+		it: "Panpour",
+		es: "Panpour"
 	},
 
 	stage: "Stage1",
@@ -43,7 +45,9 @@ const card: Card = {
 			name: {
 				en: "Grass' Power",
 				fr: "Pouvoir Fertilisant",
-				de: "Pflanzenmacht"
+				de: "Pflanzenmacht",
+				it: "Erbopotere",
+				es: "Poder de Planta"
 			},
 			effect: {
 				en: "If this Pokémon has any Grass Energy attached to it, heal 20 damage from this Pokémon.",
@@ -62,7 +66,9 @@ const card: Card = {
 			name: {
 				en: "Rushing Water",
 				fr: "Courant Fort",
-				de: "Stromschnelle"
+				de: "Stromschnelle",
+				it: "Forte Corrente",
+				es: "Fuerte Corriente"
 			},
 			effect: {
 				en: "Move an Energy attached to the Defending Pokémon to 1 of your opponent's Benched Pokémon.",
@@ -88,10 +94,24 @@ const card: Card = {
 		de: "Speichert Wasser im Büschel auf seinem Kopf. Sinkt der Wasserstand, tankt es über seinen Schweif neue Flüssigkeit."
 	},
 
-	thirdParty: {
-		cardmarket: 279988,
-		tcgplayer: 89218
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279988,
+				tcgplayer: 89218,
+				cardtrader: 118143
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279988,
+				tcgplayer: 89218,
+				cardtrader: 118143
+			}
+		},
+	],
 }
 
 export default card

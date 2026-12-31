@@ -82,12 +82,31 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436694,
+				tcgplayer: 208427,
+				cardtrader: 129246
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436694,
+				tcgplayer: 208427,
+				cardtrader: 129246
+			}
+		},
+		{
+			type: "holo",
+			stamp: ["player-rewards-program"],
+			thirdParty: {
+				tcgplayer: 476053
+			}
+		}
+	],
 
 	description: {
 		en: "Thought to be the oldest form of Zigzagoon, it moves in zigzags and wreaks havoc upon its surroundings.",
@@ -95,11 +114,6 @@ const card: Card = {
 	},
 
 	dexId: [263],
-
-	thirdParty: {
-		cardmarket: 436694,
-		tcgplayer: 208427
-	}
 }
 
 export default card

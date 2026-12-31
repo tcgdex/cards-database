@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Fire"],
-
 		name: {
 			ja: "ひのこ",
 			'zh-tw': "火花",
 			'zh-cn': "火花"
 		},
 
-		damage: 30,
-
 		effect: {
 			ja: "このポケモンについているエネルギーを1個選び、トラッシュする。",
 			'zh-tw': "選擇1個這隻寶可夢身上附加的能量，將其丟棄。",
 			'zh-cn': "選擇1個這隻寶可夢身上附加的能量，將其丟棄。"
-		}
+		},
+
+		damage: 30,
+		cost: ["Fire"]
 	}],
 
 	weaknesses: [{
@@ -49,7 +48,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816668,
+				tcgplayer: 623261,
+				cardtrader: 322052,
+			},
+		},
+	]
 }
 
 export default card

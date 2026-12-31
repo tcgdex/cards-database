@@ -55,6 +55,7 @@ const card: Card = {
 
 	description: {
 		en: "Its healthy appetite leads to visible growth spurts. It often has to replace the bones it wears as its size increases.",
+		fr: "Son gros appétit entraîne des poussées de croissance rapides. Il doit donc régulièrement changer le crâne qui lui sert de couche.",
 		de: "Durch seinen ständigen Appetit hat Skallyk fortlaufend Wachstumsschübe. Deshalb muss es seine Schädelwindel immerzu auswechseln."
 	},
 
@@ -63,7 +64,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869749,
-			tcgplayer: 675950
+			tcgplayer: 675950,
+			cardtrader: 370776
 		}
 	},
 	{
@@ -71,7 +73,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870354,
-			tcgplayer: 676961
+			tcgplayer: 676961,
+			cardtrader: 371052
 		}
 	},
 	{
@@ -79,7 +82,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870353,
-			tcgplayer: 677101
+			tcgplayer: 677101,
+			cardtrader: 371193
 		}
 	},
 ],

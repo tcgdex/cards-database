@@ -26,21 +26,20 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "にどずつき",
 			'zh-tw': "二連頭錘",
 			'zh-cn': "二連頭錘"
 		},
 
-		damage: "10×",
-
 		effect: {
 			ja: "コインを2回投げ、オモテの数×10ダメージ。",
 			'zh-tw': "擲2次硬幣，造成正面出現的次數×10點傷害。",
 			'zh-cn': "擲2次硬幣，造成正面出現的次數×10點傷害。"
-		}
+		},
+
+		damage: "10×",
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -49,7 +48,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816666,
+				tcgplayer: 623259,
+				cardtrader: 324266,
+			},
+		},
+	]
 }
 
 export default card

@@ -81,6 +81,7 @@ const card: Card = {
 
 	description: {
 		en: "All it does is sleep during the daytime. At night, it patrols its territory with its eyes aglow.",
+		fr: "Il passe ses journées à dormir. La nuit venue, il patrouille sur son territoire, les yeux brillants.",
 		de: "Es schläft den ganzen Tag. Nachts patrouilliert es sein Revier mit glühenden Augen."
 	},
 
@@ -89,7 +90,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869772,
-			tcgplayer: 675973
+			tcgplayer: 675973,
+			cardtrader: 370799
 		}
 	},
 	{
@@ -97,7 +99,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870387,
-			tcgplayer: 677118
+			tcgplayer: 677118,
+			cardtrader: 371210
 		}
 	},
 	{
@@ -105,7 +108,8 @@ const card: Card = {
 		foil: "team-rocket",
 		thirdParty: {
 			cardmarket: 870388,
-			tcgplayer: 676978
+			tcgplayer: 676978,
+			cardtrader: 371069
 		}
 	},
 ],

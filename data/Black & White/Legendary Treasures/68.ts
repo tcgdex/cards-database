@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Deponitox",
 		en: "Garbodor",
 	},
 
@@ -68,10 +69,22 @@ const card: Card = {
 		en: "It clenches opponents with its left arm and finishes them off with foul-smelling poison gas belched from its mouth.",
 	},
 
-	thirdParty: {
-		cardmarket: 281219,
-		tcgplayer: 85618
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281219,
+				tcgplayer: 85618
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281219,
+				tcgplayer: 85618
+			}
+		},
+	],
 }
 
 export default card

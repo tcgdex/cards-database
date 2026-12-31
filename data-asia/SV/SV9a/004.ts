@@ -26,15 +26,14 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "トゲでさす",
 			'zh-tw': "針刺",
 			'zh-cn': "針刺"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Colorless"]
 	}],
 
 	weaknesses: [{
@@ -43,7 +42,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816657,
+				tcgplayer: 623250,
+				cardtrader: 322050,
+			},
+		},
+	]
 }
 
 export default card

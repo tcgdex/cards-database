@@ -75,6 +75,7 @@ const card: Card = {
 
 	description: {
 		en: "Its cries sound like incantations to torment the foe. It appears where you least expect it.",
+		fr: "Ce Pokémon tourmente ses ennemis avec son cri semblable à une incantation. Il apparaît toujours là où l'on s'y attend le moins.",
 		de: "Sein bizarrer, bannfluchartiger Ruf quält seine Gegner. Es verschwindet so plötzlich, wie es auftaucht."
 	},
 
@@ -83,7 +84,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869697,
-			tcgplayer: 675898
+			tcgplayer: 675898,
+			cardtrader: 370724
 		}
 	},
 	{
@@ -99,7 +101,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870270,
-			tcgplayer: 676919
+			tcgplayer: 676919,
+			cardtrader: 371010
 		}
 	},
 	{
@@ -107,7 +110,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870269,
-			tcgplayer: 677059
+			tcgplayer: 677059,
+			cardtrader: 371151
 		}
 	},
 ],

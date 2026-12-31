@@ -77,6 +77,7 @@ const card: Card = {
 
 	description: {
 		en: "Attached to its head is a huge set of jaws formed by horns. It can chew through iron beams.",
+		fr: "La grande mâchoire sur sa tête est le résultat de la déformation des cornes qu'il possédait à l'origine. Elle peut broyer des poutres en fer.",
 		de: "Der riesige Kiefer auf seinem Kopf entstand aus Hörnern und ist stark genug, um selbst Stahlgerüste zu zermalmen."
 	},
 
@@ -85,7 +86,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869755,
-			tcgplayer: 675956
+			tcgplayer: 675956,
+			cardtrader: 370782
 		}
 	},
 	{
@@ -93,7 +95,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870362,
-			tcgplayer: 676965
+			tcgplayer: 676965,
+			cardtrader: 371056
 		}
 	},
 	{
@@ -101,7 +104,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870361,
-			tcgplayer: 677105
+			tcgplayer: 677105,
+			cardtrader: 371197
 		}
 	},
 ],

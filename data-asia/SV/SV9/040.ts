@@ -26,18 +26,15 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Psychic"],
-
 		name: {
 			ja: "ねんどうだん",
 			'zh-tw': "‌念動彈",
 			'zh-cn': "‌念動彈"
 		},
 
-		damage: 20
+		damage: 20,
+		cost: ["Psychic"]
 	}, {
-		cost: ["Psychic", "Colorless", "Colorless"],
-
 		name: {
 			ja: "ビクトリーシンボル",
 			'zh-tw': "勝利象徵",
@@ -48,7 +45,8 @@ const card: Card = {
 			ja: "このワザを使ったとき、自分のサイドの残り枚数が1枚なら、この対戦は自分の勝ちになる。",
 			'zh-tw': "使用這個招式時，若自己剩餘獎賞卡的張數為1張，則這場對戰己方獲勝。",
 			'zh-cn': "使用這個招式時，若自己剩餘獎賞卡的張數為1張，則這場對戰己方獲勝。"
-		}
+		},
+		cost: ["Psychic", "Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -61,18 +59,19 @@ const card: Card = {
 		value: "-30"
 	}],
 
+	retreat: 1,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807627,
 				tcgplayer: 614891,
+				cardtrader: 314964,
 			},
 		},
-	],
-
-	retreat: 1,
-	regulationMark: "I"
+	]
 }
 
 export default card

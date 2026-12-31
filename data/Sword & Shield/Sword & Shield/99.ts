@@ -96,12 +96,24 @@ const card: Card = {
 	retreat: 4,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436614,
+				tcgplayer: 208408,
+				cardtrader: 129213
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436614,
+				tcgplayer: 208408,
+				cardtrader: 129213
+			}
+		}
+	],
 
 	description: {
 		en: "It relies on its carapace to deflect incoming attacks and throw its enemy off balance. As soon as that happens, it drives its drill into the foe.",
@@ -109,11 +121,6 @@ const card: Card = {
 	},
 
 	dexId: [464],
-
-	thirdParty: {
-		cardmarket: 436614,
-		tcgplayer: 208408
-	}
 }
 
 export default card

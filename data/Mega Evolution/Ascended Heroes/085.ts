@@ -63,6 +63,7 @@ const card: Card = {
 
 	description: {
 		en: "It loves to bite and yank people's hair from behind without warning, just to see their shocked reactions.",
+		fr: "Il adore mordre les gens et leur tirer les cheveux par surprise, juste pour voir leur réaction.",
 		de: "Es zieht Leute gerne von hinten an den Haaren oder beißt sich plötzlich in ihren Schopf fest, um sich an der verdutzten Reaktion zu erfreuen."
 	},
 
@@ -71,7 +72,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869696,
-			tcgplayer: 675897
+			tcgplayer: 675897,
+			cardtrader: 370723
 		}
 	},
 	{
@@ -79,7 +81,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870268,
-			tcgplayer: 676918
+			tcgplayer: 676918,
+			cardtrader: 371009
 		}
 	},
 	{
@@ -87,7 +90,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870267,
-			tcgplayer: 677058
+			tcgplayer: 677058,
+			cardtrader: 371150
 		}
 	},
 ],

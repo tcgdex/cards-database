@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Marowak",
 		fr: "Ossatueur",
+		es: "Marowak",
 		it: "Marowak",
 		de: "Knogga"
 	},
@@ -115,7 +116,7 @@ const card: Card = {
 				cardmarket: 273836,
 				tcgplayer: 45142
 			}
-		}
+		},
 	],
 }
 

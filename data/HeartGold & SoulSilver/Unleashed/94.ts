@@ -13,7 +13,7 @@ const card: Card = {
 	category: "Pokemon",
 	set: Set,
 
-	dexId: [244],
+	dexId: [245, 244],
 	hp: 160,
 
 	types: [
@@ -44,7 +44,7 @@ const card: Card = {
 		},
 		{
 			type: 'holo',
-			stamp: ["ross-cawthorn"],
+			stamp: ["ross-cawthon"],
 			thirdParty: {
 				cardmarket: 868168,
 				tcgplayer: 480498

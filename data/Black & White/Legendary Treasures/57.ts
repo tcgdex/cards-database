@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Traunfugil",
 		en: "Misdreavus",
 	},
 
@@ -51,10 +52,22 @@ const card: Card = {
 		en: "A Pokémon that startles people in the middle of the night. It gathers fear as its energy.",
 	},
 
-	thirdParty: {
-		cardmarket: 281208,
-		tcgplayer: 87513
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281208,
+				tcgplayer: 87513
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281208,
+				tcgplayer: 87513
+			}
+		},
+	],
 }
 
 export default card

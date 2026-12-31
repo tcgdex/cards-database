@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Ferroseed",
 		fr: "Grindur",
-		de: "Kastadur"
+		de: "Kastadur",
+		it: "Ferroseed",
+		es: "Ferroseed"
 	},
 
 	stage: "Stage1",
@@ -42,7 +44,9 @@ const card: Card = {
 			name: {
 				en: "Iron Defense",
 				fr: "Mur de Fer",
-				de: "Eisenabwehr"
+				de: "Eisenabwehr",
+				it: "Ferroscudo",
+				es: "Defensa Férrea"
 			},
 			effect: {
 				en: "Flip a coin. If heads, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn.",
@@ -59,7 +63,9 @@ const card: Card = {
 			name: {
 				en: "Power Whip",
 				fr: "Mégafouet",
-				de: "Blattgeißel"
+				de: "Blattgeißel",
+				it: "Vigorcolpo",
+				es: "Latigazo"
 			},
 			effect: {
 				en: "Does 10 damage for each Energy attached to this Pokémon to one of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
@@ -91,10 +97,24 @@ const card: Card = {
 		de: "Seine drei dornengespickten Schlingen, unter denen sogar große Felsen zu Bruch gehen, dienen ihm als Angriffswerkzeug."
 	},
 
-	thirdParty: {
-		cardmarket: 280037,
-		tcgplayer: 85429
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280038,
+				tcgplayer: 85429,
+				cardtrader: 118245
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280038,
+				tcgplayer: 85429,
+				cardtrader: 118245
+			}
+		},
+	],
 }
 
 export default card

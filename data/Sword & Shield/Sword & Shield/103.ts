@@ -92,12 +92,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436634,
+				tcgplayer: 208413,
+				cardtrader: 129221
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436634,
+				tcgplayer: 208413,
+				cardtrader: 129221
+			}
+		}
+	],
 
 	description: {
 		en: "This mysterious Pokémon started life as an ancient clay figurine made over 20,000 years ago.",
@@ -105,11 +117,6 @@ const card: Card = {
 	},
 
 	dexId: [344],
-
-	thirdParty: {
-		cardmarket: 436634,
-		tcgplayer: 208413
-	}
 }
 
 export default card

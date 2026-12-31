@@ -131,11 +131,24 @@ const card: Card = {
 	description: {
 		en: "Metang combined to form it. With four brains, it has the intelligence of a supercomputer.",
 	},
-
-	thirdParty: {
-		cardmarket: 284230,
-		tcgplayer: 101472
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284231,
+				tcgplayer: 101472,
+				cardtrader: 109937
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284231,
+				tcgplayer: 101472,
+				cardtrader: 109937
+			}
+		}
+	],
 }
 
 export default card

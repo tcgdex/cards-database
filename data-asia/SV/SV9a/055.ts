@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 120,
 	types: ["Colorless"],
 
+	evolveFrom: {
+		ja: "ペパーのホシガリス"
+	},
+
 	description: {
 		ja: "木の実の 木を 見つけると たとえ 戦いの 最中であっても 一目散に 収穫に 行く。",
 		'zh-tw': "只要發現長有樹果的樹， 即使是在對戰當中， 也會一溜煙地前去採集。",
@@ -42,15 +46,14 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Colorless", "Colorless"],
-
 		name: {
 			ja: "ころがりタックル",
 			'zh-tw': "滾動衝撞",
 			'zh-cn': "滾動衝撞"
 		},
 
-		damage: 50
+		damage: 50,
+		cost: ["Colorless", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -59,7 +62,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 816708,
+				tcgplayer: 623301,
+				cardtrader: 322802,
+			},
+		},
+	]
 }
 
 export default card

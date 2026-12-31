@@ -4,8 +4,8 @@ import Set from '../Ancient Origins'
 const card: Card = {
 	name: {
 		en: "M Ampharos EX",
-		fr: "M-Pharamp EX",
-		es: "M-Ampharos EX",
+		fr: "M Pharamp EX",
+		es: "M Ampharos EX",
 		it: "M Ampharos EX",
 		pt: "M-Ampharos EX",
 		de: "M-Ampharos EX"
@@ -82,11 +82,16 @@ const card: Card = {
 
 	retreat: 3,
 	suffix: "EX",
-
-	thirdParty: {
-		cardmarket: 284209,
-		tcgplayer: 101449
-	}
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 284209,
+				tcgplayer: 101449,
+				cardtrader: 109898
+			}
+		}
+	],
 }
 
 export default card

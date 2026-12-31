@@ -105,10 +105,22 @@ const card: Card = {
 		de: "Es ist von Natur aus sehr aggressiv. Der Hyperstrahl, den es aus seinem Maul verschießt, äschert seine Gegner ein."
 	},
 
-	thirdParty: {
-		cardmarket: 293391,
-		tcgplayer: 124047
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 293391,
+				tcgplayer: 124047
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293391,
+				tcgplayer: 124047
+			}
+		},
+	]
 }
 
 export default card

@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Smack",
 				fr: "Claque",
-				de: "Klatscher"
+				de: "Klatscher",
+				it: "Schiaffo",
+				es: "Palmetazo"
 			},
 
 			damage: 20,
@@ -59,10 +61,24 @@ const card: Card = {
 		de: "Beobachtet andere Pokémon und Trainer mit durchdringendem Blick, als könne es etwas erkennen, das keiner sonst sieht."
 	},
 
-	thirdParty: {
-		cardmarket: 280008,
-		tcgplayer: 85846
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280009,
+				tcgplayer: 85846,
+				cardtrader: 118185
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280009,
+				tcgplayer: 85846,
+				cardtrader: 118185
+			}
+		},
+	],
 }
 
 export default card

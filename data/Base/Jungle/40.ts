@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Nidorina",
 		fr: "Nidorina",
+		es: "Nidorina",
 		it: "Nidorina",
 		de: "Nidorina"
 	},
@@ -107,7 +108,7 @@ const card: Card = {
 				cardmarket: 273837,
 				tcgplayer: 45143
 			}
-		}
+		},
 	],
 }
 

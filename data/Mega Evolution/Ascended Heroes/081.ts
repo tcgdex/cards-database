@@ -69,6 +69,7 @@ const card: Card = {
 
 	description: {
 		en: "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+		fr: "On dit qu'il se montre aux personnes dotées d'un cœur pur pour leur apporter joie et bonheur.",
 		de: "Man sagt, es zeige sich nur gutherzigen und einfühlsamen Menschen und überschütte sie dann mit Freude."
 	},
 
@@ -77,7 +78,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869692,
-			tcgplayer: 675893
+			tcgplayer: 675893,
+			cardtrader: 370719
 		}
 	},
 	{
@@ -85,7 +87,8 @@ const card: Card = {
 		foil: "loveball",
 		thirdParty: {
 			cardmarket: 870262,
-			tcgplayer: 676915
+			tcgplayer: 676915,
+			cardtrader: 371005
 		}
 	},
 	{
@@ -93,7 +96,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870261,
-			tcgplayer: 677055
+			tcgplayer: 677055,
+			cardtrader: 371146
 		}
 	},
 ],

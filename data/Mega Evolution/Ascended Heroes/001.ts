@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "When it is woken by moonlight, it wanders about. But during the day, it stays still underground.",
+		fr: "Il vagabonde la nuit, réveillé par la lumière de la lune. En journée, il reste immobile, enfoui sous terre.",
 		de: "Es erwacht bei Mondschein und wandert umher. Tagsüber verharrt es still unter der Erde."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				cardmarket: 869612,
-				tcgplayer: 675813
+				tcgplayer: 675813,
+				cardtrader: 370640
 			}
 		},
 		{
@@ -75,7 +77,8 @@ const card: Card = {
 			foil: "pokeball",
 			thirdParty: {
 				cardmarket: 870136,
-				tcgplayer: 676852
+				tcgplayer: 676852,
+				cardtrader: 370942
 			}
 		},
 		{
@@ -83,7 +86,8 @@ const card: Card = {
 			foil: "energy",
 			thirdParty: {
 				cardmarket: 870135,
-				tcgplayer: 676992
+				tcgplayer: 676992,
+				cardtrader: 371083
 			}
 		},
 	],

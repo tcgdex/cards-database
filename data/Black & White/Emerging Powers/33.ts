@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Gnaw",
 				fr: "Ronge",
-				de: "Nagen"
+				de: "Nagen",
+				it: "Rosicchiamento",
+				es: "Roer"
 			},
 
 			damage: 10,
@@ -58,10 +60,24 @@ const card: Card = {
 		de: "Wattzapf, die in der Stadt leben, haben die Fähigkeit, aus den Steckdosen von Wohnhäusern Strom abzuzapfen."
 	},
 
-	thirdParty: {
-		cardmarket: 279998,
-		tcgplayer: 86355
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279998,
+				tcgplayer: 86355,
+				cardtrader: 118163
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279998,
+				tcgplayer: 86355,
+				cardtrader: 118163
+			}
+		},
+	],
 }
 
 export default card

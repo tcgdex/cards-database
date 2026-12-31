@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "It is small but rough and tough. It won't hesitate to take a bite out of anything that moves.",
+		fr: "Ce Pokémon est très turbulent malgré sa petite taille. Dès qu'il voit quelque chose bouger, son premier réflexe est de mordre.",
 		de: "Dieses Pokémon ist trotz seiner geringen Größe sehr wild. Sobald es sieht, dass sich etwas bewegt, schnappt es danach."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869652,
-			tcgplayer: 675853
+			tcgplayer: 675853,
+			cardtrader: 370679
 		}
 	},
 	{
@@ -75,7 +77,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870204,
-			tcgplayer: 676886
+			tcgplayer: 676886,
+			cardtrader: 370976
 		}
 	},
 	{
@@ -83,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870203,
-			tcgplayer: 677026
+			tcgplayer: 677026,
+			cardtrader: 371117
 		}
 	},
 	{

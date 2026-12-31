@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Mew-EX",
 		en: "Mew-EX",
 	},
 	illustrator: "MAHOU",
@@ -53,13 +54,14 @@ const card: Card = {
 	],
 	retreat: 1,
 
-
-
-	thirdParty: {
-		cardmarket: 281148
-	}
-
-
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281148
+			}
+		},
+	],
 }
 
 export default card

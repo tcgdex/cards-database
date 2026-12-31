@@ -31,9 +31,9 @@ const card: Card = {
 			name: {
 				en: "Tackle",
 				fr: "Charge",
-				es: "Llama",
-				it: "Fiammata",
-				pt: "Chama",
+				es: "Placaje",
+				it: "Azione",
+				pt: "Investida",
 				de: "Tackle"
 			},
 
@@ -48,9 +48,9 @@ const card: Card = {
 			name: {
 				en: "Flare",
 				fr: "Flamboiement",
-				es: "Placaje",
-				it: "Azione",
-				pt: "Investida",
+				es: "Llama",
+				it: "Fiammata",
+				pt: "Chama",
 				de: "Flackern"
 			},
 
@@ -69,12 +69,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 427161,
+				tcgplayer: 208309,
+				cardtrader: 129085
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 427161,
+				tcgplayer: 208309,
+				cardtrader: 129085
+			}
+		}
+	],
 
 	description: {
 		en: "A warm-up of running around gets fire energy coursing through this Pokémon's body. Once that happens, it's ready to fight at full power.",
@@ -82,11 +94,6 @@ const card: Card = {
 	},
 
 	dexId: [813],
-
-	thirdParty: {
-		cardmarket: 436314,
-		tcgplayer: 208309
-	}
 }
 
 export default card

@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Mollimorba",
 		en: "Gothita",
 	},
 
@@ -53,10 +54,22 @@ const card: Card = {
 		en: "It stares intently at everything. It can become so obsessed with watching that it doesn't notice attacks.",
 	},
 
-	thirdParty: {
-		cardmarket: 281220,
-		tcgplayer: 85850
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 281221,
+				tcgplayer: 85850
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281221,
+				tcgplayer: 85850
+			}
+		},
+	],
 }
 
 export default card

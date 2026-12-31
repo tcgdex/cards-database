@@ -26,32 +26,33 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Fire", "Lightning"],
-
 		name: {
 			ja: "パワーレイジ",
 			'zh-tw': "強力激怒",
 			'zh-cn': "強力激怒"
 		},
 
-		damage: "20×",
-
 		effect: {
 			ja: "このポケモンにのっているダメカンの数×20ダメージ。",
 			'zh-tw': "造成這隻寶可夢身上放置的傷害指示物的數量×20點傷害。",
 			'zh-cn': "造成這隻寶可夢身上放置的傷害指示物的數量×20點傷害。"
-		}
-	}, {
-		cost: ["Fire", "Fire", "Lightning", "Colorless"],
+		},
 
+		damage: "20×",
+		cost: ["Fire", "Lightning"]
+	}, {
 		name: {
 			ja: "イノセントフレイム",
 			'zh-tw': "純真火焰",
 			'zh-cn': "純真火焰"
 		},
 
-		damage: 170
+		damage: 170,
+		cost: ["Fire", "Fire", "Lightning", "Colorless"]
 	}],
+
+	retreat: 2,
+	regulationMark: "I",
 
 	variants: [
 		{
@@ -59,12 +60,10 @@ const card: Card = {
 			thirdParty: {
 				cardmarket: 807661,
 				tcgplayer: 614925,
+				cardtrader: 314968,
 			},
 		},
-	],
-
-	retreat: 2,
-	regulationMark: "I"
+	]
 }
 
 export default card

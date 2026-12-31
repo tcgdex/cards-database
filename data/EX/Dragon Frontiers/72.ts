@@ -27,7 +27,12 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 277277,
+				tcgplayer: 84013,
+				cardtrader: 115677
+			}
 		},
 		{
 			type: "normal",
@@ -36,6 +41,14 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["jeremy-scharff-kim"]
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 277277,
+				tcgplayer: 84013,
+				cardtrader: 115677
+			}
 		}
 	]
 }

@@ -59,6 +59,7 @@ const card: Card = {
 
 	description: {
 		en: "Only female Salandit can produce gas laden with pheromones. Males entranced by this gas will do whatever the females tell them.",
+		fr: "Les Tritox femelles sont capables de produire un gaz chargé de phéromones. Sous l'effet de ce dernier, les mâles obéissent aveuglément.",
 		de: "Die Weibchen produzieren ein pheromonhaltiges Gas. Kommt ein Männchen damit in Kontakt, gehorcht es dem Weibchen aufs Wort."
 	},
 
@@ -67,7 +68,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869645,
-			tcgplayer: 675846
+			tcgplayer: 675846,
+			cardtrader: 370672
 		}
 	},
 	{
@@ -75,7 +77,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870192,
-			tcgplayer: 676880
+			tcgplayer: 676880,
+			cardtrader: 370970
 		}
 	},
 	{
@@ -83,7 +86,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870191,
-			tcgplayer: 677020
+			tcgplayer: 677020,
+			cardtrader: 371111
 		}
 	},
 ],

@@ -98,11 +98,24 @@ const card: Card = {
 	description: {
 		en: "Like the wind, it can slip through any gap, no matter how small. It leaves balls of white fluff behind.",
 	},
-
-	thirdParty: {
-		cardmarket: 284237,
-		tcgplayer: 101478
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284237,
+				tcgplayer: 101478,
+				cardtrader: 109949
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284237,
+				tcgplayer: 101478,
+				cardtrader: 109949
+			}
+		}
+	],
 }
 
 export default card

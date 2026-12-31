@@ -37,7 +37,9 @@ const card: Card = {
 			name: {
 				en: "Gust",
 				fr: "Tornade",
-				de: "Windstoß"
+				de: "Windstoß",
+				it: "Raffica",
+				es: "Tornado"
 			},
 
 			damage: 20,
@@ -66,10 +68,24 @@ const card: Card = {
 		de: "Gewöhnlich hört es zwar auf das, was sein Trainer sagt, doch manchmal kommt es mit komplizierten Befehlen nicht klar."
 	},
 
-	thirdParty: {
-		cardmarket: 280045,
-		tcgplayer: 88056
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280045,
+				tcgplayer: 88056,
+				cardtrader: 118260
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280045,
+				tcgplayer: 88056,
+				cardtrader: 118260
+			}
+		},
+	],
 }
 
 export default card

@@ -75,6 +75,7 @@ const card: Card = {
 
 	description: {
 		en: "Bisharp mercilessly cuts its opponents to pieces with the sharp blades covering its body. It will do anything to win.",
+		fr: "Ce Pokémon découpe ses ennemis sans pitié à l'aide des lames tranchantes sur son corps. Il est prêt à tout pour remporter la victoire.",
 		de: "Mit den scharfen Klingen an seinem Körper hackt es Gegner gnadenlos in Stücke. Um den Sieg zu erringen, ist ihm jedes Mittel recht."
 	},
 
@@ -83,7 +84,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869758,
-			tcgplayer: 675959
+			tcgplayer: 675959,
+			cardtrader: 370785
 		}
 	},
 	{
@@ -91,7 +93,8 @@ const card: Card = {
 		foil: "quickball",
 		thirdParty: {
 			cardmarket: 870366,
-			tcgplayer: 676967
+			tcgplayer: 676967,
+			cardtrader: 371058
 		}
 	},
 	{
@@ -99,7 +102,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870365,
-			tcgplayer: 677107
+			tcgplayer: 677107,
+			cardtrader: 371199
 		}
 	},
 ],

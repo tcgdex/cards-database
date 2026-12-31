@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Reshiram",
 		en: "Reshiram",
 	},
 
@@ -68,10 +69,22 @@ const card: Card = {
 		en: "This Pokémon appears in legends. It sends flames into the air from its tail, burning up everything around it.",
 	},
 
-	thirdParty: {
-		cardmarket: 281139,
-		tcgplayer: 88709
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281179,
+				tcgplayer: 88709
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281179,
+				tcgplayer: 88709
+			}
+		},
+	],
 }
 
 export default card

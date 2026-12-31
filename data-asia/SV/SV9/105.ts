@@ -9,11 +9,15 @@ const card: Card = {
 	},
 
 	illustrator: "saino misaki",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [743],
 	hp: 70,
 	types: ["Psychic"],
+
+	evolveFrom: {
+		ja: "リーリエのアブリー"
+	},
 
 	description: {
 		ja: "落ちこんでいる 人や ポケモンの 気持ちを 感じ取っては 手作りの 花粉団子で 元気づけたりする。"
@@ -34,13 +38,12 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Psychic"],
-
 		name: {
 			ja: "マジカルショット"
 		},
 
-		damage: 50
+		damage: 50,
+		cost: ["Psychic"]
 	}],
 
 	weaknesses: [{
@@ -48,17 +51,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 0,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807692,
 				tcgplayer: 614981,
+				cardtrader: 318621,
 			},
 		},
-	],
-
-	retreat: 0
+	]
 }
 
 export default card

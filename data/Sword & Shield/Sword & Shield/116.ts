@@ -25,9 +25,9 @@ const card: Card = {
 		en: "Stonjourner V",
 		fr: "Dolman-V",
 		es: "Stonjourner V",
-		it: "Stonjourner V",
+		it: "Stonjourner-V",
 		pt: "Stonjourner V",
-		de: "Humanolith V"
+		de: "Humanolith-V"
 	},
 
 	stage: "VMAX",
@@ -85,19 +85,18 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: false,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 433944,
+				tcgplayer: 208425,
+				cardtrader: 129245
+			}
+		}
+	],
 
 	dexId: [874],
-
-	thirdParty: {
-		cardmarket: 433944,
-		tcgplayer: 208425
-	}
 }
 
 export default card

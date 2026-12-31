@@ -79,12 +79,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436589,
+				tcgplayer: 208403,
+				cardtrader: 129203
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436589,
+				tcgplayer: 208403,
+				cardtrader: 129203
+			}
+		}
+	],
 
 	description: {
 		en: "The legs freely contract and stretch. The stretchy legs allow it to hit a distant foe with a rising kick.",
@@ -92,11 +104,6 @@ const card: Card = {
 	},
 
 	dexId: [106],
-
-	thirdParty: {
-		cardmarket: 436589,
-		tcgplayer: 208403
-	}
 }
 
 export default card

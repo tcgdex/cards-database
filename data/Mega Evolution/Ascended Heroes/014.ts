@@ -24,7 +24,7 @@ const card: Card = {
 		pt: "Wurmple",
 	},
 
-	illustrator: "Dsuke",
+	illustrator: "June",
 	rarity: "Common",
 	category: "Pokemon",
 	dexId: [268],
@@ -67,6 +67,7 @@ const card: Card = {
 
 	description: {
 		en: "Its body, which is made of soft silk, hardens over time. When cracks appear, evolution is near.",
+		fr: "Son corps, constitué de soie fine, durcit avec le temps. Si vous voyez apparaître des fissures, c'est qu'il va très bientôt évoluer.",
 		de: "Sein aus weicher Seide bestehender Körper erhärtet mit der Zeit. Sobald Risse sichtbar sind, steht die Entwicklung kurz bevor."
 	},
 
@@ -75,7 +76,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				cardmarket: 869625,
-				tcgplayer: 675826
+				tcgplayer: 675826,
+				cardtrader: 370653
 			}
 		},
 		{
@@ -83,7 +85,8 @@ const card: Card = {
 			foil: "loveball",
 			thirdParty: {
 				cardmarket: 870158,
-				tcgplayer: 676863
+				tcgplayer: 676863,
+				cardtrader: 370953
 			}
 		},
 		{
@@ -91,7 +94,8 @@ const card: Card = {
 			foil: "energy",
 			thirdParty: {
 				cardmarket: 870157,
-				tcgplayer: 677003
+				tcgplayer: 677003,
+				cardtrader: 371094
 			}
 		},
 	],

@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Muk",
 		fr: "Grotadmorv",
+		es: "Muk",
 		de: "Sleimok"
 	},
 
@@ -90,26 +91,28 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			foil: "galaxy",
+			subtype: "1999-2000-copyright",
 			thirdParty: {
-				cardmarket: 273874,
+				cardmarket: 273889,
+				tcgplayer: 106530
+			}
+		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 273889,
 				tcgplayer: 106530
 			}
 		},
 		{
 			type: "normal",
 			stamp: ["1st-edition"],
-			foil: "galaxy",
 			thirdParty: {
-				cardmarket: 273874,
+				cardmarket: 273889,
 				tcgplayer: 106530
 			}
 		},
-		{
-			type: "normal",
-			subtype: "1999-2000-copyright"
-		}
-	]
+	],
 }
 
 export default card

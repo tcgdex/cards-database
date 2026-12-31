@@ -100,10 +100,22 @@ const card: Card = {
 		de: "Es kann in Schwärmen auftauchen. Während seines rasanten Fluges sticht es mit dem Giftstachel an seinem Hinterteil zu."
 	},
 
-	thirdParty: {
-		cardmarket: 293364,
-		tcgplayer: 124020
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293364,
+				tcgplayer: 124020
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293364,
+				tcgplayer: 124020
+			}
+		},
+	]
 }
 
 export default card

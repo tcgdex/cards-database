@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Nidoqueen",
 		fr: "Nidoqueen",
+		es: "Nidoqueen",
 		it: "Nidoqueen",
 		de: "Nidoqueen"
 	},
@@ -100,7 +101,7 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			stamp: ["1st-edition"],
+			subtype: "missing-expansion-symbol",
 			thirdParty: {
 				cardmarket: 273804,
 				tcgplayer: 45133
@@ -108,8 +109,12 @@ const card: Card = {
 		},
 		{
 			type: "holo",
-			subtype: "missing-expansion-symbol",
-		}
+			stamp: ["1st-edition"],
+			thirdParty: {
+				cardmarket: 273804,
+				tcgplayer: 45133
+			}
+		},
 	],
 }
 

@@ -6,12 +6,9 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		de: "Seeper",
 		en: "Horsea",
 		fr: "Hypotrempe",
-		es: "Horsea",
-		it: "Horsea",
-		pt: "Horsea",
-		de: "Seeper"
 	},
 
 	rarity: "Promo",
@@ -26,10 +23,6 @@ const card: Card = {
 		name: {
 			en: "Hook",
 			fr: "Crochet",
-			es: "Garfio",
-			it: "Uncino",
-			pt: "Gancho",
-			de: "Haken"
 		},
 
 		damage: 20
@@ -46,6 +39,7 @@ const card: Card = {
 	illustrator: "MAHOU",
 	description: {
 		en: "They swim with dance-like motions and cause whirlpools to form. Horsea compete to see which of them can generate the biggest whirlpool.",
+		fr: "Hypotrempe crée des tourbillons en dansant sous l'eau. Il s'amuse à comparer la taille des remous qu'il fait avec ceux de ses congénères.",
 	},
 	variants: [
 		{

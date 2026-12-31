@@ -13,10 +13,16 @@ const card: Card = {
 	illustrator: "5ban Graphics",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [939],
 	hp: 280,
 	types: ["Lightning"],
+
+	evolveFrom: {
+		ja: "ナンジャモのズピカ"
+	},
+
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -28,28 +34,27 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の番に何回でも使える。自分の手札から「基本エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。",
+			ja: "自分の番に何回でも使える。自分の手札から「基本{L}エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。",
 			'zh-tw': "在自己的回合時，可不限次數使用。從自己的手牌選擇1張「基本【雷】能量」卡，附於自己的「奇樹的寶可夢」身上。",
 			'zh-cn': "在自己的回合時，可不限次數使用。從自己的手牌選擇1張「基本【雷】能量」卡，附於自己的「奇樹的寶可夢」身上。"
 		}
 	}],
 
 	attacks: [{
-		cost: ["Lightning", "Lightning", "Lightning", "Colorless"],
-
 		name: {
 			ja: "サンダーボルト",
 			'zh-tw': "閃電伏特",
 			'zh-cn': "閃電伏特"
 		},
 
-		damage: 230,
-
 		effect: {
 			ja: "次の自分の番、このポケモンはワザが使えない。",
 			'zh-tw': "在下個自己的回合，這隻寶可夢無法使用招式。",
 			'zh-cn': "在下個自己的回合，這隻寶可夢無法使用招式。"
-		}
+		},
+
+		damage: 230,
+		cost: ["Lightning", "Lightning", "Lightning", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -57,18 +62,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807617,
 				tcgplayer: 614881,
+				cardtrader: 314951,
 			},
 		},
-	],
-
-	retreat: 2,
-	regulationMark: "I"
+	]
 }
 
 export default card

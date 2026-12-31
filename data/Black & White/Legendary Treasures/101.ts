@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Weißes Kyurem-EX",
 		en: "White Kyurem-EX",
 	},
 
@@ -66,9 +67,15 @@ const card: Card = {
 
 	retreat: 3,
 
-	thirdParty: {
-		cardmarket: 281252
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281252,
+				tcgplayer: 90591
+			}
+		},
+	],
 }
 
 export default card

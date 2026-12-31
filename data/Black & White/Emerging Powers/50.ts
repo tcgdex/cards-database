@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Headbutt",
 				fr: "Coup d'Boule",
-				de: "Kopfnuss"
+				de: "Kopfnuss",
+				it: "Bottintesta",
+				es: "Golpe Cabeza"
 			},
 
 			damage: 10,
@@ -50,7 +52,9 @@ const card: Card = {
 			name: {
 				en: "Reckless Charge",
 				fr: "Attaque Imprudente",
-				de: "Waghalsiger Sturmangriff"
+				de: "Waghalsiger Sturmangriff",
+				it: "Carica Avventata",
+				es: "Carga Descuidada"
 			},
 			effect: {
 				en: "This Pokémon does 10 damage to itself.",
@@ -76,10 +80,24 @@ const card: Card = {
 		de: "Wurde vor 100 Jahren nach einem großen Erdbeben in einer Erdspalte entdeckt. Es trägt eine Energiesphäre in sich."
 	},
 
-	thirdParty: {
-		cardmarket: 280014,
-		tcgplayer: 88806
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 280015,
+				tcgplayer: 88806,
+				cardtrader: 118198
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280015,
+				tcgplayer: 88806,
+				cardtrader: 118198
+			}
+		},
+	],
 }
 
 export default card

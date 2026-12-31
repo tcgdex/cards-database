@@ -74,12 +74,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436269,
+				tcgplayer: 208299,
+				cardtrader: 129065
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436269,
+				tcgplayer: 208299,
+				cardtrader: 129065
+			}
+		}
+	],
 
 	description: {
 		en: "It whirls around in the wind while singing a joyous song. This delightful display has charmed many into raising this Pokémon.",
@@ -87,11 +99,6 @@ const card: Card = {
 	},
 
 	dexId: [829],
-
-	thirdParty: {
-		cardmarket: 436269,
-		tcgplayer: 208299
-	}
 }
 
 export default card

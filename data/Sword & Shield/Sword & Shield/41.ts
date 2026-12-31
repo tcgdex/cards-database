@@ -91,22 +91,29 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436359,
+				tcgplayer: 208340,
+				cardtrader: 129105
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436359,
+				tcgplayer: 208340,
+				cardtrader: 129105
+			}
+		}
+	],
 
 	description: {
 		en: "Its shell is extremely hard. It cannot be shattered, even with a bomb. The shell opens only when it is attacking.",
 		de: "Seine Schale ist extrem hart und kann nicht einmal durch eine Bombe zerschmettert werden. Sie öffnet sich nur, wenn es angreift."
 	},
-
-	thirdParty: {
-		cardmarket: 436359,
-		tcgplayer: 208340
-	}
 }
 
 export default card

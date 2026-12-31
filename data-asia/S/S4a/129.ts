@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヒトツキ",
 		'zh-tw': "獨劍鞘"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "大昔 この 剣に よって 殺された 人間の 魂が ヒトツキの 魂に なっている。",
 		'zh-tw': "很久以前因這把劍而喪命之人的靈魂成為了獨劍鞘的靈魂。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "スライスブレード",
 			'zh-tw': "利刃切割"
 		},
 
@@ -39,7 +42,9 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "D"
+	regulationMark: "D",
+	rarity: "None",
+	dexId: [679]
 }
 
 export default card

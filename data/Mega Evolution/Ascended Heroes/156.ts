@@ -65,6 +65,7 @@ const card: Card = {
 
 	description: {
 		en: "Even a robust wrestler will become dizzy and unable to stand when exposed to its 200,000-hertz ultrasonic waves.",
+		fr: "Les ultrasons à 200 000 Hz qu'il émet peuvent étourdir même les plus robustes des lutteurs ou des lutteuses.",
 		de: "Die 200 000 Hz hohen Ultraschallwellen dieses Pokémon machen selbst einen gestandenen Ringer schwindelig und zwingen ihn in die Knie."
 	},
 
@@ -73,7 +74,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869767,
-			tcgplayer: 675968
+			tcgplayer: 675968,
+			cardtrader: 370794
 		}
 	},
 	{
@@ -81,7 +83,8 @@ const card: Card = {
 		foil: "friendball",
 		thirdParty: {
 			cardmarket: 870380,
-			tcgplayer: 676974
+			tcgplayer: 676974,
+			cardtrader: 371065
 		}
 	},
 	{
@@ -89,7 +92,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870379,
-			tcgplayer: 677114
+			tcgplayer: 677114,
+			cardtrader: 371206
 		}
 	},
 ],

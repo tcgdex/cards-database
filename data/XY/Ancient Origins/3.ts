@@ -92,11 +92,24 @@ const card: Card = {
 	description: {
 		en: "It has the world's largest petals. With every step, the petals shake out heavy clouds of toxic pollen.",
 	},
-
-	thirdParty: {
-		cardmarket: 284184,
-		tcgplayer: 100615
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284184,
+				tcgplayer: 100615,
+				cardtrader: 109853
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284184,
+				tcgplayer: 100615,
+				cardtrader: 109853
+			}
+		}
+	],
 }
 
 export default card

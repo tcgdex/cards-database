@@ -93,6 +93,7 @@ const card: Card = {
 
 	description: {
 		en: "It clings to branches and ceilings using its threads and moves without a sound. It takes out its prey before the prey even notices it.",
+		fr: "Ce Pokémon s'accroche aux branches ou aux plafonds grâce à son fil et se déplace en silence. Il élimine ses proies sans qu'elles le remarquent.",
 		de: "Spinsidias hängt sich mit seinem Faden an Äste oder Decken und bewegt sich lautlos. Es erlegt seine Beute, bevor diese es bemerken kann."
 	},
 
@@ -101,7 +102,8 @@ const card: Card = {
 		type: "holo",
 		thirdParty: {
 			cardmarket: 869630,
-			tcgplayer: 675831
+			tcgplayer: 675831,
+			cardtrader: 370658
 		}
 	},
 	{
@@ -109,7 +111,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870167,
-			tcgplayer: 677008
+			tcgplayer: 677008,
+			cardtrader: 371099
 		}
 	},
 	{
@@ -117,7 +120,8 @@ const card: Card = {
 		foil: "team-rocket",
 		thirdParty: {
 			cardmarket: 870168,
-			tcgplayer: 676868
+			tcgplayer: 676868,
+			cardtrader: 370958
 		}
 	},
 ],

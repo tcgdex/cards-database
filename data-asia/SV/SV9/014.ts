@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 130,
 	types: ["Fire"],
 
+	evolveFrom: {
+		ja: "ブーバー"
+	},
+
 	description: {
 		ja: "腕の先から 摂氏２０００度の 火の玉を 撃ちだすとき 体は 熱のため ほのかに 白くなる。",
 		'zh-tw': "從手腕前端射出 攝氏２０００度的火球時， 身體會因高溫而微微泛白。",
@@ -42,21 +46,20 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fire", "Fire", "Colorless"],
-
 		name: {
 			ja: "やきこがす",
 			'zh-tw': "灼燒",
 			'zh-cn': "灼燒"
 		},
 
-		damage: 90,
-
 		effect: {
 			ja: "コインを1回投げオモテなら、相手のバトルポケモンをやけどにする。",
 			'zh-tw': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【灼傷】。",
 			'zh-cn': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【灼傷】。"
-		}
+		},
+
+		damage: 90,
+		cost: ["Fire", "Fire", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -64,18 +67,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 2,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
 				cardmarket: 807601,
 				tcgplayer: 614865,
+				cardtrader: 317075,
 			},
 		},
 	],
-
-	retreat: 2,
-	regulationMark: "I",
 }
 
 export default card

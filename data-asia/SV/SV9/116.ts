@@ -9,12 +9,18 @@ const card: Card = {
 	},
 
 	illustrator: "N-DESIGN Inc.",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [473],
 	hp: 340,
 	types: ["Fighting"],
+
+	evolveFrom: {
+		ja: "イノムー"
+	},
+
 	stage: "Stage2",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -29,17 +35,16 @@ const card: Card = {
 	}],
 
 	attacks: [{
-		cost: ["Fighting", "Fighting"],
-
 		name: {
 			ja: "とどろくこうしん"
 		},
 
-		damage: "180＋",
-
 		effect: {
 			ja: "自分のベンチの2進化ポケモンの数×40ダメージ追加。"
-		}
+		},
+
+		damage: "180+",
+		cost: ["Fighting", "Fighting"]
 	}],
 
 	weaknesses: [{
@@ -47,17 +52,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 4,
+
+	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			thirdParty: {
 				cardmarket: 807703,
 				tcgplayer: 614992,
+				cardtrader: 318629,
 			},
 		},
 	],
-
-	retreat: 4,
 }
 
 export default card

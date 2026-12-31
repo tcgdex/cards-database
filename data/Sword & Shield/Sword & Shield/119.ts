@@ -91,12 +91,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: false,
-		reverse: true,
-		holo: true,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436704,
+				tcgplayer: 208429,
+				cardtrader: 129250
+			}
+		},
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 436704,
+				tcgplayer: 208429,
+				cardtrader: 129250
+			}
+		}
+	],
 
 	description: {
 		en: "It evolved after experiencing numerous fights. While crossing its arms, it lets out a shout that would make any opponent flinch.",
@@ -104,11 +116,6 @@ const card: Card = {
 	},
 
 	dexId: [862],
-
-	thirdParty: {
-		cardmarket: 436704,
-		tcgplayer: 208429
-	}
 }
 
 export default card

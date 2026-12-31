@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Phanpy",
 		fr: "Phanpy",
+		es: "Phanpy",
 		de: "Phanpy"
 	},
 
@@ -81,7 +82,7 @@ const card: Card = {
 		},
 		{
 			type: "normal",
-			stamp: ["ross-cawthorn"],
+			stamp: ["ross-cawthon"],
 			thirdParty: {
 				tcgplayer: 480431,
 				cardmarket: 279049

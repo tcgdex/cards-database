@@ -36,7 +36,9 @@ const card: Card = {
 			name: {
 				en: "Charge",
 				fr: "Chargeur",
-				de: "Ladevorgang"
+				de: "Ladevorgang",
+				it: "Sottocarica",
+				es: "Carga"
 			},
 			effect: {
 				en: "Search your deck for a Lightning Energy card and attach it to this Pokémon. Shuffle your deck afterward.",
@@ -54,7 +56,9 @@ const card: Card = {
 			name: {
 				en: "Disaster Volt",
 				fr: "Éclair Désastre",
-				de: "Stromschwall"
+				de: "Stromschwall",
+				it: "Elettrodisastro",
+				es: "Voltio Catastrófico"
 			},
 			effect: {
 				en: "Discard an Energy attached to this Pokémon.",
@@ -80,10 +84,24 @@ const card: Card = {
 		de: "Es greift mit elektrischer Ladung aus den Dornen seiner Rute an und bombardiert Einall aus der Luft mit Blitzen."
 	},
 
-	thirdParty: {
-		cardmarket: 280000,
-		tcgplayer: 89903
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 280000,
+				tcgplayer: 89903,
+				cardtrader: 118167
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280000,
+				tcgplayer: 89903,
+				cardtrader: 118167
+			}
+		},
+	],
 }
 
 export default card

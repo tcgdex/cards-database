@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Water"],
-
 		name: {
 			ja: "いっしょにおよぐ",
 			'zh-tw': "一起游水",
@@ -38,17 +36,17 @@ const card: Card = {
 			ja: "自分の山札から「カスミのポケモン」を3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇最多3張「小霞的寶可夢」，在給對手看過後加入手牌。並且重洗牌庫。",
 			'zh-cn': "從自己的牌庫選擇最多3張「小霞的寶可夢」，在給對手看過後加入手牌。並且重洗牌庫。"
-		}
+		},
+		cost: ["Water"]
 	}, {
-		cost: ["Water", "Colorless"],
-
 		name: {
 			ja: "なみのり",
 			'zh-tw': "衝浪",
 			'zh-cn': "衝浪"
 		},
 
-		damage: 60
+		damage: 60,
+		cost: ["Water", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -57,7 +55,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816680,
+				tcgplayer: 623273,
+				cardtrader: 324722,
+			},
+		},
+	]
 }
 
 export default card

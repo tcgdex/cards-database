@@ -32,7 +32,7 @@ const card: Card = {
 			effect: {
 				en: "Flip 3 coins. This attack does 10 damage times the number of heads.",
 			},
-			damage: 10,
+			damage: "10x",
 
 		},
 		{
@@ -67,10 +67,11 @@ const card: Card = {
 		{
 			type: "normal",
 			thirdParty: {
-				cardmarket: 274005
+				cardmarket: 274005,
+				tcgplayer: 106357
 			}
-		}
-	]
+		},
+	],
 }
 
 export default card

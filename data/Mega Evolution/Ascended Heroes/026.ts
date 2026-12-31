@@ -37,8 +37,8 @@ const card: Card = {
 		},
 
 		effect: {
-			en: "Once during your turn, you may attach up to 2 Basic {R} Energy cards from your hand to 1 of your Benched Ethan's Pokémon.",
-			fr: "Une fois pendant votre tour, vous pouvez attacher jusqu'à 2 cartes Énergie {R} de base de votre main à l'un de vos Pokémon de Luth de Banc.",
+			en: "Once during your turn, you may attach up to 2 Basic {R} Energy cards from your hand to 1 of your Benched Ethan’s Pokémon.",
+			fr: "Une fois pendant votre tour, vous pouvez attacher jusqu’à 2 cartes Énergie {R} de base de votre main à l’un de vos Pokémon de Luth de Banc.",
 			es: "Una vez durante tu turno, puedes unir hasta 2 cartas de Energía {R} Básica de tu mano a uno de tus Pokémon de Eco en Banca.",
 			'es-mx': "Una vez durante tu turno, puedes unir hasta 2 cartas de Energía {R} Básica de tu mano a 1 de tus Pokémon de Ethan en Banca.",
 			de: "Einmal während deines Zuges kannst du bis zu 2 Basis-{R}-Energiekarten aus deiner Hand an 1 Klarins Pokémon auf deiner Bank anlegen.",
@@ -87,7 +87,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				cardmarket: 869637,
-				tcgplayer: 675838
+				tcgplayer: 675838,
+				cardtrader: 370664
 			}
 		}
 	],

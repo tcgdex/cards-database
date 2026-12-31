@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Pichu",
 		fr: "Pichu",
+		es: "Pichu",
 		de: "Pichu"
 	},
 
@@ -96,7 +97,7 @@ const card: Card = {
 		},
 		{
 			type: "normal",
-			stamp: ["ross-cawthorn"],
+			stamp: ["ross-cawthon"],
 			thirdParty: {
 				tcgplayer: 480432,
 				cardmarket: 868170

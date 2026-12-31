@@ -99,11 +99,24 @@ const card: Card = {
 	description: {
 		en: "It has a psychic power that enables it to distort the space around it and see into the future.",
 	},
-
-	thirdParty: {
-		cardmarket: 284234,
-		tcgplayer: 101475
-	}
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 284234,
+				tcgplayer: 101475,
+				cardtrader: 109943
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 284234,
+				tcgplayer: 101475,
+				cardtrader: 109943
+			}
+		}
+	],
 }
 
 export default card

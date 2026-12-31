@@ -26,8 +26,6 @@ const card: Card = {
 	stage: "Basic",
 
 	attacks: [{
-		cost: ["Colorless"],
-
 		name: {
 			ja: "みずかぐら",
 			'zh-tw': "水之神樂",
@@ -35,26 +33,26 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の山札から「基本エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
+			ja: "自分の山札から「基本{W}エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇1張「基本【水】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。",
 			'zh-cn': "從自己的牌庫選擇1張「基本【水】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。"
-		}
+		},
+		cost: ["Colorless"]
 	}, {
-		cost: ["Water", "Water", "Colorless"],
-
 		name: {
 			ja: "バブルドレイン",
 			'zh-tw': "泡沫吸取",
 			'zh-cn': "泡沫吸取"
 		},
 
-		damage: 100,
-
 		effect: {
 			ja: "このポケモンのHPを「30」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「30」HP。",
 			'zh-cn': "將這隻寶可夢恢復「30」HP。"
-		}
+		},
+
+		damage: 100,
+		cost: ["Water", "Water", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -63,7 +61,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 816686,
+				tcgplayer: 623279,
+				cardtrader: 322789,
+			},
+		},
+	]
 }
 
 export default card

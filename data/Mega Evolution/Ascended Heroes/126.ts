@@ -87,6 +87,7 @@ const card: Card = {
 
 	description: {
 		en: "Feared and loathed by many, it is believed to bring misfortune to all those who see it at night.",
+		fr: "Ce Pokémon redouté et peu aimé porterait malheur à quiconque l'aperçoit la nuit.",
 		de: "Viele verabscheuen und hassen es, da sie glauben, es bringe Unglück, wenn sie ihm nachts begegnen."
 	},
 
@@ -95,7 +96,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869737,
-			tcgplayer: 675938
+			tcgplayer: 675938,
+			cardtrader: 370764
 		}
 	},
 	{
@@ -103,7 +105,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870333,
-			tcgplayer: 677091
+			tcgplayer: 677091,
+			cardtrader: 371183
 		}
 	},
 	{
@@ -111,7 +114,8 @@ const card: Card = {
 		foil: "team-rocket",
 		thirdParty: {
 			cardmarket: 870334,
-			tcgplayer: 676951
+			tcgplayer: 676951,
+			cardtrader: 371042
 		}
 	},
 ],

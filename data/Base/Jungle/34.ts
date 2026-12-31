@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Dodrio",
 		fr: "Dodrio",
+		es: "Dodrio",
 		it: "Dodrio",
 		de: "Dodri"
 	},
@@ -112,7 +113,7 @@ const card: Card = {
 				cardmarket: 273831,
 				tcgplayer: 45137
 			}
-		}
+		},
 	],
 }
 

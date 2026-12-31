@@ -69,12 +69,24 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436644,
+				tcgplayer: 208414,
+				cardtrader: 129224
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436644,
+				tcgplayer: 208414,
+				cardtrader: 129224
+			}
+		}
+	],
 
 	description: {
 		en: "Loads weighing up to 50 times as much as its own body weight pose no issue for this Pokémon. It's skilled at making use of mud.",
@@ -82,11 +94,6 @@ const card: Card = {
 	},
 
 	dexId: [749],
-
-	thirdParty: {
-		cardmarket: 436644,
-		tcgplayer: 208414
-	}
 }
 
 export default card

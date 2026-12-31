@@ -73,6 +73,7 @@ const card: Card = {
 
 	description: {
 		en: "It uses its long tongue to taunt opponents. Once the opposition is enraged, this Pokémon hurls itself at the opponent, tackling them forcefully.",
+		fr: "Il provoque ses adversaires avec sa longue langue pour les mettre en colère avant de les plaquer au sol avec un puissant tacle.",
 		de: "Mit seiner langen Zunge provoziert es seine Beute, bis diese vor Wut kocht. Danach rammt es sie mit voller Wucht."
 	},
 
@@ -81,7 +82,8 @@ const card: Card = {
 		type: "normal",
 		thirdParty: {
 			cardmarket: 869742,
-			tcgplayer: 675943
+			tcgplayer: 675943,
+			cardtrader: 370769
 		}
 	},
 	{
@@ -89,7 +91,8 @@ const card: Card = {
 		foil: "duskball",
 		thirdParty: {
 			cardmarket: 870344,
-			tcgplayer: 676956
+			tcgplayer: 676956,
+			cardtrader: 371047
 		}
 	},
 	{
@@ -97,7 +100,8 @@ const card: Card = {
 		foil: "energy",
 		thirdParty: {
 			cardmarket: 870343,
-			tcgplayer: 677096
+			tcgplayer: 677096,
+			cardtrader: 371188
 		}
 	},
 ],

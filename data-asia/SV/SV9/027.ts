@@ -17,6 +17,10 @@ const card: Card = {
 	hp: 100,
 	types: ["Lightning"],
 
+	evolveFrom: {
+		ja: "ナンジャモのビリリダマ"
+	},
+
 	description: {
 		ja: "電気エネルギーを 溜めこむほど 高速で 動けるようになるが そのぶん 爆発 しやすい。",
 		'zh-tw': "雖然儲存的電能越多， 移動的速度也會變得越快， 但同時也會變得更容易爆炸。",
@@ -26,8 +30,6 @@ const card: Card = {
 	stage: "Stage1",
 
 	attacks: [{
-		cost: ["Lightning", "Lightning"],
-
 		name: {
 			ja: "どきどきボム",
 			'zh-tw': "怦怦炸彈",
@@ -38,17 +40,17 @@ const card: Card = {
 			ja: "このポケモンに100ダメージ。コインを1回投げオモテなら、相手のバトルポケモンをきぜつさせる。",
 			'zh-tw': "這隻寶可夢受到100點傷害。擲1次硬幣若為正面，則將對手的戰鬥寶可夢【昏厥】。",
 			'zh-cn': "這隻寶可夢受到100點傷害。擲1次硬幣若為正面，則將對手的戰鬥寶可夢【昏厥】。"
-		}
+		},
+		cost: ["Lightning", "Lightning"]
 	}, {
-		cost: ["Lightning", "Lightning", "Colorless"],
-
 		name: {
 			ja: "ライトニングボール",
 			'zh-tw': "雷電球",
 			'zh-cn': "雷電球"
 		},
 
-		damage: 100
+		damage: 100,
+		cost: ["Lightning", "Lightning", "Colorless"]
 	}],
 
 	weaknesses: [{
@@ -56,18 +58,19 @@ const card: Card = {
 		value: "×2"
 	}],
 
+	retreat: 0,
+	regulationMark: "I",
+
 	variants: [
 		{
 			type: "normal",
 			thirdParty: {
 				cardmarket: 807614,
 				tcgplayer: 614878,
+				cardtrader: 317083,
 			},
 		},
-	],
-
-	retreat: 0,
-	regulationMark: "I"
+	]
 }
 
 export default card

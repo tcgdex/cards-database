@@ -3,6 +3,7 @@ import Set from '../Legendary Treasures'
 
 const card: Card = {
 	name: {
+		de: "Flambirex",
 		en: "Emboar",
 	},
 
@@ -69,10 +70,22 @@ const card: Card = {
 		en: "It can throw a fire punch by setting its fists on fire with its fiery chin. It cares deeply about its friends.",
 	},
 
-	thirdParty: {
-		cardmarket: 281178,
-		tcgplayer: 85186
-	}
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 281178,
+				tcgplayer: 85186
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 281178,
+				tcgplayer: 85186
+			}
+		},
+	],
 }
 
 export default card

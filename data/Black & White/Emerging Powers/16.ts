@@ -29,7 +29,9 @@ const card: Card = {
 	evolveFrom: {
 		en: "Deerling",
 		fr: "Vivaldaim",
-		de: "Sesokitz"
+		de: "Sesokitz",
+		it: "Deerling",
+		es: "Deerling"
 	},
 
 	stage: "Stage1",
@@ -43,7 +45,9 @@ const card: Card = {
 			name: {
 				en: "Push Down",
 				fr: "Renversement",
-				de: "Runterdrücken"
+				de: "Runterdrücken",
+				it: "Spintonare",
+				es: "Oprimir"
 			},
 			effect: {
 				en: "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon.",
@@ -61,7 +65,9 @@ const card: Card = {
 			name: {
 				en: "Take Down",
 				fr: "Bélier",
-				de: "Bodycheck"
+				de: "Bodycheck",
+				it: "Riduttore",
+				es: "Derribo"
 			},
 			effect: {
 				en: "This Pokémon does 20 damage to itself.",
@@ -94,10 +100,24 @@ const card: Card = {
 		de: "Je nach Jahreszeit wächst eine andere Pflanze auf seinem Geweih. Exemplare mit prächtiger Krone führen die Herde an."
 	},
 
-	thirdParty: {
-		cardmarket: 279981,
-		tcgplayer: 88942
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 279981,
+				tcgplayer: 88942,
+				cardtrader: 118129
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 279981,
+				tcgplayer: 88942,
+				cardtrader: 118129
+			}
+		},
+	],
 }
 
 export default card

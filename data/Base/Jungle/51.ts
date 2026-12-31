@@ -5,6 +5,7 @@ const card: Card = {
 	name: {
 		en: "Eevee",
 		fr: "Évoli",
+		es: "Eevee",
 		it: "Eevee",
 		de: "Evoli"
 	},
@@ -106,6 +107,10 @@ const card: Card = {
 				cardmarket: 273848,
 				tcgplayer: 45154
 			}
+		},
+		{
+			type: "normal",
+			stamp: ["d-edition-error"]
 		}
 	],
 }

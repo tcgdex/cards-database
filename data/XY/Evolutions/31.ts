@@ -100,10 +100,22 @@ const card: Card = {
 		de: "Dieses Pokémon hat einen geometrischen Körper. Aufgrund seines Körpers vermuten die Einheimischen, es sei außerirdischen Ursprungs."
 	},
 
-	thirdParty: {
-		cardmarket: 293388,
-		tcgplayer: 124044
-	}
+	variants: [
+		{
+			type: 'normal',
+			thirdParty: {
+				cardmarket: 293388,
+				tcgplayer: 124044
+			}
+		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 293388,
+				tcgplayer: 124044
+			}
+		},
+	]
 }
 
 export default card

@@ -69,12 +69,24 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
-	variants: {
-		normal: true,
-		reverse: true,
-		holo: false,
-		firstEdition: false
-	},
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 436659,
+				tcgplayer: 208417,
+				cardtrader: 129230
+			}
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 436659,
+				tcgplayer: 208417,
+				cardtrader: 129230
+			}
+		}
+	],
 
 	description: {
 		en: "As it digs, it swallows sand and stores it in its neck pouch. The pouch can hold more than 17 pounds of sand.",
@@ -82,11 +94,6 @@ const card: Card = {
 	},
 
 	dexId: [843],
-
-	thirdParty: {
-		cardmarket: 436654,
-		tcgplayer: 208417
-	}
 }
 
 export default card
