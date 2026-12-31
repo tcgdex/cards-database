@@ -116,4 +116,14 @@ As of February 2021, the v1 API is no longer supported.
 
 This database is not produced, endorsed, supported or affiliated with Nintendo or The Pokémon Company
 
-The Database is licensed under the MIT License. A copy of the license is available in [LICENSE](./LICENSE)
+The Database and API are licensed under the MIT License. A copy of the license is available in [LICENSE](./LICENSE)
+
+### 3rd Party Licenses
+#### Images
+All images (card/logo/symbols...) are property of their respective copyright holders, TCGdex does not claim ownership of the images used and are unable to provide permission to use them in any way or form.
+
+#### TCGPlayer
+Is controlled by their terms of service. TCGdex does not claim ownership of the tcgplayer pricing data used and is unable to provide permission to use them in any way or form. tcgplayer pricing is collected through [Tcgcsv](https://tcgcsv.com/faq) a 3rd party service that collects pricing data from the TCGPlayer api and provides it in a CSV format.
+
+#### Cardmarket
+Is controlled by their terms of service. TCGdex does not claim ownership of the cardmarket pricing data used and is unable to provide permission to use them in any way or form. Cardmarket pricing is downloaded from their publicly provided Price Guide csvs
