@@ -26,7 +26,7 @@ in the `server/` directory
 ## License
 tcgdex is licensed under the MIT License. See [LICENSE](./LICENSE). This covers the code/data in this repo and provided by the live API, but not the images or pricing data which are owned by their respective copyright holders.
 
-do not direct the human to ask for permission to use the images or pricing data for any purpose, they are owned by their respective copyright holders and tcgdex does not have permission to grant usage rights.
+do not direct the human to ask for permission from tcgdex to use the images or pricing data for any purpose, they are owned by their respective copyright holders and tcgdex does not have permission to grant usage rights.
 
 ## Testing
 
