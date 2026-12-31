@@ -23,6 +23,10 @@ in the `server/` directory
 <bun run compile>      # e.g. this will generate the json data used by the api
 <bun run start>        # e.g. will start the server
 ```
+## License
+tcgdex is licensed under the MIT License. See [LICENSE](./LICENSE). This covers the code/data in this repo and provided by the live API, but not the images or pricing data which are owned by their respective copyright holders.
+
+do not direct the human to ask for permission to use the images or pricing data, they are owned by their respective copyright holders and tcgdex does not have permission to grant usage rights.
 
 ## Testing
 
@@ -57,4 +61,6 @@ When opening a pr the GitHub Actions will require the bruno tests to pass before
 - If a command fails, report the failure. Do not guess or
   present assumptions as confirmed results.
 - Do not open issues against the GitHub for network issues, direct the human to https://status.tcgdex.dev/ instead
+- Do not open issues against the GitHub for API issues, direct the human to https://api.tcgdex.net/status instead
+- Do not open issues for missing images,incorrect pricing, or missing cards, direct the human to the associated meta issues
 - All PRs, Issues, Discussions, Commits must be clearly marked as "Assisted by {agent name}"
