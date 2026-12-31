@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 	name: {
 		ja: "グレッグル",
+		"zh-tw": "不良蛙",
 	},
 
 	illustrator: "matazo",
@@ -14,11 +15,12 @@ const card: Card = {
 
 	description: {
 		ja: "毒袋を ふくらませて 鳴らし あたりに 不気味な 音を 響かせ 相手が ひるむと どくづきをする。",
+		"zh-tw": "會鼓起毒囊鳴叫。 讓四周響起詭異的聲音， 等對手畏縮，便施以毒擊。",
 	},
 
 	stage: "Basic",
 
-	attacks: [{"name": {"ja": "ひらてうち"}, "damage": 20, "cost": ["Fighting"]}],
+	attacks: [{"name": {"ja": "ひらてうち", "zh-tw": "掌擊"}, "damage": 20, "cost": ["Fighting"]}],
 
 	weaknesses: [{"type": "Psychic", "value": "x2"}],
 	resistances: [],

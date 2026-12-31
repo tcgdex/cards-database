@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 	name: {
 		ja: "ドクロッグ",
+		"zh-tw": "毒骷蛙",
 	},
 
 	illustrator: "Hasuno",
@@ -14,11 +15,12 @@ const card: Card = {
 
 	description: {
 		ja: "柔らかい 体で 相手の 攻撃を かわしながら ふところに 飛び込み 毒の トゲを 突き刺す。",
+		"zh-tw": "會一邊靠柔軟的身體閃避攻擊， 一邊往對手的懷裡衝過去， 然後用帶毒的尖刺猛戳。",
 	},
 
 	stage: "Stage1",
 
-	attacks: [{"name": {"ja": "とつげき"}, "damage": 70, "cost": ["Fighting"], "effect": {"ja": "このポケモンにも20ダメージ。"}}],
+	attacks: [{"name": {"ja": "とつげき", "zh-tw": "突擊"}, "damage": 70, "cost": ["Fighting"], "effect": {"ja": "このポケモンにも20ダメージ。", "zh-tw": "這隻寶可夢也受到20點傷害。"}}],
 
 	weaknesses: [{"type": "Psychic", "value": "x2"}],
 	resistances: [],
@@ -27,6 +29,7 @@ const card: Card = {
 
 	evolveFrom: {
 		ja: "グレッグル",
+		"zh-tw": "不良蛙",
 	},
 
 	retreat: 1,

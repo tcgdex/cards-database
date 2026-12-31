@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 	name: {
 		ja: "メガアブソルex",
+		"zh-tw": "超級阿勃梭魯ex",
 	},
 
 	illustrator: "aky CG Works",
@@ -18,7 +19,7 @@ const card: Card = {
 
 	stage: "Basic",
 
-	attacks: [{"name": {"ja": "デスピリオド"}, "cost": ["Darkness", "Colorless"], "effect": {"ja": "相手のバトルポケモンにのっているダメカンが6個なら、そのポケモンをきぜつさせる。"}}, {"name": {"ja": "あくのかぎづめ"}, "damage": 200, "cost": ["Darkness", "Darkness", "Colorless"], "effect": {"ja": "相手の手札を見て、その中からカードを1枚選び、トラッシュする。"}}],
+	attacks: [{"name": {"ja": "デスピリオド", "zh-tw": "死亡終局"}, "cost": ["Darkness", "Colorless"], "effect": {"ja": "相手のバトルポケモンにのっているダメカンが6個なら、そのポケモンをきぜつさせる。", "zh-tw": "若對手的戰鬥寶可夢身上放置的傷害指示物為6個，則將那隻寶可夢【昏厥】。"}}, {"name": {"ja": "あくのかぎづめ", "zh-tw": "惡之鉤爪"}, "damage": 200, "cost": ["Darkness", "Darkness", "Colorless"], "effect": {"ja": "相手の手札を見て、その中からカードを1枚選び、トラッシュする。", "zh-tw": "查看對手的手牌，從其中選擇1張卡，將其丟棄。"}}],
 
 	weaknesses: [{"type": "Grass", "value": "x2"}],
 	resistances: [],

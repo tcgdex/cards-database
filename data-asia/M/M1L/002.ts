@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 	name: {
 		ja: "フシギソウ",
+		"zh-tw": "妙蛙草",
 	},
 
 	illustrator: "Takumi Wada",
@@ -14,11 +15,12 @@ const card: Card = {
 
 	description: {
 		ja: "太陽の 光を 浴びるほど 体に 力が わいて 背中の つぼみが 育っていく。",
+		"zh-tw": "沐浴在陽光下越久， 身體內會湧出越多力量， 背上的花苞也會漸漸成長。",
 	},
 
 	stage: "Stage1",
 
-	attacks: [{"name": {"ja": "はっぱカッター"}, "damage": 60, "cost": ["Grass", "Grass"]}],
+	attacks: [{"name": {"ja": "はっぱカッター", "zh-tw": "飛葉快刀"}, "damage": 60, "cost": ["Grass", "Grass"]}],
 
 	weaknesses: [{"type": "Fire", "value": "x2"}],
 	resistances: [],
@@ -27,6 +29,7 @@ const card: Card = {
 
 	evolveFrom: {
 		ja: "フシギダネ",
+		"zh-tw": "妙蛙種子",
 	},
 
 	retreat: 3,

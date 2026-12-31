@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 	name: {
 		ja: "むしよけスプレー",
+		"zh-tw": "除蟲噴霧",
 	},
 
 	illustrator: "Studio Bora Inc.",
@@ -12,6 +13,7 @@ const card: Card = {
 
 	effect: {
 		ja: "相手のバトルポケモンをベンチポケモンと入れ替える。［バトル場に出すポケモンは相手が選ぶ。］",
+		"zh-tw": "將對手的戰鬥寶可夢與備戰寶可夢互換。[由對手選擇放置於戰鬥場的寶可夢。]",
 	},
 
 	variants: [{"type": "normal"}],

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 	name: {
 		ja: "マクノシタ",
+		"zh-tw": "幕下力士",
 	},
 
 	illustrator: "Jerky",
@@ -14,11 +15,12 @@ const card: Card = {
 
 	description: {
 		ja: "厳しい 稽古を 繰り返して 強くなる。 どんな 攻撃にも 耐える 根性の ポケモン。",
+		"zh-tw": "會在不斷的嚴格訓練中逐漸變強。 能夠承受任何攻擊， 是很有毅力的寶可夢。",
 	},
 
 	stage: "Basic",
 
-	attacks: [{"name": {"ja": "どつく"}, "damage": 10, "cost": ["Fighting"]}, {"name": {"ja": "がちんこ"}, "damage": 30, "cost": ["Fighting", "Fighting"]}],
+	attacks: [{"name": {"ja": "どつく", "zh-tw": "推擊"}, "damage": 10, "cost": ["Fighting"]}, {"name": {"ja": "がちんこ", "zh-tw": "正面對決"}, "damage": 30, "cost": ["Fighting", "Fighting"]}],
 
 	weaknesses: [{"type": "Psychic", "value": "x2"}],
 	resistances: [],

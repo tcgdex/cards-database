@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 	name: {
 		ja: "コレクレー",
+		"zh-tw": "索財靈",
 	},
 
 	illustrator: "Takeshi Nakamura",
@@ -14,11 +15,12 @@ const card: Card = {
 
 	description: {
 		ja: "およそ１５００年前 宝箱の中で 生まれた。 宝を 盗む 不埒者の 生気を 吸い取る。",
+		"zh-tw": "約１５００年前出生在寶箱裡。 如果有惡棍打算偷走寶藏， 就會被牠吸走精氣。",
 	},
 
 	stage: "Basic",
 
-	attacks: [{"name": {"ja": "ビンタ"}, "damage": 10, "cost": ["Colorless"]}],
+	attacks: [{"name": {"ja": "ビンタ", "zh-tw": "巴掌"}, "damage": 10, "cost": ["Colorless"]}],
 
 	weaknesses: [{"type": "Darkness", "value": "x2"}],
 	resistances: [{"type": "Fighting", "value": "-30"}],
