@@ -131,7 +131,8 @@ const card: Card = {
 			type: "normal",
 			size: "jumbo",
 			thirdParty: {
-				cardmarket: 362859
+				cardmarket: 362859,
+				tcgplayer: 211500
 			},
 		},
 		{
