@@ -20,6 +20,15 @@ const card: Card = {
 	},
 	trainerType: "Item",
 
+	variants: [
+		{
+			type: "normal",
+			stamp: ["1st-place"],
+			thirdParty: {
+				cardmarket: 279943
+			},
+		}
+	]
 }
 
 export default card

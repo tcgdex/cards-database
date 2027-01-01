@@ -69,6 +69,10 @@ const card: Card = {
 	description: {
 		en: "Its nine tails are said to be imbued with a mystic power. It can live for a thousand years.",
 	},
+
+	thirdParty: {
+		cardmarket: 279866
+	},
 }
 
 export default card

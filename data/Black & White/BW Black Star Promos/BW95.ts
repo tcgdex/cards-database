@@ -20,6 +20,15 @@ const card: Card = {
 	},
 	trainerType: "Stadium",
 
+	variants: [
+		{
+			type: "normal",
+			stamp: ["worlds-2013"],
+			thirdParty: {
+				cardmarket: 279889
+			},
+		}
+	]
 }
 
 export default card

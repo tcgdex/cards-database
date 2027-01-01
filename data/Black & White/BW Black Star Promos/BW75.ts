@@ -72,6 +72,16 @@ const card: Card = {
 	description: {
 		en: "With four linked brains, it's more intelligent than a supercomputer, and it uses calculations to analyze foes.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			stamp: ["set-logo"],
+			thirdParty: {
+				cardmarket: 279899
+			},
+		}
+	]
 }
 
 export default card

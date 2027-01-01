@@ -62,8 +62,9 @@ const card: Card = {
 
 	retreat: 2,
 
-
-
+	thirdParty: {
+		cardmarket: 279856
+	},
 }
 
 export default card

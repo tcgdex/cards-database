@@ -70,6 +70,10 @@ const card: Card = {
 	description: {
 		en: "It runs through the narrow tunnels formed by Excadrill and Onix. It uses its sharp claws to catch prey.",
 	},
+
+	thirdParty: {
+		cardmarket: 279902
+	},
 }
 
 export default card

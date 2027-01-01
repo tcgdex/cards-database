@@ -76,6 +76,16 @@ const card: Card = {
 	description: {
 		en: "Having four wings allows it to fly more quickly and quietly so it can sneak up on prey without its noticing.",
 	},
+
+	variants: [
+		{
+			type: "normal",
+			stamp: ["set-logo"],
+			thirdParty: {
+				cardmarket: 279880
+			},
+		}
+	]
 }
 
 export default card

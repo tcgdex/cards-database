@@ -75,6 +75,10 @@ const card: Card = {
 	description: {
 		en: "Lands visited by Landorus grant such bountiful crops that it has been hailed as \"The Guardian of the Fields.\"",
 	},
+
+	thirdParty: {
+		cardmarket: 279909
+	},
 }
 
 export default card

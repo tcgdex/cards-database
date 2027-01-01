@@ -73,6 +73,10 @@ const card: Card = {
 	description: {
 		en: "They raise their heads to intimidate opponents but only give their all when fighting a powerful opponent.",
 	},
+
+	thirdParty: {
+		cardmarket: 279931
+	},
 }
 
 export default card

@@ -71,8 +71,15 @@ const card: Card = {
 	],
 	retreat: 1,
 
-
-
+	variants: [
+		{
+			type: "normal",
+			stamp: ["set-logo"],
+			thirdParty: {
+				cardmarket: 279894
+			},
+		}
+	]
 }
 
 export default card
