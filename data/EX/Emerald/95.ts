@@ -80,7 +80,7 @@ const card: Card = {
 				fr: "Si le Pokémon Défenseur possède une Résistance , cette attaque inflige 60 dégâts plus 40 dégâts supplémentaires.",
 				de: "If the Defending Pokémon has  Resistance, this attack does 60 damage plus 40 more damage."
 			},
-			damage: "60+",
+			damage: 60,
 
 		},
 	],
@@ -94,6 +94,7 @@ const card: Card = {
 
 	
 	retreat: 1,
+	stage: "Stage1",
 
 	thirdParty: {
 		tcgplayer: 87277,
@@ -105,7 +106,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 87277,
-				cardmarket: 276606
+				cardmarket: 276606,
+				cardtrader: 115922
 			},
 		},
 		{
@@ -115,6 +117,14 @@ const card: Card = {
 				tcgplayer: 477551,
 				cardmarket: 871510
 			},
+		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 276606,
+				tcgplayer: 87277,
+				cardtrader: 115922
+			}
 		}
 	],
 }

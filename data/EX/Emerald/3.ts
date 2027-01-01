@@ -123,7 +123,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 85371,
-				cardmarket: 276514
+				cardmarket: 276514,
+				cardtrader: 115743
 			},
 		},
 		{
@@ -131,7 +132,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 85371,
-				cardmarket: 276514
+				cardmarket: 276514,
+				cardtrader: 115743
 			},
 		},
 		{
@@ -145,6 +147,14 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["national-championships", "staff"],
+		},
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 276514,
+				tcgplayer: 85371,
+				cardtrader: 115743
+			}
 		}
 	],
 }

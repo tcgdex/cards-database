@@ -40,7 +40,7 @@ const card: Card = {
 				fr: "Lancez 3 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de faces.",
 				de: "Flip 3 coins. This attack does 10 damage times the number of heads."
 			},
-			damage: "10x",
+			damage: 10,
 
 		},
 	],
@@ -65,7 +65,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84071,
-				cardmarket: 276555
+				cardmarket: 276555,
+				cardtrader: 115825
 			},
 		},
 		{
@@ -73,7 +74,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 84071,
-				cardmarket: 276555
+				cardmarket: 276555,
+				cardtrader: 115825
 			},
 		}
 	],

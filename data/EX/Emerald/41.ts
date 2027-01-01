@@ -45,11 +45,7 @@ const card: Card = {
 
 		},
 		{
-			cost: [
-				"Colorless",
-				"Colorless",
-				"Colorless",
-			],
+			cost: ["Grass", "Colorless", "Colorless", "Colorless"],
 			name: {
 				en: "Skill Dive",
 				fr: "Plongeon contrôlé",
@@ -60,6 +56,7 @@ const card: Card = {
 				fr: "Choisissez 1 des Pokémon de votre adversaire. Cette attaque lui inflige 40 dégâts. (Vous ne pouvez pas appliquer la Faiblesse et la Résistance aux Pokémon de Banc.)",
 				de: "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
 			},
+			damage: 0,
 
 		},
 	],
@@ -91,7 +88,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 89692,
-				cardmarket: 276552
+				cardmarket: 276552,
+				cardtrader: 115819
 			},
 		},
 		{
@@ -99,7 +97,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 89692,
-				cardmarket: 276552
+				cardmarket: 276552,
+				cardtrader: 115819
 			},
 		}
 	],

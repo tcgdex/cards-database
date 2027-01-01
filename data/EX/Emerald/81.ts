@@ -28,14 +28,18 @@ const card: Card = {
 		{
 			type: "normal",
 			thirdParty: {
-				cardmarket: 276592
+				cardmarket: 276592,
+				tcgplayer: 88244,
+				cardtrader: 115899
 			},
 		},
 		{
 			type: "reverse",
 			stamp: ["set-logo"],
 			thirdParty: {
-				cardmarket: 276592
+				cardmarket: 276592,
+				tcgplayer: 88244,
+				cardtrader: 115899
 			},
 		}
 	],

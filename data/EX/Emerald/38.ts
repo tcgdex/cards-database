@@ -49,11 +49,7 @@ const card: Card = {
 
 		},
 		{
-			cost: [
-				"Fire",
-				"Fire",
-				"Colorless",
-			],
+			cost: ["Fire", "Colorless", "Colorless"],
 			name: {
 				en: "Searing Flame",
 				fr: "Flammes calcinantes",
@@ -89,7 +85,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 87770,
-				cardmarket: 276549
+				cardmarket: 276549,
+				cardtrader: 115813
 			},
 		},
 		{
@@ -97,7 +94,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 87770,
-				cardmarket: 276549
+				cardmarket: 276549,
+				cardtrader: 115813
 			},
 		}
 	],

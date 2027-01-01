@@ -104,7 +104,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 97731,
-				cardmarket: 276522
+				cardmarket: 276522,
+				cardtrader: 115759
 			},
 		},
 		{
@@ -112,7 +113,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 97731,
-				cardmarket: 276522
+				cardmarket: 276522,
+				cardtrader: 115759
 			},
 		},
 		{

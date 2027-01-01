@@ -46,7 +46,7 @@ const card: Card = {
 
 		},
 		{
-			cost: ["Colorless", "Colorless", "Colorless", "Colorless"],
+			cost: ["Colorless", "Colorless", "Colorless"],
 			name: {
 				en: "Rock Tumble",
 				fr: "Roule-pierre",
@@ -82,7 +82,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 88733,
-				cardmarket: 276530
+				cardmarket: 276530,
+				cardtrader: 115775
 			},
 		},
 		{
@@ -90,7 +91,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 88733,
-				cardmarket: 276530
+				cardmarket: 276530,
+				cardtrader: 115775
 			},
 		}
 	],

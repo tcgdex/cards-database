@@ -72,6 +72,7 @@ const card: Card = {
 
 	
 	retreat: 1,
+	stage: "Basic",
 
 	thirdParty: {
 		tcgplayer: 84773,
@@ -83,7 +84,8 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 84773,
-				cardmarket: 276604
+				cardmarket: 276604,
+				cardtrader: 115920
 			},
 		},
 		{
@@ -93,6 +95,14 @@ const card: Card = {
 				tcgplayer: 477608,
 				cardmarket: 869537
 			},
+		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 276604,
+				tcgplayer: 84773,
+				cardtrader: 115920
+			}
 		}
 	],
 }

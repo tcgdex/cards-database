@@ -43,11 +43,7 @@ const card: Card = {
 
 		},
 		{
-			cost: [
-				"Colorless",
-				"Fighting",
-				"Fighting",
-			],
+			cost: ["Fighting", "Fighting", "Colorless"],
 			name: {
 				en: "Metal Crush",
 				fr: "Broyage métallique",
@@ -72,6 +68,7 @@ const card: Card = {
 
 	
 	retreat: 3,
+	stage: "Basic",
 
 	thirdParty: {
 		tcgplayer: 88675,
@@ -83,8 +80,17 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 88675,
-				cardmarket: 276610
+				cardmarket: 276610,
+				cardtrader: 115926
 			},
+		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 276610,
+				tcgplayer: 88675,
+				cardtrader: 115926
+			}
 		},
 	],
 }

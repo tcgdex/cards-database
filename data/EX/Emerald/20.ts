@@ -55,7 +55,7 @@ const card: Card = {
 				fr: "Si le Pokémon Défenseur est un Pokémon-ex, cette attaque inflige 30 dégâts plus 30 dégâts supplémentaires.",
 				de: "If the Defending Pokémon is Pokémon-ex, this attack does 30 damage plus 30 more damage."
 			},
-			damage: "30+",
+			damage: 30,
 
 		},
 	],
@@ -80,7 +80,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 89083,
-				cardmarket: 276531
+				cardmarket: 276531,
+				cardtrader: 115777
 			},
 		},
 		{
@@ -88,7 +89,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 89083,
-				cardmarket: 276531
+				cardmarket: 276531,
+				cardtrader: 115777
 			},
 		}
 	],

@@ -62,7 +62,7 @@ const card: Card = {
 				fr: "Lancez une pièce. Si c'est face, cette attaque inflige 30 dégâts plus 10 dégâts supplémentaires.",
 				de: "Flip a coin. If heads, this attack does 30 damage plus 10 more damage."
 			},
-			damage: "30+",
+			damage: 30,
 
 		},
 	],
@@ -87,7 +87,8 @@ const card: Card = {
 			type: "normal",
 			thirdParty: {
 				tcgplayer: 84335,
-				cardmarket: 276535
+				cardmarket: 276535,
+				cardtrader: 115785
 			},
 		},
 		{
@@ -95,7 +96,8 @@ const card: Card = {
 			stamp: ["set-logo"],
 			thirdParty: {
 				tcgplayer: 84335,
-				cardmarket: 276535
+				cardmarket: 276535,
+				cardtrader: 115785
 			},
 		}
 	],

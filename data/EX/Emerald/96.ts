@@ -94,6 +94,7 @@ const card: Card = {
 
 	
 	retreat: 2,
+	stage: "Stage1",
 
 	thirdParty: {
 		tcgplayer: 87460,
@@ -105,8 +106,17 @@ const card: Card = {
 			type: "holo",
 			thirdParty: {
 				tcgplayer: 87460,
-				cardmarket: 276607
+				cardmarket: 276607,
+				cardtrader: 115923
 			},
+		},
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 276607,
+				tcgplayer: 87460,
+				cardtrader: 115923
+			}
 		},
 	],
 }
