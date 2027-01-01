@@ -31,7 +31,7 @@ const card: Card = {
 
 	variants: [
 		{
-			type: 'normal',
+			type: 'holo',
 			thirdParty: {
 				cardmarket: 512635,
 				tcgplayer: 226545
